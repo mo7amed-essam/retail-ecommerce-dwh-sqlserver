@@ -1,0 +1,23 @@
+product_id,sku,product_name,category,subcategory,brand,unit_cost,list_price,status,effective_date,src_rec_id
+P00104,SKU-00104,Pureleaf Haircare 104,Toys,Haircare,Pureleaf,14.81,30.08,Active,2024-03-06,PRD|P00104|2024-03-06
+P00126,SKU-00126,Pixelon Phones 126,Electronics,Phones,Pixelon,429.98,824.42,Active,2024-01-16,PRD|P00126|2024-01-16
+P00136,SKU-00136,Casalux Decor 136,Home & Kitchen,Decor,Casalux,149.13,235.59,Active,2023-10-23,PRD|P00136|2023-10-23
+PRD-00137,SKU-00137,Peakon Outdoor 137,Sports,Outdoor,Peakon,211.02,337.89,Active,2024-03-20,PRD|P00137|2024-03-20
+P00148,SKU-00148,Nordhome Decor 148,Home & Kitchen,Decor,Nordhome,35.24,49.53,Active,2024-01-08,PRD|P00148|2024-01-08
+P00038,SKU-00038,Fitora Outdoor 038,Fashion,Women,Velora,61.36,146.85,Active,2024-02-16,PRD|P00038|2024-02-16
+P00015,SKU-00015,Pixelon Laptops 015,Electronics,Accessories,Voltix,268.14,465.22,Active,2024-02-01,PRD|P00015|2024-02-01
+P00052,SKU-00052,Brewmate Decor 052,Beauty,Haircare,Silkade,14.83,23.92,Retired,2024-03-08,PRD|P00052|2024-03-08
+P00003,SKU-00003,Sonaro Laptops 003,Electronics,Accessories,Sonaro,33.94,20.36,Active,2024-02-13,PRD|P00003|2024-02-13
+P00029,SKU-00029,Silkade Haircare 029,Fashion,Men,Stridex,33.51,51.14,Active,2024-01-25,PRD|P00029|2024-01-25
+P00043,SKU-00043,Urbane Women 043,Fashion,Women,Urbane,59.58,109.22,Active,2024-02-14,PRD|P00043|2024-02-14
+P00103,SKU-00103,Urbane Men 103,Fashion,Men,Urbane,54.59,82.10,Active,2024-01-19,PRD|P00103|2024-01-19
+P00022,SKU-00022,Loomtree Men 022,Fashion,Men,Loomtree,17.85,24.79,Active,2024-01-19,PRD|P00022|2024-01-19
+P00010,SKU-00010,Casalux Decor 010,Home & Kitchen,Decor,Casalux,-284.49,407.67,Active,2024-01-23,PRD|P00010|2024-01-23
+P00067,SKU-00067,Hearthly Decor 067,Home & Kitchen,Decor,Hearthly,83.72,129.72,Active,2024-01-10,PRD|P00067|2024-01-10
+,SKU-00083,Peakon Fitness 083,Sports,Fitness,Peakon,155.73,242.58,Active,2024-03-04,PRD|P00083|2024-03-04
+P00015,SKU-00015,Pixelon Laptops 015,Electronics,Accessories,Voltix,268.14,466.18,Active,2024-03-13,PRD|P00015|2024-03-13
+P00103,SKU-00103,Urbane Men 103,Fashion,Men,Urbane,54.59,82.10,Active,2024-01-19,PRD|P00103|2024-01-19
+P00101,SKU-00101,Glowra Haircare 101 v2,Beauty,Haircare,Glowra,4.96,7.54,Active,2024-02-27,PRD|P00101|2024-02-27
+P00076,SKU-00076,Urbane Women 076 v2,Fashion,Women,Urbane,8.98,15.88,Active,2024-03-13,PRD|P00076|2024-03-13
+P00084,SKU-00084,Sonaro Audio 084,Electronics,Audio,Sonaro,18.01,28.83,Discontinued,2024-02-21,PRD|P00084|2024-02-21
+P00093,SKU-00093,Pixelon Phones 093,Electronics,Phones,Pixelon,338.93,636.28,Discontinued,2023-12-03,PRD|P00093|2023-12-03

@@ -1,0 +1,28 @@
+product_id,sku,product_name,category,subcategory,brand,unit_cost,list_price,status,effective_date,src_rec_id
+P00108,SKU-00108,Voltix Laptops 108,Toys,Laptops,Voltix,151.43,284.58,Active,2025-03-16,PRD|P00108|2025-03-16
+P00109,SKU-00109,Velora Men 109,Fashion,Men,Velora,7.28,15.80,Active,2025-05-08,PRD|P00109|2025-05-08
+P00120,SKU-00120,Nexa Audio 120,Electronics,Audio,Nexa,536.09,1021.93,Active,2025-06-09,PRD|P00120|2025-06-09
+P00141,SKU-00141,Sonaro Audio 141,Electronics,Audio,Sonaro,17.77,31.93,Active,2025-02-22,PRD|P00141|2025-02-22
+P00120,SKU-00120,Nexa Audio 120,Electronics,Audio,Nexa,536.09,1021.93,Active,2025-06-09,PRD|P00120|2025-06-09
+P00067,SKU-00067,Hearthly Decor 067,Beauty,Haircare,Glowra,83.72,129.72,Active,2025-06-05,PRD|P00067|2025-06-05
+P00119,SKU-00119,Gamefit Fitness 119,Sports,Fitness,Fitora,207.56,402.39,Active,2025-05-08,PRD|P00119|2025-05-08
+P00135,SKU-00135,Voltix Audio 135,Beauty,Skincare,Auric,744.99,1111.98,Active,2025-05-01,PRD|P00135|2025-05-01
+,SKU-00019,Brewmate Decor 019,Sports,Outdoor,Fitora,216.43,363.30,Active,2025-04-11,PRD|P00019|2025-04-11
+P00031,SKU-00031,Nordhome Decor 031,Sports,Outdoor,Peakon,280.05,459.09,Active,2025-06-07,PRD|P00031|2025-06-07
+P00150,SKU-00150,Nexa Phones 150,Electronics,Phones,Nexa,460.13,875.44,Active,2025-04-14,PRD|P00150|2025-04-14
+PRD-00006,SKU-00006,Sonaro Audio 006,Electronics,Audio,Sonaro,278.92,496.57,Active,2025-05-13,PRD|P00006|2025-05-13
+P00108,SKU-00108,Voltix Laptops 108,Electronics,Laptops,Voltix,151.43,264.47,Active,2025-05-16,PRD|P00108|2025-05-16
+P00138,SKU-00138,Nexa Laptops 138,Electronics,Laptops,Nexa,16.90,32.54,Active,2025-04-23,PRD|P00138|2025-04-23
+P00013,SKU-00013,Velora Men 013,Beauty,Skincare,Silkade,N/A,39.97,Active,2025-05-30,PRD|P00013|2025-05-30
+P00104,SKU-00104,Pureleaf Haircare 104,Beauty,Haircare,Pureleaf,14.81,33.56,Active,2025-06-01,PRD|P00104|2025-06-01
+P00070,SKU-00070,Brewmate Decor 070,Beauty,Makeup,Auric,20.68,12.41,Active,2025-04-18,PRD|P00070|2025-04-18
+P00005,SKU-00005,Peakon Outdoor 005,Sports,Outdoor,Peakon,-218.75,362.03,Active,2025-05-29,PRD|P00005|2025-05-29
+P00100,SKU-00100,Brewmate Decor 100,Home & Kitchen,Decor,Brewmate,330.13,474.24,Active,2025-04-26,PRD|P00100|2025-04-26
+P00020,SKU-00020,Auric Haircare 020,Home & Kitchen,Appliances,Casalux,11.72,25.84,Active,2025-04-26,PRD|P00020|2025-04-26
+P00012,SKU-00012,Sonaro Phones 012 v2,Electronics,Phones,Sonaro,28.05,49.46,Active,2025-05-10,PRD|P00012|2025-05-10
+P00088,SKU-00088,Hearthly Decor 088 v2 v2,Home & Kitchen,Fitness,Hearthly,28.84,46.07,Active,2025-06-05,PRD|P00088|2025-06-05
+P00113,SKU-00120,Peakon Outdoor 113,Sports,Outdoor,Peakon,163.07,302.52,Discontinued,2025-06-19,PRD|P00113|2025-06-19
+P00075,SKU-00075,Pixelon Audio 075 v2,Sports,Fitness,Gamefit,474.55,701.03,Active,2025-01-12,PRD|P00075|2025-01-12
+P00123,SKU-00123,Nexa Audio 123,Electronics,Audio,Nexa,219.08,433.89,Active,2025-01-15,PRD|P00123|2025-01-15
+P00139,SKU-00139,Stridex Women 139,Home & Kitchen,Decor,Brewmate,45.91,65.90,Active,2025-01-04,PRD|P00139|2025-01-04
+P00014,SKU-00014,Glowra Haircare 014,Home & Kitchen,Decor,Hearthly,3.66,7.58,Active,2025-03-19,PRD|P00014|2025-03-19

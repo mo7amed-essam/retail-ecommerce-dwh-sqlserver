@@ -1,0 +1,4 @@
+promotion_id,promotion_name,promo_type,discount_pct,start_date,end_date,src_rec_id
+PR0010,Flash 20% Off Oct 2023 #10,Flash,20,2023-10-07,2023-10-04,PRM|PR0010
+PR0011,Flash 10% Off Oct 2023 #11,Flash,10,2023-10-01,2023-10-31,PRM|PR0011
+PR0012,Seasonal 15% Off Nov 2023 #12,Seasonal,15,2023-11-20,2023-12-10,PRM|PR0012

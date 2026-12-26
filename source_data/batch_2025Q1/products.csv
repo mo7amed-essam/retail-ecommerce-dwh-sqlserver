@@ -1,0 +1,25 @@
+product_id,sku,product_name,category,subcategory,brand,unit_cost,list_price,status,effective_date,src_rec_id
+,SKU-00118,Urbane Men 118,Fashion,Men,Urbane,46.13,93.85,Active,2024-11-09,PRD|P00118|2024-11-09
+P00119,SKU-00119,Gamefit Fitness 119,Sports,Fitness,Gamefit,207.56,402.39,Active,2025-03-12,PRD|P00119|2025-03-12
+P00130,SKU-00130,Hearthly Decor 130,Home & Kitchen,Decor,Hearthly,30.51,65.59,Active,2025-02-06,PRD|P00130|2025-02-06
+P00127,SKU-00127,Velora Men 127,Grocery,Pantry,Farmwell,123.77,220.20,Active,2025-02-06,PRD|P00127|2025-02-06
+P00051,SKU-00051,Sonaro Phones 051,Electronics,Laptops,Sonaro,463.72,826.36,Active,2025-02-27,PRD|P00051|2025-02-27
+PRD-00075,SKU-00075,Pixelon Audio 075 v2,Sports,Fitness,Gamefit,474.55,701.03,Active,2025-01-12,PRD|P00075|2025-01-12
+P00139,SKU-00139,Stridex Women 139,Home & Kitchen,Decor,Brewmate,45.91,27.55,Active,2025-01-04,PRD|P00139|2025-01-04
+P00015,SKU-00015,Pixelon Laptops 015,Beauty,Skincare,Silkade,268.14,466.18,Active,2025-03-06,PRD|P00015|2025-03-06
+P00051,SKU-00051,Sonaro Phones 051,Electronics,Laptops,Sonaro,463.72,873.66,Active,2025-02-12,PRD|P00051|2025-02-12
+P00033,SKU-00033,Pixelon Laptops 033,Electronics,Laptops,Pixelon,39.72,76.10,Active,2025-01-18,PRD|P00033|2025-01-18
+P00053,SKU-00053,Fitora Fitness 053,Sports,Fitness,Fitora,15.24,19.83,Active,2025-03-02,PRD|P00053|2025-03-02
+P00012,SKU-00012,Sonaro Phones 012,Electronics,Phones,Sonaro,28.05,49.46,Active,2025-01-18,PRD|P00012|2025-01-18
+P00030,SKU-00030,Pixelon Audio 030,Electronics,Audio,Pixelon,21.60,46.13,Active,2025-03-02,PRD|P00030|2025-03-02
+P00004,SKU-00004,Brewmate Decor 004,Home & Kitchen,Decor,Brewmate,279.11,454.72,Active,2025-01-01,PRD|P00004|2025-01-01
+P00043,SKU-00043,Urbane Women 043,Fashion,Women,Urbane,59.58,120.06,Active,2025-01-03,PRD|P00043|2025-01-03
+P00139,SKU-00139,Stridex Women 139,Home & Kitchen,Decor,Brewmate,45.91,63.02,Active,2025-01-20,PRD|P00139|2025-01-20
+P00014,SKU-00127,Glowra Haircare 014,Home & Kitchen,Decor,Hearthly,3.66,7.58,Active,2025-03-19,PRD|P00014|2025-03-19
+P00123,SKU-00123,Nexa Audio 123,Electronics,Fitness,Nexa,219.08,433.89,Active,2025-01-15,PRD|P00123|2025-01-15
+P00107,SKU-00107,Glowra Haircare 107 v2,Beauty,Haircare,Glowra,4.11,7.71,Active,2025-01-31,PRD|P00107|2025-01-31
+P00107,SKU-00107,Glowra Haircare 107 v2,Beauty,Haircare,Glowra,4.11,7.71,Active,2025-01-31,PRD|P00107|2025-01-31
+P00039,SKU-00039,Nexa Laptops 039 v2,Electronics,Laptops,Nexa,317.81,599.82,Active,2025-02-08,PRD|P00039|2025-02-08
+P00017,SKU-00017,Auric Haircare 017,Beauty,Haircare,Auric,11.59,20.24,Discontinued,2025-01-17,PRD|P00017|2025-01-17
+P00081,SKU-00081,Voltix Phones 081 v2,Electronics,Accessories,Sonaro,403.31,816.05,Active,2024-11-02,PRD|P00081|2024-11-02
+P00038,SKU-00038,Fitora Outdoor 038,Fashion,Women,Velora,61.36,163.38,Active,2024-10-26,PRD|P00038|2024-10-26

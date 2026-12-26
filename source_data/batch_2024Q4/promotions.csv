@@ -1,0 +1,5 @@
+promotion_id,promotion_name,promo_type,discount_pct,start_date,end_date,src_rec_id
+PR0022,Loyalty 30% Off Nov 2024 #22,Loyalty,30,2024-11-03,2024-11-26,PRM|PR0022
+PR0023,Clearance 25% Off Dec 2024 #23,Clearance,25,2024-12-04,2024-12-24,PRM|PR0023
+PR0024,Loyalty 20% Off Dec 2024 #24,Loyalty,20,2024-12-08,2024-12-31,PRM|PR0024
+PR0022,Loyalty 30% Off Nov 2024 #22,Loyalty,30,2024-11-03,2024-11-26,PRM|PR0022

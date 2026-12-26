@@ -1,0 +1,4 @@
+promotion_id,promotion_name,promo_type,discount_pct,start_date,end_date,src_rec_id
+PR0004,Loyalty 25% Off Jun 2023 #4,Loyalty,150,2023-06-01,2023-06-17,PRM|PR0004
+PR0005,Flash 15% Off May 2023 #5,Flash,15,2023-05-11,2023-05-27,PRM|PR0005
+PR0006,Loyalty 20% Off May 2023 #6,Loyalty,20,2023-05-23,2023-06-14,PRM|PR0006

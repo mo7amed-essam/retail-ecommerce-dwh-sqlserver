@@ -1,0 +1,9 @@
+file_name,expected_rows,expected_control_total
+customers.csv,372,
+products.csv,36,
+stores.csv,1,
+promotions.csv,3,
+promotion_coverage.csv,97,
+orders.csv,1072,
+order_lines.csv,2289,1207504.41
+order_events.csv,3801,

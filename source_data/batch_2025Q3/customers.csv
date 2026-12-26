@@ -1,0 +1,696 @@
+customer_id,first_name,last_name,email,phone,gender,birth_date,signup_date,city,country,segment,loyalty_tier,effective_date,src_rec_id
+C003327,Hanna,Dubois,hanna.dubois3327@example.com,+1-555-6677-372,F,1951-04-04,2025-05-29,Chicago,United States,Small Business,Bronze,2025-05-29,CUS|C003327|2025-05-29
+C003361,Yara,Adams,yara.adams3361@example.com,+1-555-7013-764,M,2001-10-21,2025-06-26,Berlin,Germany,Consumer,Silver,2025-06-26,CUS|C003361|2025-06-26
+C003363,Ella,Martin,ella.martin3363@example.com,+1-555-8466-526,M,1997-07-07,2025-05-12,Toronto,Canada,Consumer,Gold,2025-05-12,CUS|C003363|2025-05-12
+C003373,Ethan,Evans,ethan.evans3373@example.com,+1-555-7701-798,M,1994-05-04,2025-05-30,Toronto,Canada,Consumer,Bronze,2025-05-30,CUS|C003373|2025-05-30
+C003396,Sophia,Roberts,sophia.roberts3396@example.com,+1-555-7583-627,M,2003-12-18,2025-05-02,New York,United States,Consumer,Bronze,2025-05-02,CUS|C003396|2025-05-02
+C003500,Omar,Hassan,omar.hassan3500@example.com,+1-555-2646-930,M,1989-08-24,2025-06-01,Rome,Italy,Consumer,Bronze,2025-06-01,CUS|C003500|2025-06-01
+C003501,Noah,Schmidt,noah.schmidt3501@example.com,+1-555-6377-804,F,1997-11-01,2025-06-23,Berlin,Germany,Consumer,Bronze,2025-06-23,CUS|C003501|2025-06-23
+C003524,Liam,Baker,liam.baker3524@example.com,+1-555-5609-775,F,1977-11-25,2025-05-26,Seattle,United States,Small Business,Silver,2025-05-26,CUS|C003524|2025-05-26
+C003581,Nina,Hall,nina.hall3581@example.com,+1-555-1939-808,F,2002-10-13,2025-07-16,Berlin,Germany,Consumer,Bronze,2025-07-16,CUS|C003581|2025-07-16
+C003582,Jack,Roberts,jack.roberts3582@example.com,+1-555-6611-690,F,2004-11-01,2025-07-27,Chicago,United States,Consumer,Silver,2025-07-27,CUS|C003582|2025-07-27
+C003583,Liam,Nelson,liam.nelson3583@example.com,+1-555-6816-530,F,1990-02-23,2025-08-10,Berlin,Germany,Consumer,Bronze,2025-08-10,CUS|C003583|2025-08-10
+C003584,Nina,Martin,nina.martin3584@example.com,+1-555-7810-596,M,1977-03-09,2025-08-05,Lyon,France,Consumer,Gold,2025-08-05,CUS|C003584|2025-08-05
+C003585,Sophia,Bianchi,sophia.bianchi3585@example.com,+1-555-1557-463,F,1991-12-29,2025-07-08,Los Angeles,United States,Corporate,Platinum,2025-07-08,CUS|C003585|2025-07-08
+C003586,Ava,Lewis,ava.lewis3586@example.com,+1-555-7037-388,M,1975-04-26,2025-07-05,Munich,Germany,Small Business,Bronze,2025-07-05,CUS|C003586|2025-07-05
+C003587,Yara,Nguyen,yara.nguyen3587@example.com,+1-555-8508-931,M,1983-03-19,2025-08-19,Munich,Germany,Consumer,Bronze,2025-08-19,CUS|C003587|2025-08-19
+C003588,Adam,Bianchi,adam.bianchi3588@example.com,+1-555-6848-444,F,1992-06-21,2025-08-19,Madrid,Spain,Corporate,Bronze,2025-08-19,CUS|C003588|2025-08-19
+C003589,Layla,Bianchi,layla.bianchi3589@example.com,+1-555-4010-103,F,1979-12-18,2025-07-04,Berlin,Germany,Small Business,Gold,2025-07-04,CUS|C003589|2025-07-04
+C003590,Marco,Muller,marco.muller3590@example.com,+1-555-8707-851,F,1997-05-14,2025-09-19,Paris,France,Consumer,Bronze,2025-09-19,CUS|C003590|2025-09-19
+C003591,Omar,Adams,omar.adams3591@example.com,+1-555-9158-161,U,1999-10-27,2025-09-13,Seattle,United States,Small Business,Silver,2025-09-13,CUS|C003591|2025-09-13
+C003592,Nina,Hall,nina.hall3592@example.com,+1-555-1374-340,M,03-15-1990,2025-09-17,Manchester,United Kingdom,Consumer,Bronze,2025-09-17,CUS|C003592|2025-09-17
+C003593,Nina,Ali,nina.ali3593@example.com,+1-555-5328-653,M,2003-11-01,2025-08-06,Houston,United States,Consumer,Bronze,2025-08-06,CUS|C003593|2025-08-06
+C003594,Chloe,Evans,chloe.evans3594@example.com,+1-555-8083-463,M,1994-06-23,2025-08-29,Munich,Germany,Consumer,Bronze,2025-08-29,CUS|C003594|2025-08-29
+C003595,Felix,Hassan,felix.hassan3595@example.com,+1-555-2058-700,M,1967-04-27,2025-09-26,Vancouver,Canada,Consumer,Bronze,2025-09-26,CUS|C003595|2025-09-26
+C003596,Pablo,Schmidt,pablo.schmidt3596@example.com,+1-555-6621-721,M,1953-03-28,2025-07-13,Vancouver,Canada,Consumer,Bronze,2025-07-13,CUS|C003596|2025-07-13
+C003597,Hanna,Taylor,hanna.taylor3597@example.com,+1-555-8870-739,female,1968-09-03,2025-07-07,London,United Kingdom,Consumer,Bronze,2025-07-07,CUS|C003597|2025-07-07
+C003598,Harper,Ali,harper.ali3598@example.com,+1-555-1301-244,M,1993-02-03,2025-08-08,Houston,United States,Consumer,Gold,2025-08-08,CUS|C003598|2025-08-08
+C003599,Amelia,Bianchi,amelia.bianchi3599@example.com,+1-555-5610-200,F,1958-02-06,2025-09-28,Vancouver,Canada,Consumer,Bronze,2025-09-28,CUS|C003599|2025-09-28
+C003600,Sophia,Thomas,sophia.thomas3600@example.com,+1-555-3859-686,F,1987-09-23,2025-08-03,New York,United States,Consumer,Platinum,2025-08-03,CUS|C003600|2025-08-03
+C003601,Adam,Scott,adam.scott3601@example.com,+1-555-2547-369,M,1982-01-18,2025-09-14,Toronto,Canada,Consumer,Bronze,2025-09-14,CUS|C003601|2025-09-14
+C003602,Ethan,Garcia,ethan.garcia3602@example.com,+1-555-1975-476,F,1984-07-09,2025-08-25,Munich,Germany,Consumer,Bronze,2025-08-25,CUS|C003602|2025-08-25
+C003603,Leo,Dubois,leo.dubois3603@example.com,+1-555-4404-838,F,1975-10-01,2025-07-21,Manchester,United Kingdom,Consumer,Bronze,2025-07-21,CUS|C003603|2025-07-21
+C003604,Pablo,Lopez,pablo.lopez3604@example.com,+1-555-6021-742,F,1979-02-11,2025-07-07,Paris,France,Consumer,Silver,2025-07-07,CUS|C003604|2025-07-07
+,Marco,Green,marco.green3605@example.com,+1-555-3238-800,F,1990-09-22,2025-09-12,Houston,United States,Small Business,Bronze,2025-09-12,CUS|C003605|2025-09-12
+C003606,Layla,Clark,layla.clark3606@example.com,+1-555-4241-261,M,2004-05-25,2025-07-19,Seattle,United States,Small Business,Bronze,2025-07-19,CUS|C003606|2025-07-19
+C003607,Jonas,Lopez,jonas.lopez3607@example.com,+1-555-8632-247,M,2000-02-04,2025-09-30,London,United Kingdom,Consumer,Bronze,2025-09-30,CUS|C003607|2025-09-30
+C003608,Jonas,Nelson,jonas.nelson3608@example.com,+1-555-5397-981,F,1965-05-20,2025-09-06,Vancouver,Canada,Consumer,Bronze,2025-09-06,CUS|C003608|2025-09-06
+C003609,Lucia,Young,lucia.young3609@example.com,+1-555-2367-153,M,1989-10-02,2025-08-18,Paris,France,Small Business,Bronze,2025-08-18,CUS|C003609|2025-08-18
+C003610,Hugo,Nguyen,hugo.nguyen3610@example.com,+1-555-3992-954,F,1959-01-01,2025-08-10,London,United Kingdom,Consumer,Bronze,2025-08-10,CUS|C003610|2025-08-10
+C003611,Olivia,Hassan,olivia.hassan3611@example.com,+1-555-1330-370,M,1950-09-18,2025-08-28,Lyon,France,Consumer,Bronze,2025-08-28,CUS|C003611|2025-08-28
+C003612,Ella,Lopez,ella.lopez3612@example.com,+1-555-5071-567,M,1966-02-25,2025-08-24,Toronto,Canada,Consumer,Silver,2025-08-24,CUS|C003612|2025-08-24
+C003613,Chloe,Garcia,chloe.garcia3613@example.com,+1-555-6858-425,M,2002-04-03,2025-07-27,Toronto,Canada,Consumer,Bronze,2025-07-27,CUS|C003613|2025-07-27
+C003614,Sophia,Nguyen,sophia.nguyen3614@example.com,+1-555-9374-409,M,1989-09-26,2025-07-29,Rome,Italy,Consumer,Bronze,2025-07-29,CUS|C003614|2025-07-29
+C003615,Noah,Wilson,noah.wilson3615@example.com,+1-555-8555-381,F,1958-04-12,2025-08-27,Toronto,Canada,Consumer,Bronze,2025-08-27,CUS|C003615|2025-08-27
+C003616,Logan,Smith,logan.smith3616@example.com,+1-555-4029-206,F,1989-12-13,2025-07-28,London,United Kingdom,Consumer,Silver,2025-07-28,CUS|C003616|2025-07-28
+C003617,Noah,Davies,noah.davies3617@example.com,+1-555-1093-200,F,1975-12-19,2025-09-11,Los Angeles,United States,Consumer,Bronze,2025-09-11,CUS|C003617|2025-09-11
+C003618,Adam,Muller,adam.muller3618@example.com,+1-555-3609-843,F,1973-06-03,2025-07-02,New York,United States,Consumer,Bronze,2025-07-02,CUS|C003618|2025-07-02
+C003619,Ella,King,ella.king3619@example.com,+1-555-7600-154,M,1978-02-02,2025-07-11,Seattle,United States,Consumer,Bronze,2025-07-11,CUS|C003619|2025-07-11
+C003620,Ella,Green,ella.green3620@example.com,+1-555-2367-165,F,1952-10-10,2025-07-05,Seattle,United States,Consumer,Bronze,2025-07-05,CUS|C003620|2025-07-05
+C003621,Evelyn,Wilson,evelyn.wilson3621@example.com,+1-555-2843-685,U,2004-11-02,2025-09-19,Vancouver,Canada,Consumer,Gold,2025-09-19,CUS|C003621|2025-09-19
+C003622,Ethan,Bianchi,ethan.bianchi3622@example.com,+1-555-9100-596,F,1987-06-04,2025-07-07,Madrid,Spain,Consumer,Silver,2025-07-07,CUS|C003622|2025-07-07
+C003623,Layla,Young,layla.young3623@example.com,+1-555-3452-424,F,1950-09-27,2025-08-04,Los Angeles,United States,Consumer,Bronze,2025-08-04,CUS|C003623|2025-08-04
+C003624,Emma,Young,emma.young3624@example.com,+1-555-5316-778,F,1994-11-17,2025-08-23,Lyon,France,Consumer,Bronze,2025-08-23,CUS|C003624|2025-08-23
+C003625,Jack,Evans,jack.evans3625@example.com,+1-555-9490-263,F,1994-10-08,2025-07-14,Lyon,France,Consumer,Bronze,2025-07-14,CUS|C003625|2025-07-14
+C003626,Elijah,Young,elijah.young3626@example.com,+1-555-1909-477,U,1951-11-22,2025-07-10,Berlin,Germany,Consumer,Bronze,2025-07-10,CUS|C003626|2025-07-10
+C003627,Lucia,Brown,lucia.brown3627@example.com,+1-555-3791-511,F,1999-03-15,2025-08-18,Madrid,Spain,Corporate,Silver,2025-08-18,CUS|C003627|2025-08-18
+C003629,Yara,Taylor,yara.taylor3629@example.com,+1-555-6677-968,M,1979-06-19,2025-07-16,Houston,United States,Consumer,Bronze,2025-07-16,CUS|C003629|2025-07-16
+C003630,Amelia,Allen,amelia.allen3630@example.com,+1-555-9353-358,F,1989-11-09,2025-07-06,Seattle,United States,Consumer,Bronze,2025-07-06,CUS|C003630|2025-07-06
+C003631,Jonas,Thomas,jonas.thomas3631@example.com,+1-555-5830-253,F,1950-07-02,2025-09-15,Vancouver,Canada,Consumer,Bronze,2025-08-26,CUS|C003631|2025-08-26
+C003632,Noah,King,noah.king3632@example.com,+1-555-9763-179,F,1969-09-25,2025-08-24,Toronto,Canada,Consumer,Bronze,2025-08-24,CUS|C003632|2025-08-24
+C003633,Giulia,Hall,giulia.hall3633@example.com,+1-555-7735-854,M,1954-04-02,2025-08-10,Seattle,United States,Consumer,Bronze,2025-08-10,CUS|C003633|2025-08-10
+C003634,Noah,Johnson,noah.johnson3634@example.com,+1-555-9098-542,M,1991-01-06,2025-08-14,Lyon,France,Corporate,Bronze,2025-08-14,CUS|C003634|2025-08-14
+C003635,Liam,Smith,liam.smith3635@example.com,+1-555-8352-584,F,1966-01-23,2025-09-03,Seattle,United States,Corporate,Bronze,2025-09-03,CUS|C003635|2025-09-03
+C003636,Hanna,King,hanna.king3636@example.com,+1-555-8916-593,F,1988-11-20,2025-08-24,London,United Kingdom,Consumer,Bronze,2025-08-24,CUS|C003636|2025-08-24
+C003637,Amelia,Garcia,amelia.garcia3637@example.com,+1-555-5905-700,F,1973-03-26,2025-07-27,New York,United States,Corporate,Bronze,2025-07-27,CUS|C003637|2025-07-27
+C003638,Nour,Muller,nour.muller3638@example.com,+1-555-8413-280,F,1993-07-15,2025-09-07,Houston,United States,Consumer,Gold,2025-09-07,CUS|C003638|2025-09-07
+C003639,Ella,Taylor,ella.taylor3639@example.com,+1-555-9583-794,F,1965-04-21,2025-09-26,Lyon,France,Consumer,Bronze,2025-09-26,CUS|C003639|2025-09-26
+C003640,Leo,Scott,leo.scott3640@example.com,+1-555-7407-705,F,1997-11-08,2025-09-08,New York,United States,Consumer,Bronze,2025-09-08,CUS|C003640|2025-09-08
+C003641,Chloe,Roberts,chloe.roberts3641@example.com,+1-555-1996-644,M,1958-08-13,2025-07-02,Madrid,Spain,Consumer,Bronze,2025-07-02,CUS|C003641|2025-07-02
+C003642,Noah,Wilson,noah.wilson3642@example.com,+1-555-7609-995,F,1954-03-29,2025-09-22,Vancouver,Canada,Consumer,Bronze,2025-09-22,CUS|C003642|2025-09-22
+C003643,Nour,Kim,nour.kim3643@example.com,+1-555-6762-737,M,1961-01-21,2025-08-20,London,United Kingdom,Small Business,Bronze,2025-08-20,CUS|C003643|2025-08-20
+C003644,Felix,Walker,felix.walker3644@example.com,+1-555-7649-996,F,1981-02-24,2025-09-08,Madrid,Spain,Consumer,Silver,2025-09-08,CUS|C003644|2025-09-08
+C003645,Emma,Roberts,emma.roberts3645@example.com,+1-555-6894-349,U,1983-09-16,2025-09-04,London,United Kingdom,Consumer,Bronze,2025-09-04,CUS|C003645|2025-09-04
+C003647,Marco,Scott,marco.scott3647@example.com,+1-555-4347-942,U,2000-02-20,2025-09-02,Rome,Italy,Consumer,Silver,2025-09-02,CUS|C003647|2025-09-02
+CUST-003648,Leo,Thomas,leo.thomas3648@example.com,+1-555-1916-152,F,1989-03-17,2025-08-19,Toronto,Canada,Consumer,Bronze,2025-08-19,CUS|C003648|2025-08-19
+C003649,Evelyn,Garcia,evelyn.garcia3649@example.com,+1-555-1447-874,M,1988-08-18,2025-07-08,Houston,United States,Consumer,Bronze,2025-07-08,CUS|C003649|2025-07-08
+C003650,Felix,Smith,felix.smith3650@example.com,+1-555-9743-723,F,1994-07-18,2025-07-05,Vancouver,Canada,Consumer,Silver,2025-07-05,CUS|C003650|2025-07-05
+C003651,Pablo,Lewis,pablo.lewis3651@example.com,+1-555-1087-391,M,2004-10-12,2025-07-07,Munich,Germany,Small Business,Bronze,2025-07-07,CUS|C003651|2025-07-07
+C003652,Evelyn,Taylor,evelyn.taylor3652@example.com,+1-555-5305-581,M,1993-10-31,2025-09-22,Manchester,United Kingdom,Consumer,Bronze,2025-09-22,CUS|C003652|2025-09-22
+C003653,Jack,Lewis,jack.lewis3653@example.com,+1-555-2860-292,M,1954-04-15,2025-08-11,Rome,Italy,Consumer,Bronze,2025-08-11,CUS|C003653|2025-08-11
+C003654,Yara,Nguyen,yara.nguyen3654@example.com,+1-555-9043-436,M,1968-10-26,2025-09-08,Manchester,United Kingdom,Consumer,Bronze,2025-09-08,CUS|C003654|2025-09-08
+C003655,Grace,Johnson,grace.johnson3655@example.com,+1-555-7271-263,F,1994-12-25,2025-08-11,Lyon,France,Consumer,Bronze,2025-08-11,CUS|C003655|2025-08-11
+C003656,Amelia,Smith,amelia.smith3656@example.com,+1-555-7069-810,M,1998-02-09,2025-08-16,Chicago,United States,Consumer,Bronze,2025-08-16,CUS|C003656|2025-08-16
+C003657,Ethan,Kim,ethan.kim3657@example.com,+1-555-3572-358,M,1958-03-30,2025-08-26,Manchester,United Kingdom,Consumer,Bronze,2025-08-26,CUS|C003657|2025-08-26
+C003658,Karim,Smith,karim.smith3658@example.com,+1-555-6921-225,M,1960-10-19,2025-09-06,Munich,Germany,Consumer,Bronze,2025-09-06,CUS|C003658|2025-09-06
+C003659,Ava,Hassan,ava.hassan3659@example.com,+1-555-2668-230,M,1950-04-17,2025-09-02,Seattle,United States,Consumer,Bronze,2025-09-02,CUS|C003659|2025-09-02
+C003660,Nour,Wilson,nour.wilson3660@example.com,+1-555-6426-538,F,1969-02-04,2025-07-28,Lyon,France,Consumer,Bronze,2025-07-28,CUS|C003660|2025-07-28
+C003661,Mia,Young,mia.young3661@example.com,+1-555-5345-558,M,1991-10-05,2025-09-17,Houston,United States,Consumer,Silver,2025-09-17,CUS|C003661|2025-09-17
+C003662,Amelia,Martin,amelia.martin3662@example.com,+1-555-1793-484,U,1982-12-03,2025-08-22,Houston,United States,Consumer,Bronze,2025-08-22,CUS|C003662|2025-08-22
+C003663,Grace,Thomas,grace.thomas3663@example.com,+1-555-4335-588,M,1976-08-26,2025-09-17,Chicago,United States,Consumer,Bronze,2025-09-17,CUS|C003663|2025-09-17
+C003664,Oliver,Garcia,oliver.garcia3664@example.com,+1-555-8049-498,F,1967-01-07,2025-08-25,Paris,Germany,Consumer,Bronze,2025-08-25,CUS|C003664|2025-08-25
+C003665,Ethan,Davies,ethan.davies3665@example.com,+1-555-6017-856,U,2003-06-27,2025-08-05,Toronto,Canada,Corporate,Bronze,2025-08-05,CUS|C003665|2025-08-05
+C003666,Noah,Nguyen,noah.nguyen3666@example.com,+1-555-2783-400,M,1970-11-17,2025-09-22,Rome,Italy,Corporate,Bronze,2025-09-22,CUS|C003666|2025-09-22
+C003667,Pablo,Allen,pablo.allen3667@example.com,+1-555-4739-345,U,1954-02-28,2025-07-17,Paris,Germany,Consumer,Bronze,2025-07-17,CUS|C003667|2025-07-17
+C003668,Evelyn,Garcia,evelyn.garcia3668@example.com,+1-555-9489-637,F,1971-06-21,2025-07-14,Munich,Germany,Consumer,Bronze,2025-07-14,CUS|C003668|2025-07-14
+C003669,Olivia,Walker,olivia.walker3669@example.com,+1-555-9120-116,M,1952-03-05,2025-08-09,Houston,United States,Consumer,Bronze,2025-08-09,CUS|C003669|2025-08-09
+C003670,Hugo,King,hugo.king3670@example.com,+1-555-9439-410,M,1994-10-29,2025-09-22,Los Angeles,United States,Consumer,Bronze,2025-09-22,CUS|C003670|2025-09-22
+C003671,Pablo,Adams,pablo.adams3671@example.com,+1-555-7856-536,M,1995-03-03,2025-07-04,Toronto,Canada,Consumer,Platinum,2025-07-04,CUS|C003671|2025-07-04
+C003672,Emma,Nelson,emma.nelson3672@example.com,+1-555-3412-306,M,1953-11-15,2025-09-11,London,United Kingdom,Consumer,Bronze,2025-09-11,CUS|C003672|2025-09-11
+C003673,Yara,Muller,yara.muller3673@example.com,+1-555-5826-575,F,1991-11-15,2025-08-16,Chicago,United States,Consumer,Silver,2025-08-16,CUS|C003673|2025-08-16
+C003674,Liam,Adams,liam.adams3674@example.com,+1-555-7783-959,M,1991-04-22,2025-09-06,Rome,Italy,Corporate,Bronze,2025-09-06,CUS|C003674|2025-09-06
+C003675,Oliver,King,oliver.king3675@example.com,+1-555-9920-687,M,1951-03-28,2025-08-18,Lyon,France,Small Business,Bronze,2025-08-18,CUS|C003675|2025-08-18
+C003676,Hanna,Wilson,hanna.wilson3676@example.com,+1-555-3615-598,F,1977-12-14,2025-07-21,Toronto,Canada,Consumer,Bronze,2025-07-21,CUS|C003676|2025-07-21
+C003677,Jonas,Johnson,jonas.johnson3677@example.com,+1-555-7918-659,F,1990-05-03,2025-09-15,Los Angeles,United States,Consumer,Bronze,2025-09-15,CUS|C003677|2025-09-15
+C003679,Yara,Clark,yara.clark3679@example.com,+1-555-5234-363,F,1990-11-30,2025-09-09,Berlin,Germany,Consumer,Silver,2025-09-09,CUS|C003679|2025-09-09
+C003680,Yara,Lopez,yara.lopez3680@example.com,+1-555-4152-361,M,1978-07-23,2025-09-08,Vancouver,Canada,Small Business,Bronze,2025-09-08,CUS|C003680|2025-09-08
+C003681,Lucas,Young,lucas.young3681@example.com,+1-555-1981-287,M,1956-04-20,2025-09-24,Manchester,United Kingdom,Consumer,Bronze,2025-09-24,CUS|C003681|2025-09-24
+C003682,Felix,Ali,felix.ali3682@example.com,+1-555-1919-427,F,2004-05-09,2025-09-12,London,United Kingdom,Consumer,Bronze,2025-09-12,CUS|C003682|2025-09-12
+C003683,Hanna,Baker,hanna.baker3683@example.com,+1-555-1141-962,F,1989-12-08,2025-09-06,Los Angeles,United States,Corporate,Bronze,2025-09-06,CUS|C003683|2025-09-06
+C003684,Evelyn,Wright,evelyn.wright3684@example.com,+1-555-2751-229,M,1997-03-07,2025-09-06,London,United Kingdom,Consumer,Platinum,2025-09-06,CUS|C003684|2025-09-06
+C003685,Omar,Baker,omar.baker3685@example.com,+1-555-9855-751,X,1989-06-10,2025-07-26,Paris,France,Consumer,Silver,2025-07-26,CUS|C003685|2025-07-26
+C003686,Sophia,Green,sophia.green3686@example.com,+1-555-6541-497,U,1974-03-26,2025-08-31,Berlin,Germany,Consumer,Gold,2025-08-31,CUS|C003686|2025-08-31
+C003687,Ethan,Thomas,ethan.thomas3687@example.com,+1-555-9139-657,M,1970-04-12,2025-07-05,Toronto,Canada,Consumer,Bronze,2025-07-05,CUS|C003687|2025-07-05
+C003688,Lucas,Brown,lucas.brown3688@example.com,+1-555-9648-416,F,1989-07-10,2025-09-05,Seattle,United States,Consumer,Bronze,2025-09-05,CUS|C003688|2025-09-05
+C003689,Sophia,Kim,sophia.kim3689@example.com,+1-555-8245-559,M,1984-08-24,2025-07-18,Chicago,United States,Consumer,Bronze,2025-07-18,CUS|C003689|2025-07-18
+C003690,Omar,King,omar.king3690@example.com,+1-555-6618-746,M,1980-10-29,2025-09-23,Madrid,Spain,Consumer,Bronze,2025-09-23,CUS|C003690|2025-09-23
+C003691,Nina,Hall,nina.hall3691@example.com,+1-555-8445-278,F,2001-05-14,2025-09-16,New York,United States,Corporate,Bronze,2025-09-16,CUS|C003691|2025-09-16
+C003692,Felix,Green,felix.green3692@example.com,+1-555-5445-144,M,1952-02-09,2025-07-13,Toronto,Canada,Corporate,Bronze,2025-07-13,CUS|C003692|2025-07-13
+C003693,Mason,Wright,mason.wright3693@example.com,+1-555-4823-670,M,1998-03-24,2025-09-06,Houston,United States,Corporate,Bronze,2025-09-06,CUS|C003693|2025-09-06
+C003694,Yara,Nelson,yara.nelson3694@example.com,+1-555-7394-241,M,1972-09-08,2025-08-24,Munich,Germany,Consumer,Bronze,2025-08-24,CUS|C003694|2025-08-24
+C003695,Nina,Davies,nina.davies3695@example.com,+1-555-1989-332,M,1983-06-17,2025-09-02,Seattle,United States,Consumer,Bronze,2025-09-02,CUS|C003695|2025-09-02
+C003696,Ethan,Baker,ethan.baker3696@example.com,+1-555-2297-822,M,2002-01-01,2025-07-21,Vancouver,Canada,Consumer,Bronze,2025-07-21,CUS|C003696|2025-07-21
+C003697,Chloe,Brown,john doe@mail.com,+1-555-1856-847,M,1988-05-24,2025-08-22,Madrid,Spain,Consumer,Bronze,2025-08-22,CUS|C003697|2025-08-22
+C003698,Nina,Wilson,nina.wilson3698@example.com,+1-555-5665-719,F,2000-10-30,2025-07-11,New York,United States,Consumer,Bronze,2025-07-11,CUS|C003698|2025-07-11
+C003699,Omar,Ali,omar.ali3699@example.com,+1-555-6567-418,F,1972-04-21,2025-07-05,New York,United States,Consumer,Silver,2025-07-05,CUS|C003699|2025-07-05
+C003700,Chloe,Roberts,chloe.roberts3700@example.com,+1-555-9043-844,M,1964-01-08,2025-07-01,Rome,Italy,Consumer,Bronze,2025-07-01,CUS|C003700|2025-07-01
+C003701,Layla,Adams,layla.adams3701@example.com,+1-555-8499-802,F,1967-09-20,2025-07-08,London,United Kingdom,Consumer,Bronze,2025-07-08,CUS|C003701|2025-07-08
+C003702,Chloe,Lewis,chloe.lewis3702@example.com,+1-555-7551-683,F,1954-02-11,2025-08-27,New York,United States,Consumer,Bronze,2025-08-27,CUS|C003702|2025-08-27
+C003704,Ella,Schmidt,ella.schmidt3704@example.com,+1-555-3419-569,U,1973-01-29,2025-08-01,Seattle,United States,Small Business,Bronze,2025-08-01,CUS|C003704|2025-08-01
+C003705,Felix,Kim,,+1-555-3296-541,F,1981-12-13,2025-07-08,Madrid,Spain,Consumer,Bronze,2025-07-08,CUS|C003705|2025-07-08
+C003706,Lucia,Rossi,lucia.rossi3706@example.com,+1-555-2303-183,U,1951-05-03,2025-07-21,Manchester,United Kingdom,Consumer,Bronze,2025-07-21,CUS|C003706|2025-07-21
+C003707,Adam,Baker,adam.baker3707@example.com,+1-555-6625-467,F,2000-04-28,2025-09-02,Rome,Italy,Consumer,Silver,2025-09-02,CUS|C003707|2025-09-02
+C003708,Jack,Wilson,jack.wilson3708@example.com,+1-555-6640-430,M,1997-06-30,2025-07-22,Lyon,France,Consumer,Silver,2025-07-22,CUS|C003708|2025-07-22
+C003709,Ella,Garcia,ella.garcia3709@example.com,+1-555-1335-774,M,1962-01-05,2025-09-16,London,United Kingdom,Consumer,Bronze,2025-09-16,CUS|C003709|2025-09-16
+C003710,Leo,Garcia,leo.garcia3710@example.com,+1-555-4733-894,F,1963-01-20,2025-09-14,Paris,France,Consumer,Bronze,2025-09-14,CUS|C003710|2025-09-14
+C003711,Lucia,Hassan,lucia.hassan3711@example.com,+1-555-1881-402,U,1990-13-45,2025-08-28,Los Angeles,United States,Consumer,Bronze,2025-08-28,CUS|C003711|2025-08-28
+C003712,Ella,Green,ella.green3712@example.com,+1-555-3463-905,F,1995-10-01,2025-07-28,Munich,Germany,Consumer,Bronze,2025-07-28,CUS|C003712|2025-07-28
+C003713,Felix,Wright,felix.wright3713@example.com,+1-555-2220-122,M,2001-05-06,2025-08-26,Manchester,United Kingdom,Consumer,Gold,2025-08-26,CUS|C003713|2025-08-26
+C003714,Mason,Lopez,mason.lopez3714@example.com,+1-555-2081-488,F,1961-10-07,2025-07-16,Los Angeles,United States,Consumer,Bronze,2025-07-16,CUS|C003714|2025-07-16
+C003715,Pablo,Taylor,pablo.taylor3715@example.com,+1-555-3948-391,F,1956-05-29,2025-07-01,Toronto,Canada,Consumer,Bronze,2025-07-01,CUS|C003715|2025-07-01
+C003716,Ava,Lewis,ava.lewis3716@example.com,+1-555-9663-861,M,1973-09-24,2025-09-25,Toronto,Canada,Small Business,Bronze,2025-09-25,CUS|C003716|2025-09-25
+C003717,Mia,Garcia,mia.garcia3717@example.com,+1-555-5699-309,F,1974-09-10,2025-07-08,Paris,France,Small Business,Bronze,2025-07-08,CUS|C003717|2025-07-08
+C003718,Olivia,Allen,olivia.allen3718@example.com,+1-555-4546-172,F,1971-06-22,2025-09-14,Toronto,Canada,Consumer,Bronze,2025-09-14,CUS|C003718|2025-09-14
+C003719,Marco,Bianchi,marco.bianchi3719@example.com,+1-555-6343-734,M,1992-05-25,2025-07-27,Paris,France,Consumer,Bronze,2025-07-27,CUS|C003719|2025-07-27
+C003720,Oliver,Evans,oliver.evans3720@example.com,+1-555-2169-286,M,1963-08-27,2025-07-13,Munich,Germany,Consumer,Bronze,2025-07-13,CUS|C003720|2025-07-13
+C003721,Lucia,Adams,lucia.adams3721@example.com,+1-555-4562-885,M,1990-11-20,2025-07-07,London,United Kingdom,Consumer,Silver,2025-07-07,CUS|C003721|2025-07-07
+C003722,Nour,Johnson,nour.johnson3722@example.com,+1-555-7589-233,M,1969-06-30,2025-07-24,London,United Kingdom,Consumer,Silver,2025-07-24,CUS|C003722|2025-07-24
+C003723,Ethan,Roberts,ethan.roberts3723@example.com,+1-555-8002-442,M,1950-04-19,2025-09-02,Berlin,Germany,Consumer,Bronze,2025-09-02,CUS|C003723|2025-09-02
+C003724,Pablo,Adams,pablo.adams3724@example.com,+1-555-4958-551,F,1996-05-23,2025-09-02,London,United Kingdom,Consumer,Bronze,2025-09-02,CUS|C003724|2025-09-02
+C003725,Ethan,King,ethan.king3725@example.com,+1-555-4197-498,F,1959-10-07,2025-09-05,Seattle,United States,Consumer,Bronze,2025-09-05,CUS|C003725|2025-09-05
+C003726,Yara,Garcia,yara.garcia3726@example.com,+1-555-9305-471,M,2001-01-08,2025-07-20,Manchester,United Kingdom,Consumer,Silver,2025-07-20,CUS|C003726|2025-07-20
+C003727,Olivia,Evans,olivia.evans3727@example.com,+1-555-7871-922,F,1959-05-23,2025-08-10,Berlin,Germany,Consumer,Bronze,2025-08-10,CUS|C003727|2025-08-10
+C003728,Leo,Wright,leo.wright3728@example.com,+1-555-9902-951,female,1994-05-01,2025-07-13,Toronto,Canada,Consumer,Bronze,2025-07-13,CUS|C003728|2025-07-13
+C003729,Harper,Wilson,harper.wilson3729@example.com,+1-555-8306-687,U,1970-06-06,2025-07-10,Lyon,France,Consumer,Bronze,2025-07-10,CUS|C003729|2025-07-10
+C003730,Layla,Young,layla.young3730@example.com,+1-555-2041-731,F,1958-07-03,2025-08-29,Vancouver,Canada,Consumer,Bronze,2025-08-29,CUS|C003730|2025-08-29
+C003731,Olivia,Johnson,olivia.johnson3731@example.com,+1-555-1710-275,F,1988-01-20,2025-08-09,Munich,Germany,Consumer,Bronze,2025-08-09,CUS|C003731|2025-08-09
+C003732,Hanna,Scott,hanna.scott3732example.com,+1-555-1924-886,M,1960-10-27,2025-09-20,Los Angeles,United States,Corporate,Bronze,2025-09-20,CUS|C003732|2025-09-20
+C003733,Emma,Allen,emma.allen3733@example.com,+1-555-4166-197,F,1950-04-02,2025-08-12,Rome,Italy,Consumer,Bronze,2025-08-12,CUS|C003733|2025-08-12
+C003734,Harper,Muller,,+1-555-8662-748,F,1965-01-19,2025-09-29,Madrid,Spain,Corporate,Bronze,2025-09-29,CUS|C003734|2025-09-29
+C003735,Hugo,Schmidt,hugo.schmidt3735@example.com,+1-555-3932-504,F,2004-10-25,2025-08-30,Toronto,Canada,Consumer,Bronze,2025-08-30,CUS|C003735|2025-08-30
+C003736,Mason,Rossi,mason.rossi3736@example.com,+1-555-4381-651,F,1952-05-11,2025-08-26,Toronto,Canada,Consumer,Bronze,2025-08-26,CUS|C003736|2025-08-26
+C003737,Grace,Rossi,grace.rossi3737@example.com,+1-555-5385-928,F,1960-04-27,2025-09-14,Paris,France,Consumer,Bronze,2025-09-14,CUS|C003737|2025-09-14
+C003738,Hugo,Schmidt,hugo.schmidt3738@example.com,+1-555-5304-785,M,1974-12-08,2025-07-01,Berlin,Germany,Corporate,Bronze,2025-07-01,CUS|C003738|2025-07-01
+C003739,Lucia,Wright,lucia.wright3739@example.com,+1-555-2219-964,M,1970-07-03,2025-09-24,Munich,Germany,Consumer,Bronze,2025-09-24,CUS|C003739|2025-09-24
+C003740,Emma,Nguyen,emma.nguyen3740@example.com,+1-555-2799-654,M,1957-12-15,2025-09-21,Rome,Italy,Consumer,Bronze,2025-09-21,CUS|C003740|2025-09-21
+C003741,Yara,King,yara.king3741@example.com,+1-555-8420-233,U,1992-10-12,2025-08-15,Berlin,Germany,Consumer,Bronze,2025-08-15,CUS|C003741|2025-08-15
+C003742,Felix,King,felix.king3742@example.com,+1-555-2264-734,M,1986-02-07,2025-08-28,Munich,Germany,Consumer,Bronze,2025-08-28,CUS|C003742|2025-08-28
+C003743,Layla,Taylor,layla.taylor3743@example.com,+1-555-5428-340,M,1950-02-18,2025-07-11,New York,United States,Corporate,Bronze,2025-07-11,CUS|C003743|2025-07-11
+C003744,Giulia,Young,,+1-555-5982-572,M,1985-06-03,2025-08-16,Paris,France,Consumer,Bronze,2025-08-16,CUS|C003744|2025-08-16
+C003745,Pablo,Green,pablo.green3745@example.com,+1-555-5929-185,F,1980-04-14,2025-07-01,Vancouver,Canada,Consumer,Bronze,2025-07-01,CUS|C003745|2025-07-01
+C003746,Mia,Lopez,mia.lopez3746@example.com,+1-555-4992-155,F,1976-08-22,2025-08-24,Lyon,France,Consumer,Bronze,2025-08-24,CUS|C003746|2025-08-24
+C003747,Olivia,Allen,olivia.allen3747@example.com,+1-555-2600-957,M,1980-01-02,2025-07-29,Madrid,Spain,Small Business,Bronze,2025-07-29,CUS|C003747|2025-07-29
+C003748,Liam,Nguyen,liam.nguyen3748@example.com,+1-555-4339-894,F,1976-08-02,2025-07-22,Manchester,United Kingdom,Consumer,Gold,2025-07-22,CUS|C003748|2025-07-22
+C003749,Oliver,Allen,oliver.allen3749@example.com,+1-555-3440-692,M,2001-08-19,2025-09-22,Vancouver,Canada,Consumer,Silver,2025-09-22,CUS|C003749|2025-09-22
+C003750,Emma,King,emma.king3750@example.com,+1-555-7522-224,M,1954-11-24,2025-07-29,Vancouver,Canada,Small Business,Bronze,2025-07-29,CUS|C003750|2025-07-29
+C003751,Emma,Bianchi,emma.bianchi3751@example.com,+1-555-2940-222,M,2001-07-04,2025-09-20,Madrid,Spain,Consumer,Bronze,2025-09-20,CUS|C003751|2025-09-20
+C003752,Ethan,Evans,ethan.evans3752@example.com,+1-555-5670-522,M,2000-12-06,2025-09-18,Vancouver,Canada,Consumer,Bronze,2025-09-18,CUS|C003752|2025-09-18
+C003753,Felix,Wilson,felix.wilson3753@example.com,+1-555-3436-253,F,1995-11-14,2025-07-29,New York,United States,Consumer,Bronze,2025-07-29,CUS|C003753|2025-07-29
+C003754,Grace,Green,grace.green3754@example.com,+1-555-8410-969,F,1995-08-13,2025-09-03,Los Angeles,United States,Consumer,Bronze,2025-09-03,CUS|C003754|2025-09-03
+C003755,Chloe,Nelson,chloe.nelson3755@example.com,+1-555-7417-650,F,1965-11-16,2025-08-27,Seattle,United States,Corporate,Bronze,2025-08-27,CUS|C003755|2025-08-27
+C003757,Ethan,Martin,ethan.martin3757@example.com,+1-555-7302-563,F,1957-11-18,2025-07-09,Madrid,Spain,Consumer,Bronze,2025-07-09,CUS|C003757|2025-07-09
+C003758,Oliver,Bianchi,oliver.bianchi3758@example.com,+1-555-1291-648,M,1997-12-21,2025-07-24,Seattle,United States,Consumer,Bronze,2025-07-24,CUS|C003758|2025-07-24
+C003759,Sophia,Lopez,sophia.lopez3759@example.com,+1-555-8362-181,M,1979-04-03,2025-07-08,Berlin,Germany,Consumer,Bronze,2025-07-08,CUS|C003759|2025-07-08
+C003760,Harper,Evans,harper.evans3760@example.com,+1-555-7122-683,M,1971-02-27,2025-08-30,Manchester,United Kingdom,Consumer,Bronze,2025-08-30,CUS|C003760|2025-08-30
+C003761,Oliver,Lewis,oliver.lewis3761@example.com,+1-555-2740-624,F,1971-08-26,2025-08-18,Lyon,France,Consumer,Bronze,2025-08-18,CUS|C003761|2025-08-18
+C003762,Marco,Taylor,marco.taylor3762@example.com,+1-555-5978-542,F,1975-04-01,2025-09-15,Seattle,United States,Consumer,Bronze,2025-09-15,CUS|C003762|2025-09-15
+C003763,Oliver,Kim,oliver.kim3763@example.com,+1-555-2609-719,F,1972-11-15,2025-07-20,London,United Kingdom,Consumer,Silver,2025-07-20,CUS|C003763|2025-07-20
+C003764,Oliver,Muller,oliver.muller3764@example.com,+1-555-8110-908,F,2003-07-08,2025-07-07,New York,United States,Consumer,Silver,2025-07-07,CUS|C003764|2025-07-07
+C003765,Emma,King,emma.king3765@example.com,+1-555-9562-174,F,1976-02-25,2025-08-09,Madrid,Spain,Consumer,Silver,2025-08-09,CUS|C003765|2025-08-09
+C003766,Hugo,Evans,hugo.evans3766@example.com,+1-555-2684-588,F,1890-01-01,2025-09-16,Seattle,United States,Consumer,Bronze,2025-09-16,CUS|C003766|2025-09-16
+C003767,Pablo,Taylor,pablo.taylor3767@example.com,+1-555-1488-450,F,1980-12-02,2025-09-09,Los Angeles,United States,Consumer,Bronze,2025-09-09,CUS|C003767|2025-09-09
+C003768,Pablo,Baker,pablo.baker3768@example.com,+1-555-6280-818,F,1975-07-23,2025-07-01,New York,United States,Consumer,Bronze,2025-07-01,CUS|C003768|2025-07-01
+C003769,Hanna,Allen,hanna.allen3769@example.com,+1-555-2513-558,M,2000-02-05,2025-09-16,Vancouver,Canada,Consumer,Bronze,2025-09-16,CUS|C003769|2025-09-16
+,Grace,Scott,grace.scott3770@example.com,+1-555-7870-370,F,1959-01-08,2025-09-17,Seattle,United States,Consumer,Silver,2025-09-17,CUS|C003770|2025-09-17
+C003771,Harper,Schmidt,harper.schmidt3771@example.com,+1-555-6945-177,F,1953-05-26,2025-07-11,New York,United States,Consumer,Silver,2025-07-11,CUS|C003771|2025-07-11
+C003772,Harper,Rossi,harper.rossi3772@example.com,+1-555-3193-248,M,1993-08-18,2025-09-28,Lyon,France,Consumer,Bronze,2025-09-28,CUS|C003772|2025-09-28
+C003773,Mason,King,mason.king3773@@example.com,+1-555-9292-276,M,1982-05-02,2025-08-17,Seattle,United States,Consumer,Bronze,2025-08-17,CUS|C003773|2025-08-17
+C003774,Amelia,Davies,amelia.davies3774@example.com,+1-555-4949-635,F,1960-07-07,2025-07-16,Toronto,Canada,Consumer,Bronze,2025-07-16,CUS|C003774|2025-07-16
+C003775,Ella,Evans,ella.evans3775@example.com,+1-555-7072-990,U,1968-11-26,2025-09-18,Manchester,United Kingdom,Consumer,Bronze,2025-09-18,CUS|C003775|2025-09-18
+C003776,Evelyn,Muller,evelyn.muller3776@example.com,+1-555-4355-581,M,1995-03-28,2025-07-28,Berlin,Germany,VIP,Bronze,2025-07-28,CUS|C003776|2025-07-28
+C003777,Mason,Nguyen,mason.nguyen3777@example.com,+1-555-3451-797,U,1969-10-08,2025-07-19,Seattle,United States,Consumer,Bronze,2025-07-19,CUS|C003777|2025-07-19
+C003778,Harper,Clark,harper.clark3778@example.com,+1-555-8906-910,F,1988-10-18,2025-08-11,Vancouver,Canada,Consumer,Bronze,2025-08-11,CUS|C003778|2025-08-11
+C003779,Logan,Lewis,logan.lewis3779@example.com,+1-555-1311-112,M,1973-03-28,2025-09-27,Toronto,Canada,Consumer,Bronze,2025-09-27,CUS|C003779|2025-09-27
+C003780,Grace,Nelson,grace.nelson3780@example.com,+1-555-3796-727,F,1953-09-27,2025-08-30,Madrid,Spain,Consumer,Bronze,2025-08-30,CUS|C003780|2025-08-30
+C003781,Nour,Clark,nour.clark3781@example.com,+1-555-9545-551,F,2001-09-22,2025-07-25,Madrid,Spain,Consumer,Bronze,2025-07-25,CUS|C003781|2025-07-25
+C003782,Mason,Lewis,mason.lewis3782@example.com,+1-555-9300-574,F,1984-02-21,2025-07-03,Manchester,United Kingdom,Consumer,Bronze,2025-07-03,CUS|C003782|2025-07-03
+C003783,Lucas,Allen,lucas.allen3783@example.com,+1-555-3352-873,M,1957-06-02,2025-08-22,London,United Kingdom,Consumer,Bronze,2025-08-22,CUS|C003783|2025-08-22
+C003784,Ethan,Roberts,ethan.roberts3784@example.com,+1-555-8360-865,M,1969-04-17,2025-08-08,Lyon,France,Consumer,Silver,2025-08-08,CUS|C003784|2025-08-08
+C003785,Marco,Green,marco.green3785@example.com,+1-555-6529-875,M,1998-11-17,2025-09-04,Paris,France,Consumer,Bronze,2025-09-04,CUS|C003785|2025-09-04
+C003786,Evelyn,Wright,evelyn.wright3786@example.com,+1-555-9800-583,M,1952-10-13,2025-09-27,Madrid,Spain,Consumer,Bronze,2025-09-27,CUS|C003786|2025-09-27
+C003787,Adam,Wilson,adam.wilson3787@example.com,+1-555-3880-821,M,1970-01-03,2025-09-23,Madrid,Spain,Consumer,Silver,2025-09-23,CUS|C003787|2025-09-23
+C003788,Nour,Dubois,nour.dubois3788@example.com,+1-555-8974-911,F,1974-03-17,2025-08-06,Toronto,Canada,Consumer,Bronze,2025-08-06,CUS|C003788|2025-08-06
+C003789,Mia,Muller,mia.muller3789@example.com,+1-555-3509-112,F,1968-06-09,2025-08-05,Lyon,France,Consumer,Bronze,2025-08-05,CUS|C003789|2025-08-05
+C003790,Lucas,Young,lucas.young3790@example.com,+1-555-2999-314,F,1990-02-25,2025-07-10,Manchester,United Kingdom,Consumer,Gold,2025-07-10,CUS|C003790|2025-07-10
+C003791,Nina,Dubois,nina.dubois3791@example.com,+1-555-5308-448,M,1984-06-24,2025-09-23,Madrid,Spain,Consumer,Bronze,2025-09-23,CUS|C003791|2025-09-23
+C003792,Mia,Wilson,mia.wilson3792@example.com,+1-555-7244-249,U,1996-04-27,2025-08-18,New York,United States,Consumer,Bronze,2025-08-18,CUS|C003792|2025-08-18
+C003793,Lucia,Evans,lucia.evans3793@example.com,+1-555-1937-351,M,1967-02-08,2025-09-20,New York,United States,Consumer,Bronze,2025-09-20,CUS|C003793|2025-09-20
+C03794,Felix,Schmidt,felix.schmidt3794@example.com,+1-555-6176-741,M,2002-02-24,2025-08-19,Berlin,Germany,Consumer,Bronze,2025-08-19,CUS|C003794|2025-08-19
+C003795,Adam,Nelson,adam.nelson3795@example.com,+1-555-9950-729,F,1950-02-24,2025-09-25,Manchester,United Kingdom,Small Business,Bronze,2025-09-25,CUS|C003795|2025-09-25
+C003796,Hugo,Johnson,hugo.johnson3796@example.com,+1-555-9606-170,M,1950-04-29,2025-08-28,Chicago,United States,Consumer,Bronze,2025-08-28,CUS|C003796|2025-08-28
+C003797,Harper,Hall,harper.hall3797@example.com,+1-555-1420-350,F,1987-02-21,2025-09-04,New York,United States,Consumer,Bronze,2025-09-04,CUS|C003797|2025-09-04
+C003798,Jonas,Hassan,jonas.hassan3798@example.com,+1-555-5277-900,F,1968-10-15,2025-09-01,Los Angeles,United States,Consumer,Silver,2025-09-01,CUS|C003798|2025-09-01
+C003799,Lucia,Baker,lucia.baker3799@example.com,+1-555-7826-317,F,1970-01-24,2025-07-10,Paris,France,Consumer,Bronze,2025-07-10,CUS|C003799|2025-07-10
+C003800,Grace,Garcia,grace.garcia3800@example.com,+1-555-9396-404,F,1954-03-09,2025-09-14,London,United Kingdom,Consumer,Bronze,2025-09-14,CUS|C003800|2025-09-14
+C003801,Hugo,Adams,hugo.adams3801@example.com,+1-555-5283-280,M,1960-11-26,2025-09-10,Lyon,France,Corporate,Bronze,2025-09-10,CUS|C003801|2025-09-10
+C003802,Pablo,Bianchi,pablo.bianchi3802@example.com,+1-555-8580-270,F,1970-06-29,2025-07-14,Chicago,United States,Consumer,Bronze,2025-07-14,CUS|C003802|2025-07-14
+C003803,Marco,Ali,marco.ali3803@example.com,+1-555-7351-107,M,1961-10-07,2025-09-26,Houston,United States,Consumer,Bronze,2025-09-26,CUS|C003803|2025-09-26
+C003804,Marco,Johnson,marco.johnson3804@example.com,+1-555-6053-281,F,1962-08-11,2025-09-02,Madrid,Spain,Consumer,Bronze,2025-09-02,CUS|C003804|2025-09-02
+C003805,Ava,Nguyen,ava.nguyen3805@example.com,+1-555-3732-124,M,1952-03-07,2025-08-03,Chicago,United States,Consumer,Bronze,2025-08-03,CUS|C003805|2025-08-03
+C003806,Chloe,Davies,chloe.davies3806@example.com,+1-555-2686-109,F,1970-03-17,2025-07-13,Rome,Italy,Consumer,Gold,2025-07-13,CUS|C003806|2025-07-13
+C003807,Giulia,Schmidt,giulia.schmidt3807@example.com,+1-555-6306-165,M,1965-03-30,2025-07-20,Houston,United States,Consumer,Bronze,2025-07-20,CUS|C003807|2025-07-20
+C003808,Marco,Brown,marco.brown3808@example.com,+1-555-3893-130,F,2000-03-29,2025-07-12,Madrid,Spain,Consumer,Bronze,2025-07-12,CUS|C003808|2025-07-12
+C003809,Ella,Young,,+1-555-7349-184,F,1971-03-12,2025-08-21,New York,United States,Corporate,Bronze,2025-08-21,CUS|C003809|2025-08-21
+C003810,Mason,Brown,mason.brown3810@example.com,+1-555-5625-473,M,2001-04-06,2025-09-09,New York,United States,Consumer,Silver,2025-09-09,CUS|C003810|2025-09-09
+C003811,Karim,Garcia,john doe@mail.com,+1-555-4948-311,M,1960-01-20,2025-08-21,Paris,France,Consumer,Bronze,2025-08-21,CUS|C003811|2025-08-21
+C003812,Noah,Ali,noah.ali3812@example.com,+1-555-5458-486,F,1993-07-17,2025-08-01,New York,United States,Small Business,Bronze,2025-08-01,CUS|C003812|2025-08-01
+C003813,Layla,Evans,layla.evans3813@example.com,+1-555-4390-326,F,1952-08-18,2025-09-14,Vancouver,Canada,Consumer,Bronze,2025-09-14,CUS|C003813|2025-09-14
+C003814,Mia,Hassan,mia.hassan3814@example.com,+1-555-1001-589,M,1968-01-30,2025-08-13,Berlin,Germany,Consumer,Bronze,2025-08-13,CUS|C003814|2025-08-13
+C003815,Evelyn,Taylor,evelyn.taylor3815@example.com,+1-555-4642-914,M,1996-06-04,2025-08-16,London,United Kingdom,Consumer,Bronze,2025-08-16,CUS|C003815|2025-08-16
+C003816,Omar,Adams,omar.adams3816@example.com,+1-555-1318-819,M,1999-07-31,2025-08-08,Chicago,United States,Consumer,Bronze,2025-08-08,CUS|C003816|2025-08-08
+C003817,Noah,Davies,noah.davies3817@example.com,+1-555-6080-540,F,1960-11-18,2025-08-04,Vancouver,Canada,Consumer,Gold,2025-08-04,CUS|C003817|2025-08-04
+C003818,Logan,Rossi,logan.rossi3818@example.com,+1-555-7064-988,F,1995-11-01,2025-09-30,Munich,Germany,Consumer,Gold,2025-09-30,CUS|C003818|2025-09-30
+C003819,Leo,Muller,leo.muller3819@example.com,+1-555-1960-200,F,2003-08-19,2025-07-03,Los Angeles,United States,Consumer,Bronze,2025-07-03,CUS|C003819|2025-07-03
+C003820,Karim,Evans,karim.evans3820@example.com,+1-555-9557-660,F,1950-08-17,2025-08-21,Paris,France,Consumer,Bronze,2025-08-21,CUS|C003820|2025-08-21
+C003821,Karim,Brown,karim.brown3821@example.com,+1-555-8478-451,M,2001-11-21,2025-07-21,Vancouver,Canada,Small Business,Bronze,2025-07-21,CUS|C003821|2025-07-21
+C003822,Olivia,Bianchi,olivia.bianchi3822@example.com,+1-555-7573-196,F,1964-04-23,2025-09-23,Los Angeles,United States,Consumer,Silver,2025-09-23,CUS|C003822|2025-09-23
+C003823,Leo,Dubois,leo.dubois3823@example.com,+1-555-8066-454,M,2000-01-26,2025-09-20,London,United Kingdom,Consumer,Bronze,2025-09-20,CUS|C003823|2025-09-20
+C003824,Liam,Rossi,liam.rossi3824@example.com,+1-555-8965-182,F,1970-05-26,2025-08-19,Paris,Germany,Consumer,Bronze,2025-08-19,CUS|C003824|2025-08-19
+C003825,Leo,Davies,,+1-555-5137-398,F,1992-01-29,2025-07-15,Munich,Germany,Small Business,Silver,2025-07-15,CUS|C003825|2025-07-15
+C003826,Layla,Martin,layla.martin3826@example.com,+1-555-2055-984,M,2002-01-28,2025-08-17,Toronto,Canada,Consumer,Bronze,2025-08-17,CUS|C003826|2025-08-17
+C003827,Mia,Johnson,mia.johnson3827@example.com,+1-555-7988-836,F,1977-05-13,2025-08-30,Houston,United States,Corporate,Bronze,2025-08-30,CUS|C003827|2025-08-30
+C003829,Hanna,Muller,hanna.muller3829@example.com,+1-555-5277-431,M,1996-10-15,2025-07-15,Seattle,United States,Consumer,Bronze,2025-07-15,CUS|C003829|2025-07-15
+C003830,Mia,Dubois,mia.dubois3830@example.com,+1-555-7854-106,M,1960-01-30,2025-09-01,New York,United States,Consumer,Bronze,2025-09-01,CUS|C003830|2025-09-01
+C003831,Mason,Kim,mason.kim3831@example.com,+1-555-6292-307,F,1957-03-15,2025-07-25,Seattle,United States,Consumer,Bronze,2025-07-25,CUS|C003831|2025-07-25
+C003832,Amelia,Johnson,amelia.johnson3832@example.com,+1-555-6675-406,F,1994-02-13,2025-08-17,Seattle,United States,Consumer,Bronze,2025-08-17,CUS|C003832|2025-08-17
+C003833,Marco,Brown,marco.brown3833@example.com,+1-555-6750-889,F,1999-09-29,2025-07-22,Manchester,United Kingdom,Consumer,Bronze,2025-07-22,CUS|C003833|2025-07-22
+C003834,Chloe,Evans,chloe.evans3834@example.com,+1-555-1430-879,F,1998-09-24,2025-07-21,Lyon,France,Consumer,Bronze,2025-07-21,CUS|C003834|2025-07-21
+C003835,Nina,Evans,nina.evans3835@example.com,+1-555-3238-931,M,1984-05-04,2025-08-06,Vancouver,Canada,Consumer,Bronze,2025-08-06,CUS|C003835|2025-08-06
+C003836,Pablo,Young,pablo.young3836@example.com,+1-555-5255-574,F,1981-11-26,2025-08-18,Los Angeles,United States,Consumer,Bronze,2025-08-18,CUS|C003836|2025-08-18
+C003837,Karim,Taylor,karim.taylor3837@example.com,+1-555-2273-764,F,1977-06-05,2025-08-01,Lyon,France,Corporate,Gold,2025-08-01,CUS|C003837|2025-08-01
+C003838,Mia,Clark,mia.clark3838@example.com,+1-555-8676-115,F,2001-12-10,2025-07-22,Manchester,United Kingdom,Consumer,Bronze,2025-07-22,CUS|C003838|2025-07-22
+C003839,Layla,Evans,layla.evans3839@example.com,+1-555-5110-344,F,1990-02-30,2025-08-11,Munich,Germany,Consumer,Bronze,2025-08-11,CUS|C003839|2025-08-11
+C003840,Yara,Allen,yara.allen3840@example.com,+1-555-6527-952,F,1998-02-25,2025-07-16,Madrid,Spain,Small Business,Bronze,2025-07-16,CUS|C003840|2025-07-16
+,Karim,Schmidt,karim.schmidt3841@example.com,+1-555-9684-976,M,2004-04-02,2025-07-06,Madrid,Spain,Small Business,Bronze,2025-07-06,CUS|C003841|2025-07-06
+C003843,Nina,Green,nina.green3843@example.com,+1-555-8600-910,M,1962-10-08,2025-09-28,Paris,France,Small Business,Bronze,2025-09-28,CUS|C003843|2025-09-28
+C003844,Olivia,Kim,olivia.kim3844@example.com,+1-555-1208-964,F,1959-02-10,2025-09-13,London,United Kingdom,Consumer,Bronze,2025-09-13,CUS|C003844|2025-09-13
+C003845,Grace,Clark,grace.clark3845@example.com,+1-555-5544-125,F,2003-01-12,2025-07-15,Rome,Italy,Consumer,Bronze,2025-07-15,CUS|C003845|2025-07-15
+C003846,Pablo,Martin,pablo.martin3846@example.com,+1-555-6000-351,M,1978-06-24,2025-08-17,Vancouver,Canada,Consumer,Bronze,2025-08-17,CUS|C003846|2025-08-17
+C003847,Giulia,Muller,giulia.muller3847@example.com,+1-555-7178-284,F,1970-04-30,2025-07-22,Paris,France,Consumer,Bronze,2025-07-22,CUS|C003847|2025-07-22
+C003848,Logan,Baker,logan.baker3848@example.com,+1-555-1702-295,F,1957-01-27,2025-09-12,Munich,Germany,Corporate,Bronze,2025-09-12,CUS|C003848|2025-09-12
+C003849,Omar,Evans,omar.evans3849@example.com,+1-555-5350-164,F,1977-08-25,2025-07-25,New York,United States,Small Business,Bronze,2025-07-25,CUS|C003849|2025-07-25
+C003850,Logan,Walker,logan.walker3850@example.com,+1-555-9306-554,M,1999-02-07,2025-07-11,Munich,Germany,Consumer,Bronze,2025-07-11,CUS|C003850|2025-07-11
+C003851,Ava,Evans,ava.evans3851@example.com,+1-555-8713-911,M,1974-01-17,2025-07-24,Madrid,Spain,Consumer,Bronze,2025-07-24,CUS|C003851|2025-07-24
+C003852,Harper,Scott,harper.scott3852@example.com,+1-555-5085-646,M,1969-07-18,2025-07-10,Manchester,United Kingdom,Corporate,Bronze,2025-07-10,CUS|C003852|2025-07-10
+C003853,Karim,Green,karim.green3853@example.com,+1-555-2954-924,M,2000-05-18,2025-07-19,Vancouver,Canada,Consumer,Bronze,2025-07-19,CUS|C003853|2025-07-19
+C003854,Giulia,Young,giulia.young3854@example.com,+1-555-3794-125,M,1972-11-27,2025-08-29,Manchester,United Kingdom,Consumer,Bronze,2025-08-29,CUS|C003854|2025-08-29
+C003855,Karim,Ali,karim.ali3855@example.com,+1-555-2983-387,F,1979-01-13,2025-08-14,Lyon,France,Corporate,Silver,2025-08-14,CUS|C003855|2025-08-14
+C003856,Ethan,Wilson,ethan.wilson3856@example.com,+1-555-2600-897,M,1997-11-21,2025-08-11,Berlin,Germany,Consumer,Bronze,2025-08-11,CUS|C003856|2025-08-11
+C003857,Olivia,Smith,olivia.smith3857@example.com,+1-555-9936-989,X,2004-03-23,2025-08-04,Houston,United States,Consumer,Bronze,2025-08-04,CUS|C003857|2025-08-04
+C003858,Nour,Green,nour.green3858@example.com,+1-555-9308-853,U,1959-05-03,2025-08-21,Toronto,Canada,Small Business,Bronze,2025-08-21,CUS|C003858|2025-08-21
+C003859,Emma,Rossi,emma.rossi3859@example.com,+1-555-2122-620,F,1953-05-21,2025-09-24,Los Angeles,United States,Consumer,Gold,2025-09-24,CUS|C003859|2025-09-24
+C003860,Amelia,Nelson,amelia.nelson3860@example.com,+1-555-3793-542,M,1968-05-30,2025-08-03,Paris,France,Consumer,Silver,2025-08-03,CUS|C003860|2025-08-03
+C003861,Giulia,Martin,giulia.martin3861@example.com,+1-555-8109-954,M,1973-07-01,2025-09-11,Houston,United States,Consumer,Bronze,2025-09-11,CUS|C003861|2025-09-11
+C003862,Lucas,Walker,john doe@mail.com,+1-555-4300-632,F,1950-08-15,2025-08-09,Toronto,Canada,Consumer,Bronze,2025-08-09,CUS|C003862|2025-08-09
+C003863,Hanna,Garcia,hanna.garcia3863@example.com,+1-555-5541-681,M,1957-04-05,2025-09-10,Seattle,United States,Consumer,Bronze,2025-08-21,CUS|C003863|2025-08-21
+C03864,Pablo,Dubois,pablo.dubois3864@example.com,+1-555-7670-668,F,1968-04-03,2025-07-30,Rome,Italy,Consumer,Bronze,2025-07-30,CUS|C003864|2025-07-30
+C003865,Mason,Baker,mason.baker3865@example.com,+1-555-2691-671,M,1980-12-25,2025-07-27,Munich,Germany,Consumer,Bronze,2025-07-27,CUS|C003865|2025-07-27
+C003866,Evelyn,Brown,evelyn.brown3866@example.com,+1-555-3865-190,M,1993-08-30,2025-07-09,Vancouver,Canada,Consumer,Bronze,2025-07-09,CUS|C003866|2025-07-09
+C003867,Oliver,Green,oliver.green3867@example.com,+1-555-9537-565,M,1963-11-12,2025-09-04,London,United Kingdom,Consumer,Platinum,2025-09-04,CUS|C003867|2025-09-04
+C003868,Felix,Rossi,felix.rossi3868@example.com,+1-555-9695-621,M,1980-05-15,2025-09-27,New York,United States,Consumer,Bronze,2025-09-27,CUS|C003868|2025-09-27
+C003869,Oliver,Schmidt,oliver.schmidt3869@example.com,+1-555-9701-622,F,1989-11-08,2025-09-17,Munich,Germany,Consumer,Bronze,2025-09-17,CUS|C003869|2025-09-17
+C003870,Logan,Taylor,logan.taylor3870@example.com,+1-555-3543-911,M,1990-03-13,2025-09-21,Manchester,United Kingdom,Consumer,Bronze,2025-09-21,CUS|C003870|2025-09-21
+C003871,Omar,Lopez,omar.lopez3871@example.com,+1-555-7909-704,F,1963-05-03,2025-08-01,Lyon,France,Consumer,Bronze,2025-08-01,CUS|C003871|2025-08-01
+C003872,Jonas,Allen,jonas.allen3872@example.com,+1-555-2624-980,F,1980-07-24,2025-08-25,Lyon,France,Small Business,Silver,2025-08-25,CUS|C003872|2025-08-25
+C003873,Mason,Garcia,mason.garcia3873@example.com,+1-555-1851-937,F,1994-09-15,2025-09-09,New York,United States,Consumer,Bronze,2025-09-09,CUS|C003873|2025-09-09
+C003874,Noah,Davies,noah.davies3874@example.com,+1-555-5537-820,U,1963-06-30,2025-09-10,Rome,Italy,Corporate,Bronze,2025-09-10,CUS|C003874|2025-09-10
+C003875,Mason,Brown,mason.brown3875@example.com,+1-555-4302-875,M,1975-07-26,2025-09-09,London,United Kingdom,Consumer,Bronze,2025-09-09,CUS|C003875|2025-09-09
+C003876,Marco,King,marco.king3876@example.com,+1-555-2150-591,F,1961-08-28,2025-08-27,London,United Kingdom,Corporate,Bronze,2025-08-27,CUS|C003876|2025-08-27
+C003877,Ethan,Kim,ethan.kim3877@example.com,+1-555-2085-822,M,2000-01-01,2025-09-11,Madrid,Spain,Consumer,Bronze,2025-09-11,CUS|C003877|2025-09-11
+C003878,Leo,Wilson,leo.wilson3878@example.com,+1-555-7764-707,F,1969-09-04,2025-08-23,Vancouver,Canada,Corporate,Bronze,2025-08-23,CUS|C003878|2025-08-23
+C003879,Nour,Allen,nour.allen3879@example.com,+1-555-2402-981,F,1981-09-19,2025-07-29,Toronto,Canada,Consumer,Bronze,2025-07-29,CUS|C003879|2025-07-29
+C003880,Hanna,Lewis,hanna.lewis3880@example.com,+1-555-3262-804,F,1980-06-06,2025-09-03,Houston,United States,Consumer,Bronze,2025-09-03,CUS|C003880|2025-09-03
+C003881,Jonas,Dubois,jonas.dubois3881@example.com,+1-555-8205-398,M,2000-09-27,2025-07-22,Houston,United States,Consumer,Silver,2025-07-22,CUS|C003881|2025-07-22
+C003882,Leo,Roberts,leo.roberts3882@example.com,+1-555-5401-373,M,1966-05-14,2025-08-14,Madrid,Spain,Small Business,Bronze,2025-08-14,CUS|C003882|2025-08-14
+C003883,Sophia,Green,sophia.green3883@example.com,+1-555-9471-277,F,2002-09-23,2025-09-10,Manchester,United Kingdom,Small Business,Silver,2025-09-10,CUS|C003883|2025-09-10
+C003884,Liam,Garcia,liam.garcia3884@example.com,+1-555-8178-838,M,1964-07-09,2025-09-14,Seattle,United States,Consumer,Silver,2025-09-14,CUS|C003884|2025-09-14
+C003886,Hugo,Nguyen,hugo.nguyen3886@example.com,+1-555-6226-979,M,1997-01-04,2025-08-22,Lyon,France,Small Business,Bronze,2025-08-22,CUS|C003886|2025-08-22
+C003887,Liam,Baker,liam.baker3887@example.com,+1-555-9231-311,F,1968-07-15,2025-09-25,Chicago,United States,Consumer,Bronze,2025-09-25,CUS|C003887|2025-09-25
+C003888,Pablo,Lewis,pablo.lewis3888@example.com,+1-555-5766-285,M,1953-11-03,2025-07-09,Rome,Italy,Corporate,Bronze,2025-07-09,CUS|C003888|2025-07-09
+C003889,Omar,Green,omar.green3889@example.com,+1-555-5936-633,M,1963-04-27,2025-09-10,Chicago,United States,Corporate,Bronze,2025-09-10,CUS|C003889|2025-09-10
+C003890,Liam,Kim,liam.kim3890@example.com,+1-555-7460-160,F,1980-04-08,2025-08-10,London,United Kingdom,Consumer,Bronze,2025-08-10,CUS|C003890|2025-08-10
+C003891,Leo,Thomas,leo.thomas3891@example.com,+1-555-1832-685,M,1952-07-28,2025-08-25,Rome,Italy,Consumer,Bronze,2025-08-25,CUS|C003891|2025-08-25
+C003892,Oliver,Kim,,+1-555-4173-181,M,1986-05-31,2025-07-03,Lyon,France,Consumer,Bronze,2025-07-03,CUS|C003892|2025-07-03
+C003893,Hugo,Scott,,+1-555-2497-622,M,1969-02-07,2025-07-30,Lyon,France,Consumer,Silver,2025-07-30,CUS|C003893|2025-07-30
+C003894,Marco,Kim,marco.kim3894@example.com,+1-555-8506-440,F,1982-06-22,2025-08-03,Vancouver,Canada,Consumer,Bronze,2025-08-03,CUS|C003894|2025-08-03
+C003895,Amelia,Allen,amelia.allen3895@example.com,+1-555-1350-481,M,1997-02-02,2025-09-08,Los Angeles,United States,Small Business,Bronze,2025-09-08,CUS|C003895|2025-09-08
+C003896,Nina,Hall,nina.hall3896@example.com,+1-555-7179-843,M,1960-05-06,2025-09-04,London,United Kingdom,Consumer,Bronze,2025-09-04,CUS|C003896|2025-09-04
+C003897,Elijah,Hassan,elijah.hassan3897@example.com,+1-555-1321-297,M,1970-01-05,2025-08-09,Manchester,United Kingdom,Consumer,Bronze,2025-08-09,CUS|C003897|2025-08-09
+C003898,Hugo,Thomas,hugo.thomas3898@example.com,+1-555-4950-987,M,1955-01-27,2025-07-22,Los Angeles,United States,Consumer,Silver,2025-07-22,CUS|C003898|2025-07-22
+C003899,Olivia,Hassan,olivia.hassan3899@example.com,+1-555-5821-320,U,1956-04-17,2025-09-26,Los Angeles,United States,Consumer,Bronze,2025-09-26,CUS|C003899|2025-09-26
+C003900,Omar,Kim,omar.kim3900@example.com,+1-555-8201-721,F,1952-09-28,2025-07-06,London,United Kingdom,Consumer,Bronze,2025-07-06,CUS|C003900|2025-07-06
+C003901,Adam,Baker,adam.baker3901@example.com,+1-555-3148-355,M,1968-10-25,2025-08-23,Toronto,Canada,Consumer,Bronze,2025-08-23,CUS|C003901|2025-08-23
+C003902,Oliver,Lewis,oliver.lewis3902@example.com,+1-555-2788-906,M,1958-11-20,2025-07-31,Vancouver,Canada,Consumer,Bronze,2025-07-31,CUS|C003902|2025-07-31
+C003903,Lucia,Lewis,lucia.lewis3903@example.com,+1-555-4305-861,M,1961-11-24,2025-08-04,Madrid,Spain,Consumer,Bronze,2025-08-04,CUS|C003903|2025-08-04
+,Felix,Green,felix.green3904@example.com,+1-555-6138-436,F,2002-04-09,2025-07-16,Lyon,France,Consumer,Silver,2025-07-16,CUS|C003904|2025-07-16
+C003905,Jack,Johnson,jack.johnson3905@example.com,+1-555-3674-651,F,1974-12-04,2025-08-08,Houston,United States,Consumer,Bronze,2025-08-08,CUS|C003905|2025-08-08
+C003906,Marco,Hall,marco.hall3906@example.com,+1-555-5568-223,M,1984-11-13,2025-09-08,London,United Kingdom,Consumer,Bronze,2025-08-19,CUS|C003906|2025-08-19
+C003907,Jonas,Hall,jonas.hall3907@example.com,+1-555-1133-631,F,1996-06-28,2025-08-24,Houston,United States,Consumer,Bronze,2025-08-24,CUS|C003907|2025-08-24
+C003908,Sophia,Lopez,sophia.lopez3908@example.com,+1-555-6301-698,M,1975-08-06,2025-09-17,New York,United States,Consumer,Bronze,2025-09-17,CUS|C003908|2025-09-17
+C003909,Ella,Schmidt,ella.schmidt3909@example.com,+1-555-8504-154,M,1982-07-03,2025-08-08,Seattle,United States,Consumer,Bronze,2025-08-08,CUS|C003909|2025-08-08
+C003910,Oliver,Taylor,oliver.taylor3910@example.com,+1-555-6473-358,M,1964-08-19,2025-09-09,London,United Kingdom,Consumer,Bronze,2025-09-09,CUS|C003910|2025-09-09
+C003911,Ava,Lopez,ava.lopez3911@example.com,+1-555-3030-358,M,1950-08-27,2025-07-31,London,United Kingdom,Consumer,Gold,2025-07-31,CUS|C003911|2025-07-31
+C003912,Olivia,Garcia,olivia.garcia3912@example.com,+1-555-6146-523,F,2003-09-06,2025-09-16,Paris,France,Consumer,Silver,2025-09-16,CUS|C003912|2025-09-16
+C003913,Nour,Baker,nour.baker3913@example.com,+1-555-8869-570,M,1992-02-20,2025-08-15,New York,United States,Consumer,Bronze,2025-08-15,CUS|C003913|2025-08-15
+C003914,Harper,Schmidt,harper.schmidt3914@example.com,+1-555-6280-503,U,1990-07-16,2025-09-17,Rome,Italy,Corporate,Platinum,2025-09-17,CUS|C003914|2025-09-17
+C003915,Grace,Hall,grace.hall3915@example.com,+1-555-5011-194,F,1992-12-28,2025-08-31,Chicago,United States,Consumer,Bronze,2025-08-31,CUS|C003915|2025-08-31
+C003916,Marco,Nelson,marco.nelson3916@example.com,+1-555-7736-171,M,1970-11-08,2025-07-29,Lyon,France,Consumer,Bronze,2025-07-29,CUS|C003916|2025-07-29
+C003917,Evelyn,Smith,evelyn.smith3917@example.com,+1-555-4242-245,F,1986-10-16,2025-07-17,Seattle,United States,Consumer,Bronze,2025-07-17,CUS|C003917|2025-07-17
+C003918,Olivia,Rossi,olivia.rossi3918@example.com,+1-555-7592-506,M,1974-11-01,2025-09-11,London,United Kingdom,Consumer,Bronze,2025-09-11,CUS|C003918|2025-09-11
+C003919,Grace,Bianchi,grace.bianchi3919@example.com,+1-555-5070-936,M,2000-07-10,2025-09-22,Toronto,Canada,Consumer,Bronze,2025-09-22,CUS|C003919|2025-09-22
+C003920,Hugo,Muller,hugo.muller3920@example.com,+1-555-1792-653,F,1956-11-03,2025-09-28,Los Angeles,United States,Small Business,Bronze,2025-09-28,CUS|C003920|2025-09-28
+C003921,Jonas,Muller,jonas.muller3921@example.com,+1-555-9726-109,F,2002-11-11,2025-07-21,Madrid,Spain,Consumer,Bronze,2025-07-21,CUS|C003921|2025-07-21
+C003922,Olivia,Hassan,olivia.hassan3922@example.com,+1-555-6814-508,F,1987-07-28,2025-09-15,New York,United States,Consumer,Bronze,2025-09-15,CUS|C003922|2025-09-15
+C003923,Harper,Dubois,harper.dubois3923@example.com,+1-555-2465-904,F,1961-12-08,2025-08-08,New York,United States,Corporate,Silver,2025-08-08,CUS|C003923|2025-08-08
+C003924,Omar,Scott,omar.scott3924@example.com,+1-555-6358-626,F,1963-01-17,2025-08-29,Vancouver,Canada,Consumer,Gold,2025-08-29,CUS|C003924|2025-08-29
+C003925,Amelia,Green,amelia.green3925@example.com,+1-555-8357-933,F,2001-03-12,2025-07-26,Lyon,France,Consumer,Bronze,2025-07-26,CUS|C003925|2025-07-26
+C003926,Grace,Walker,grace.walker3926@example.com,+1-555-1326-195,F,1973-01-04,2025-08-11,London,United Kingdom,Consumer,Bronze,2025-08-11,CUS|C003926|2025-08-11
+C003927,Amelia,Lewis,amelia.lewis3927@example.com,+1-555-1869-848,M,1955-11-11,2025-07-02,Houston,United States,Consumer,Bronze,2025-07-02,CUS|C003927|2025-07-02
+C003928,Lucia,Lopez,lucia.lopez3928@example.com,+1-555-3958-753,M,1962-08-11,2025-07-28,Seattle,United States,Consumer,Bronze,2025-07-28,CUS|C003928|2025-07-28
+C003929,Nour,Hassan,nour.hassan3929@example.com,+1-555-8036-865,M,1955-07-11,2025-07-29,Lyon,France,Consumer,Bronze,2025-07-29,CUS|C003929|2025-07-29
+C003930,Giulia,Schmidt,giulia.schmidt3930@example.com,+1-555-8136-366,M,1954-08-25,2025-07-10,Madrid,Spain,Consumer,Silver,2025-07-10,CUS|C003930|2025-07-10
+C003931,Amelia,Adams,amelia.adams3931@example.com,+1-555-2876-407,F,1979-12-17,2025-07-28,Toronto,Canada,Small Business,Bronze,2025-07-28,CUS|C003931|2025-07-28
+C003932,Layla,King,layla.king3932@example.com,+1-555-3054-949,U,1987-12-08,2025-09-21,New York,United States,Consumer,Gold,2025-09-21,CUS|C003932|2025-09-21
+C003933,Evelyn,Adams,evelyn.adams3933@example.com,+1-555-5648-828,M,1979-11-19,2025-07-10,Houston,United States,Consumer,Bronze,2025-07-10,CUS|C003933|2025-07-10
+C003934,Ella,Davies,ella.davies3934@example.com,+1-555-9240-990,F,1951-08-28,2025-08-17,Paris,France,Small Business,Silver,2025-08-17,CUS|C003934|2025-08-17
+C003935,Jack,Taylor,jack.taylor3935@example.com,+1-555-6665-787,F,1974-03-04,2025-09-12,Paris,France,Consumer,Bronze,2025-08-23,CUS|C003935|2025-08-23
+C003936,Olivia,King,olivia.king3936@example.com,+1-555-2780-198,F,1981-04-16,2025-09-14,London,United Kingdom,Consumer,Bronze,2025-09-14,CUS|C003936|2025-09-14
+C003937,Liam,Garcia,liam.garcia3937@example.com,+1-555-2946-423,F,1983-12-19,2025-08-09,Houston,United States,Corporate,Bronze,2025-08-09,CUS|C003937|2025-08-09
+C003938,Lucas,Johnson,lucas.johnson3938@example.com,+1-555-6249-360,F,1955-06-28,2025-09-13,Los Angeles,United States,Consumer,Bronze,2025-09-13,CUS|C003938|2025-09-13
+C003939,Karim,Taylor,karim.taylor3939@example.com,+1-555-8736-673,F,1951-05-10,2025-08-13,Munich,Germany,Consumer,Bronze,2025-08-13,CUS|C003939|2025-08-13
+C003940,Ella,Martin,ella.martin3940@example.com,+1-555-4050-863,F,1984-11-04,2025-07-19,New York,United States,Small Business,Bronze,2025-07-19,CUS|C003940|2025-07-19
+C003941,Nour,Clark,nour.clark3941@example.com,+1-555-7268-938,M,1995-04-22,2025-08-08,Berlin,Germany,Consumer,Bronze,2025-08-08,CUS|C003941|2025-08-08
+C003942,Marco,Garcia,marco.garcia3942@example.com,+1-555-4759-708,M,2002-01-28,2025-08-07,Houston,United States,Consumer,Bronze,2025-08-07,CUS|C003942|2025-08-07
+C003943,Yara,Adams,yara.adams3943@example.com,+1-555-9330-461,F,1999-01-26,2025-08-26,Manchester,United Kingdom,Corporate,Bronze,2025-08-26,CUS|C003943|2025-08-26
+C003944,Liam,Kim,liam.kim3944@example.com,+1-555-8901-284,F,1995-09-25,2025-08-01,Berlin,Germany,Consumer,Bronze,2025-08-01,CUS|C003944|2025-08-01
+C003945,Oliver,King,oliver.king3945@example.com,+1-555-6920-746,F,1996-11-20,2025-08-07,Vancouver,Canada,Consumer,Bronze,2025-08-07,CUS|C003945|2025-08-07
+C003946,Marco,Hassan,marco.hassan3946@example.com,+1-555-6594-989,M,1978-08-27,2025-09-25,Berlin,France,Consumer,Bronze,2025-09-25,CUS|C003946|2025-09-25
+C003947,Mason,Wright,mason.wright3947@example.com,+1-555-2628-647,F,1995-07-16,2025-08-27,Toronto,Canada,Consumer,Silver,2025-08-27,CUS|C003947|2025-08-27
+C03948,Adam,Brown,adam.brown3948@example.com,+1-555-3165-135,F,1961-05-20,2025-07-06,Seattle,United States,Consumer,Silver,2025-07-06,CUS|C003948|2025-07-06
+C003949,Giulia,Hassan,giulia.hassan3949@example.com,+1-555-4410-694,M,1985-10-15,2025-08-03,Rome,Italy,Consumer,Bronze,2025-08-03,CUS|C003949|2025-08-03
+C003950,Mason,Brown,mason.brown3950@example.com,+1-555-3441-405,F,1972-11-29,2025-08-04,New York,United States,Consumer,Bronze,2025-08-04,CUS|C003950|2025-08-04
+C003951,Pablo,Davies,pablo.davies3951@example.com,+1-555-9870-768,F,1950-01-14,2025-07-16,Chicago,United States,Consumer,Bronze,2025-07-16,CUS|C003951|2025-07-16
+C003952,Lucia,Schmidt,lucia.schmidt3952@example.com,+1-555-2179-852,M,1972-09-01,2025-07-17,Rome,Italy,Consumer,Gold,2025-07-17,CUS|C003952|2025-07-17
+C003953,Chloe,Allen,chloe.allen3953@example.com,+1-555-7886-381,F,1952-08-14,2025-09-01,Paris,France,Consumer,Bronze,2025-09-01,CUS|C003953|2025-09-01
+C003954,Felix,Lewis,felix.lewis3954@example.com,+1-555-3214-817,F,1998-10-12,2025-08-01,Chicago,United States,Corporate,Silver,2025-08-01,CUS|C003954|2025-08-01
+C003955,Ethan,Smith,ethan.smith3955@example.com,+1-555-1084-177,F,1957-03-08,2025-09-20,Madrid,Spain,Consumer,Bronze,2025-09-20,CUS|C003955|2025-09-20
+C003956,Noah,Taylor,noah.taylor3956@example.com,+1-555-9065-402,M,1984-05-18,2025-08-18,Paris,France,Consumer,Bronze,2025-08-18,CUS|C003956|2025-08-18
+C003957,Hugo,Johnson,hugo.johnson3957@example.com,+1-555-5862-251,F,1971-02-05,2025-07-13,Vancouver,Canada,Consumer,Bronze,2025-07-13,CUS|C003957|2025-07-13
+C003958,Grace,Young,grace.young3958@example.com,+1-555-5130-387,F,1953-06-03,2025-08-18,New York,United States,Consumer,Bronze,2025-08-18,CUS|C003958|2025-08-18
+C003959,Evelyn,Baker,evelyn.baker3959@example.com,+1-555-8424-641,F,1964-10-05,2025-07-10,Seattle,United States,Consumer,Bronze,2025-07-10,CUS|C003959|2025-07-10
+C003960,Mason,Johnson,mason.johnson3960@example.com,+1-555-9253-776,M,1997-10-28,2025-07-06,Paris,France,Consumer,Bronze,2025-07-06,CUS|C003960|2025-07-06
+C001448,Sophia,Green,sophia.green1448@example.com,+1-555-8933-268,M,1996-10-15,2023-12-30,New York,United States,Consumer,Bronze,2025-09-11,CUS|C001448|2025-09-11
+C003236,Liam,Baker,liam.baker3236@example.com,+1-555-3089-921,F,15/03/1990,2025-05-20,Rome,Italy,Consumer,Bronze,2025-09-23,CUS|C003236|2025-09-23
+C001650,Olivia,Schmidt,olivia.schmidt1650@example.com,+1-555-8940-902,M,1961-06-20,2024-02-17,Manchester,United Kingdom,Consumer,Gold,2025-08-23,CUS|C001650|2025-08-23
+C001135,Jonas,Nelson,jonas.nelson1135@example.com,+1-555-3921-620,M,1954-01-05,2023-07-28,Chicago,United States,Consumer,Silver,2025-07-30,CUS|C001135|2025-07-30
+C001961,Ava,Schmidt,ava.schmidt001961.6@example.com,+1-555-5901-449,F,1962-10-17,2024-05-09,Los Angeles,United States,Consumer,Silver,2025-07-17,CUS|C001961|2025-07-17
+C002689,Giulia,Evans,mason.lewis3782@example.com,+1-555-8893-838,F,1972-08-12,2024-12-27,Toronto,Canada,Corporate,Silver,2025-07-20,CUS|C002689|2025-07-20
+C002862,Pablo,Dubois,pablo.dubois2862@example.com,+1-555-6681-612,M,1992-12-16,2025-03-17,Seattle,United States,Small Business,Platinum,2025-08-31,CUS|C002862|2025-08-31
+C001811,Marco,Smith,marco.smith1811@example.com,+1-555-5113-196,M,1950-10-04,2024-03-18,Madrid,Spain,Consumer,Bronze,2025-09-22,CUS|C001811|2025-09-22
+C003123,Ethan,Bianchi,ethan.bianchi3123@example.com,+1-555-2198-940,F,1972-01-23,2025-03-23,Vancouver,Canada,Consumer,Silver,2025-07-15,CUS|C003123|2025-07-15
+C001387,Ella,Kim,ella.kim1387@example.com,+1-555-6532-528,M,1972-11-21,2023-10-05,New York,United States,Consumer,Bronze,2025-08-27,CUS|C001387|2025-08-27
+C002275,Nour,Baker,nour.baker2275@example.com,+1-555-4660-641,M,1981-05-29,2024-08-14,Rome,Italy,Consumer,Bronze,2025-08-20,CUS|C002275|2025-08-20
+C002656,Mia,Muller,mia.muller2656@example.com,+1-555-9495-950,F,1952-04-25,2024-10-11,Los Angeles,United States,Small Business,Bronze,2025-09-06,CUS|C002656|2025-09-06
+C001560,Hanna,Schmidt,john doe@mail.com,+1-555-7228-115,M,1957-01-21,2024-03-11,Madrid,Spain,Small Business,Gold,2025-08-05,CUS|C001560|2025-08-05
+C001917,Giulia,Davies,giulia.davies1917@example.com,+1-555-2422-706,M,1950-07-09,2024-06-28,Seattle,United States,Consumer,Silver,2025-08-09,CUS|C001917|2025-08-09
+C003190,Mia,Martin,mia.martin3190@example.com,+1-555-3338-435,M,1964-04-01,2025-03-04,Seattle,United States,Consumer,Bronze,2025-08-30,CUS|C003190|2025-08-30
+C001536,Mia,Rossi,mia.rossi1536@example.com,+1-555-3040-731,M,1978-07-09,2023-12-23,Toronto,Canada,Small Business,Bronze,2025-09-16,CUS|C001536|2025-09-16
+C001898,Ella,Davies,ella.davies1898@example.com,+1-555-4328-558,M,1958-10-10,2024-06-15,Los Angeles,United States,Consumer,Silver,2025-08-24,CUS|C001898|2025-08-24
+C002500,Marco,Kim,marco.kim2500@example.com,+1-555-9189-370,U,1980-07-12,2024-07-15,Paris,Germany,Corporate,Bronze,2025-08-12,CUS|C002500|2025-08-12
+C000088,Ella,Wilson,ella.wilson88@example.com,+1-555-2667-918,F,1966-10-10,2023-02-16,Munich,Germany,Consumer,Bronze,2025-08-29,CUS|C000088|2025-08-29
+C000942,Sophia,Thomas,sophia.thomas942@example.com,+1-555-8281-542,F,1957-10-17,2023-04-18,Seattle,United States,Consumer,Silver,2025-07-24,CUS|C000942|2025-07-24
+C003397,Jonas,Smith,jonas.smith3397@example.com,+1-555-6401-973,F,1995-07-25,2025-04-06,Manchester,United Kingdom,Consumer,Silver,2025-07-23,CUS|C003397|2025-07-23
+C003086,Elijah,Green,elijah.green3086@example.com,+1-555-5860-306,M,1985-05-15,2025-01-08,Houston,United States,Consumer,Silver,2025-08-28,CUS|C003086|2025-08-28
+C000941,Olivia,Lewis,olivia.lewis941@example.com,+1-555-4328-388,U,2001-03-29,2023-05-25,Paris,France,Consumer,Silver,2025-08-18,CUS|C000941|2025-08-18
+C001684,Harper,Nelson,harper.nelson1684@example.com,+1-555-5417-202,M,1959-04-19,2024-01-02,Rome,Italy,Corporate,Bronze,2025-09-11,CUS|C001684|2025-09-11
+C002651,Harper,Rossi,harper.rossi2651@example.com,+1-555-6068-726,M,1989-02-25,2024-12-16,London,United Kingdom,Corporate,Silver,2025-09-01,CUS|C002651|2025-09-01
+C001944,Liam,Green,liam.green1944@example.com,+1-555-4140-929,F,1965-11-28,2024-06-05,Madrid,Spain,Small Business,Bronze,2025-07-29,CUS|C001944|2025-07-29
+C003072,Harper,Taylor,harper.taylor003072.9@example.com,+1-555-2461-619,F,1965-11-02,2025-01-10,Munich,Germany,Corporate,Bronze,2025-08-17,CUS|C003072|2025-08-17
+C001341,Yara,Kim,yara.kim1341@example.com,+1-555-9079-333,M,2000-06-16,2023-10-03,Vancouver,Canada,Consumer,Bronze,2025-09-19,CUS|C001341|2025-09-19
+C002670,Marco,Young,marco.young2670@example.com,+1-555-8422-816,M,1976-05-07,2024-11-22,Chicago,United States,Consumer,Silver,2025-07-05,CUS|C002670|2025-07-05
+C002484,Giulia,Ali,giulia.ali2484@example.com,+1-555-2788-702,F,1986-01-01,2024-07-05,Paris,France,Consumer,Bronze,2025-07-21,CUS|C002484|2025-07-21
+C003165,Yara,Kim,yara.kim3165@example.com,+1-555-9261-285,F,1990-01-20,2025-03-02,Houston,United States,Corporate,Silver,2025-08-01,CUS|C003165|2025-08-01
+C003071,Oliver,Thomas,oliver.thomas3071@example.com,+1-555-1442-755,M,1984-01-07,2025-01-02,London,United Kingdom,Small Business,Bronze,2025-07-04,CUS|C003071|2025-07-04
+C001168,Jack,Dubois,jack.dubois1168@example.com,+1-555-9411-386,U,1952-02-08,2023-09-01,Seattle,United States,Small Business,Bronze,2025-07-03,CUS|C001168|2025-07-03
+C003239,Jonas,Wilson,jonas.wilson3239@example.com,+1-555-6693-467,F,1959-11-08,2025-06-28,Toronto,Canada,Small Business,Bronze,2025-09-21,CUS|C003239|2025-09-21
+C002062,Ella,Thomas,ella.thomas2062@example.com,+1-555-4436-471,M,1974-04-02,2024-06-07,Munich,Germany,Consumer,Silver,2025-08-26,CUS|C002062|2025-08-26
+C002544,Chloe,Dubois,chloe.dubois2544@example.com,+1-555-2155-350,F,1971-01-21,2024-11-29,Chicago,United States,Consumer,Bronze,2025-08-14,CUS|C002544|2025-08-14
+C000347,Amelia,Young,amelia.young347@example.com,+1-555-9051-585,M,1967-05-04,2023-01-29,New York,United States,Consumer,Gold,2025-09-18,CUS|C000347|2025-09-18
+C003513,Marco,Taylor,marco.taylor3513@example.com,+1-555-9224-558,M,1994-08-30,2025-04-02,Berlin,Germany,Small Business,Bronze,2025-09-19,CUS|C003513|2025-09-19
+C000085,Marco,Nguyen,marco.nguyen85@example.com,+1-555-2100-407,M,1960-04-29,2023-01-03,Madrid,Spain,Consumer,Bronze,2025-07-19,CUS|C000085|2025-07-19
+C003449,Chloe,Schmidt,chloe.schmidt3449@example.com,+1-555-8231-441,M,1976-09-29,2025-05-03,New York,United States,Consumer,Bronze,2025-09-22,CUS|C003449|2025-09-22
+C002459,Marco,Evans,marco.evans2459@example.com,+1-555-5169-847,U,2002-12-02,2024-09-01,Paris,France,Small Business,Gold,2025-09-01,CUS|C002459|2025-09-01
+C003209,Jack,Wilson,jack.wilson3209@example.com,+1-555-9951-339,M,1981-06-05,2025-01-24,Paris,France,Consumer,Silver,2025-07-20,CUS|C003209|2025-07-20
+C002606,Hugo,Green,hugo.green2606@example.com,+1-555-6006-109,M,1950-02-17,2024-11-02,London,United Kingdom,Consumer,Silver,2025-09-14,CUS|C002606|2025-09-14
+C001168,Jack,Dubois,jack.dubois1168@example.com,+1-555-9411-386,U,1952-02-08,2023-09-01,Seattle,United States,Small Business,Bronze,2025-07-03,CUS|C001168|2025-07-03
+C003022,Harper,Schmidt,harper.schmidt3022@example.com,+1-555-8952-964,M,1970-12-27,2025-03-16,Manchester,United Kingdom,Consumer,Silver,2025-07-10,CUS|C003022|2025-07-10
+C002609,Mason,Nelson,mason.nelson2609@example.com,+1-555-1058-700,M,1958-08-09,2024-10-16,Toronto,Canada,Consumer,Silver,2025-08-16,CUS|C002609|2025-08-16
+C002462,Olivia,Brown,olivia.brown2462@example.com,+1-555-2718-548,F,1984-05-19,2024-08-28,Berlin,Germany,VIP,Bronze,2025-09-16,CUS|C002462|2025-09-16
+C003535,Amelia,Brown,amelia.brown3535@example.com,+1-555-4135-177,M,1968-07-08,2025-04-14,London,United Kingdom,Small Business,Bronze,2025-09-19,CUS|C003535|2025-09-19
+C002639,Marco,Walker,marco.walker2639@example.com,+1-555-5300-708,F,1966-11-25,2024-10-18,Houston,United States,Consumer,Bronze,2025-09-03,CUS|C002639|2025-09-03
+C000909,Hanna,Garcia,hanna.garcia000909.6@example.com,+1-555-4246-354,F,1961-01-05,2023-05-18,Paris,France,Small Business,Silver,2025-07-12,CUS|C000909|2025-07-12
+C003132,Mason,Thomas,mason.thomas3132@example.com,+1-555-6145-676,F,1951-04-14,2025-03-01,Paris,France,Small Business,Silver,2025-07-17,CUS|C003132|2025-07-17
+C003475,Marco,Thomas,marco.thomas3475@example.com,+1-555-5009-215,F,2004-11-29,2025-06-08,Seattle,United States,Corporate,Bronze,2025-07-03,CUS|C003475|2025-07-03
+C002037,Nour,Adams,nour.adams2037@example.com,+1-555-3736-538,M,1962-05-10,2024-05-18,Rome,Italy,Corporate,Platinum,2025-07-24,CUS|C002037|2025-07-24
+C002232,Chloe,Taylor,chloe.taylor2232@example.com,+1-555-2414-411,F,1983-10-28,2024-07-03,Toronto,Canada,Corporate,Bronze,2025-09-04,CUS|C002232|2025-09-04
+C001180,Jonas,Hassan,jonas.hassan1180@example.com,+1-555-4575-536,M,1980-12-06,2023-07-31,Toronto,Canada,Consumer,Silver,2025-08-22,CUS|C001180|2025-08-22
+C002277,Karim,Nguyen,karim.nguyen2277@example.com,+1-555-4603-805,M,1952-10-21,2024-08-23,Los Angeles,United States,Consumer,Silver,2025-07-07,CUS|C002277|2025-07-07
+C001700,Karim,Nguyen,karim.nguyen001700.7@example.com,+1-555-5208-709,M,1974-12-10,2024-03-23,Toronto,Canada,Consumer,Bronze,2025-07-04,CUS|C001700|2025-07-04
+C001317,Lucas,Rossi,lucas.rossi001317.9@example.com,+1-555-4996-589,M,1986-12-19,2023-10-10,Manchester,United Kingdom,Corporate,Silver,2025-07-08,CUS|C001317|2025-07-08
+C000677,Giulia,Ali,giulia.ali677@example.com,+1-555-8431-390,M,2004-05-15,2023-03-03,Chicago,United States,Consumer,Silver,2025-07-11,CUS|C000677|2025-07-11
+C000908,Omar,Adams,omar.adams908@example.com,+1-555-2710-155,M,1986-11-10,2023-06-30,Berlin,Germany,Corporate,Bronze,2025-07-28,CUS|C000908|2025-07-28
+C003250,Giulia,Lewis,giulia.lewis3250@example.com,+1-555-7415-735,F,1964-11-29,2025-06-17,Manchester,United Kingdom,Consumer,Silver,2025-07-26,CUS|C003250|2025-07-26
+C000178,Nour,Hassan,nour.hassan178@example.com,+1-555-5890-800,M,1955-09-23,2023-02-13,Seattle,United States,Consumer,Gold,2025-09-11,CUS|C000178|2025-09-11
+C002269,Lucia,Walker,lucia.walker2269@example.com,+1-555-6156-376,F,1980-12-25,2024-09-24,Vancouver,Canada,Corporate,Bronze,2025-08-01,CUS|C002269|2025-08-01
+C000019,Logan,Taylor,logan.taylor19@example.com,+1-555-8871-274,F,1984-02-10,2023-01-19,Madrid,Spain,Small Business,Silver,2025-08-25,CUS|C000019|2025-08-25
+C001209,Nour,Adams,nour.adams1209@example.com,+1-555-3689-506,M,1998-02-09,2023-07-01,Rome,Italy,Consumer,Gold,2025-09-05,CUS|C001209|2025-09-05
+C001322,Oliver,Evans,oliver.evans1322@example.com,+1-555-1065-209,F,1953-10-25,2023-11-30,Lyon,France,Consumer,Silver,2025-08-26,CUS|C001322|2025-08-26
+C003539,Evelyn,Green,evelyn.green3539@example.com,+1-555-9915-196,M,1972-01-29,2025-05-04,Lyon,France,Corporate,Bronze,2025-08-01,CUS|C003539|2025-08-01
+C000895,Hanna,Ali,hanna.ali895@example.com,+1-555-2653-220,F,1954-08-14,2023-06-16,Manchester,United Kingdom,Consumer,Silver,2025-09-01,CUS|C000895|2025-09-01
+C000808,Omar,Smith,omar.smith808@example.com,+1-555-3465-569,F,1994-10-22,2023-05-11,Seattle,United States,Consumer,Bronze,2025-08-03,CUS|C000808|2025-08-03
+C001106,Marco,Lewis,marco.lewis1106@example.com,+1-555-3608-272,M,1960-01-01,2023-07-25,Paris,France,Consumer,Bronze,2025-08-24,CUS|C001106|2025-08-24
+C000887,Hanna,Rossi,hanna.rossi887@example.com,+1-555-3120-814,M,2002-02-06,2023-05-15,Berlin,Germany,Consumer,Silver,2025-08-19,CUS|C000887|2025-08-19
+C000102,Giulia,Baker,giulia.baker102@example.com,+1-555-6362-695,M,2031-05-05,2023-02-28,Chicago,United States,Consumer,Bronze,2025-09-07,CUS|C000102|2025-09-07
+C001103,Jack,Muller,jack.muller1103@example.com,+1-555-4430-671,F,1999-02-06,2023-09-21,Toronto,Canada,Consumer,Silver,2025-08-07,CUS|C001103|2025-08-07
+C002580,Giulia,Lopez,giulia.lopez2580@example.com,+1-555-7761-976,F,1982-07-20,2024-11-10,New York,United States,Consumer,Bronze,2025-09-18,CUS|C002580|2025-09-18
+C003447,Amelia,Nelson,amelia.nelson3447@example.com,+1-555-4669-768,F,1991-05-20,2025-05-20,Seattle,United States,Corporate,Silver,2025-08-06,CUS|C003447|2025-08-06
+C002296,Harper,Bianchi,harper.bianchi2296@example.com,+1-555-7686-801,F,1981-03-21,2024-08-08,Munich,Germany,Consumer,Silver,2025-08-08,CUS|C002296|2025-08-08
+C000728,Jack,Smith,jack.smith728@example.com,+1-555-9414-830,M,1961-05-03,2023-04-19,Berlin,Germany,Consumer,Bronze,2025-09-20,CUS|C000728|2025-09-20
+C000107,Oliver,Roberts,oliver.roberts107@example.com,+1-555-4705-631,F,1950-11-01,2023-01-02,Los Angeles,United States,Consumer,Bronze,2025-08-20,CUS|C000107|2025-08-20
+C003318,Mia,Adams,mia.adams3318@example.com,+1-555-1233-341,U,1986-05-10,2025-05-10,Berlin,Germany,Consumer,Silver,2025-08-08,CUS|C003318|2025-08-08
+C001953,Mia,Adams,mia.adams1953@example.com,+1-555-2526-436,M,1990-04-06,2024-04-06,Chicago,United States,Small Business,Silver,2025-07-04,CUS|C001953|2025-07-04
+C003577,Marco,Walker,marco.walker3577@example.com,+1-555-5766-176,M,1975-02-19,2025-04-27,Seattle,United States,Corporate,Bronze,2025-09-20,CUS|C003577|2025-09-20
+C000133,Noah,Martin,noah.martin000133.8@example.com,+1-555-9057-924,M,1972-04-08,2023-02-15,Berlin,Germany,Consumer,Bronze,2025-08-12,CUS|C000133|2025-08-12
+C000009,Nour,Adams,nour.adams9@example.com,+1-555-2739-426,M,1960-12-28,2023-02-04,Vancouver,Canada,Consumer,Bronze,2025-07-22,CUS|C000009|2025-07-22
+C000097,Ava,Wright,ava.wright000097.1@example.com,+1-555-9938-926,F,1968-10-30,2023-03-17,Paris,France,Corporate,Bronze,2025-09-14,CUS|C000097|2025-09-14
+C000643,Layla,Garcia,layla.garcia643@example.com,+1-555-7867-535,F,1986-03-10,2023-03-30,Manchester,United Kingdom,Consumer,Bronze,2025-08-09,CUS|C000643|2025-08-09
+C001658,Mia,Schmidt,mia.schmidt1658@example.com,+1-555-3926-851,U,1986-05-03,2024-01-08,Vancouver,Canada,Consumer,Platinum,2025-08-03,CUS|C001658|2025-08-03
+C003243,Mia,King,mia.king3243@example.com,+1-555-8389-965,F,2031-05-05,2025-06-11,Madrid,Spain,Consumer,Silver,2025-08-18,CUS|C003243|2025-08-18
+C001976,Hugo,Ali,hugo.ali1976@example.com,+1-555-3617-860,F,1962-02-24,2024-05-08,London,United Kingdom,Consumer,Bronze,2025-08-31,CUS|C001976|2025-08-31
+C001467,Noah,Nguyen,noah.nguyen1467@example.com,+1-555-3333-733,M,1990-09-10,2023-11-18,Houston,United States,Consumer,Silver,2025-07-14,CUS|C001467|2025-07-14
+C001415,Ava,Baker,ava.baker1415@example.com,+1-555-8768-493,F,1964-06-10,2023-12-12,Toronto,Canada,Corporate,Bronze,2025-09-05,CUS|C001415|2025-09-05
+C001095,Lucia,Hassan,lucia.hassan1095@example.com,+1-555-4680-635,M,2004-02-16,2023-09-15,Los Angeles,United States,Consumer,Silver,2025-09-10,CUS|C001095|2025-09-10
+C001885,Amelia,Davies,amelia.davies001885.9@example.com,+1-555-9079-829,M,1984-10-10,2024-04-29,Paris,France,Small Business,Silver,2025-08-20,CUS|C001885|2025-08-20
+C001458,Logan,Wilson,logan.wilson1458@example.com,+1-555-4873-234,F,1960-05-20,2023-11-11,Madrid,Spain,Consumer,Silver,2025-07-29,CUS|C001458|2025-07-29
+C000845,Felix,Wright,pablo.schmidt3596@example.com,+1-555-3004-634,F,2001-11-05,2023-06-01,Munich,Germany,Consumer,Silver,2025-07-01,CUS|C000845|2025-07-01
+C003425,Ethan,Nelson,ethan.nelson3425@example.com,+1-555-4773-696,F,1997-12-05,2025-06-02,Manchester,United Kingdom,Small Business,Gold,2025-07-14,CUS|C003425|2025-07-14
+C002991,Felix,Schmidt,felix.schmidt2991@example.com,+1-555-5203-301,M,1959-01-04,2025-02-22,Manchester,United Kingdom,Small Business,Silver,2025-08-02,CUS|C002991|2025-08-02
+C003270,Adam,Nguyen,adam.nguyen3270@example.com,+1-555-4764-519,M,1997-08-23,2025-06-03,Manchester,United Kingdom,Consumer,Gold,2025-08-29,CUS|C003270|2025-08-29
+C002597,Adam,Roberts,adam.roberts2597@example.com,+1-555-9376-577,M,1965-05-14,2024-10-15,New York,United States,Small Business,Silver,2025-08-13,CUS|C002597|2025-08-13
+C001834,Ava,Thomas,ava.thomas1834@example.com,+1-555-1532-602,M,2000-11-21,2024-01-17,Chicago,United States,Consumer,Bronze,2025-07-17,CUS|C001834|2025-07-17
+C003394,Liam,Evans,liam.evans3394@example.com,+1-555-5419-640,F,1965-01-21,2025-06-14,Paris,France,Consumer,Silver,2025-08-21,CUS|C003394|2025-08-21
+C001216,Mason,Evans,mason.evans1216@example.com,+1-555-1877-476,M,1967-02-12,2023-08-24,Paris,France,Small Business,Silver,2025-09-05,CUS|C001216|2025-09-05
+C003329,Olivia,King,olivia.king3329@example.com,+1-555-8106-555,M,1998-07-11,2025-05-14,Houston,United States,Corporate,Silver,2025-07-15,CUS|C003329|2025-07-15
+C003001,Emma,Kim,emma.kim3001@example.com,+1-555-5246-583,F,1954-07-18,2025-02-23,New York,United States,Consumer,Silver,2025-09-14,CUS|C003001|2025-09-14
+C000373,Ethan,Davies,ethan.davies373@example.com,+1-555-8270-618,M,1993-04-20,2023-03-06,Chicago,United States,Consumer,Silver,2025-08-31,CUS|C000373|2025-08-31
+C001793,Evelyn,Roberts,evelyn.roberts1793@example.com,+1-555-8771-414,M,1978-04-10,2024-02-14,Chicago,United States,Consumer,Silver,2025-07-10,CUS|C001793|2025-07-10
+C000882,Lucia,Lewis,lucia.lewis882@example.com,+1-555-5508-500,M,1959-08-19,2023-05-30,Vancouver,Canada,Small Business,Silver,2025-07-14,CUS|C000882|2025-07-14
+C002230,Mia,Nelson,mia.nelson2230@example.com,+1-555-3326-417,M,1979-11-19,2024-08-03,Toronto,Canada,Small Business,Silver,2025-09-23,CUS|C002230|2025-09-23
+C000583,Giulia,Green,giulia.green583@example.com,+1-555-1534-864,M,2000-02-26,2023-02-17,Munich,Germany,Corporate,Bronze,2025-09-09,CUS|C000583|2025-09-09
+C001433,Jack,Adams,jack.adams001433.4@example.com,+1-555-2613-237,M,2004-05-01,2023-11-13,Madrid,Spain,Consumer,Silver,2025-08-11,CUS|C001433|2025-08-11
+C000337,Elijah,Johnson,elijah.johnson337@example.com,+1-555-5792-988,F,1984-09-04,2023-01-30,Vancouver,Canada,Consumer,Silver,2025-09-21,CUS|C000337|2025-09-21
+C000434,Pablo,Baker,pablo.baker434@example.com,+1-555-3888-263,F,1953-11-13,2023-01-07,Munich,Germany,Consumer,Gold,2025-07-04,CUS|C000434|2025-07-04
+C001988,Yara,Clark,yara.clark1988@example.com,+1-555-2285-374,M,1967-04-12,2024-05-03,New York,United States,Corporate,Bronze,2025-08-11,CUS|C001988|2025-08-11
+C003450,Oliver,Kim,oliver.kim3450@example.com,+1-555-7442-510,M,1951-06-25,2025-04-08,Munich,Germany,Consumer,Bronze,2025-07-03,CUS|C003450|2025-07-03
+C000590,Hanna,Dubois,hanna.dubois000590.8@example.com,+1-555-6718-905,F,1960-10-16,2023-03-26,Rome,Italy,Small Business,Platinum,2025-08-03,CUS|C000590|2025-08-03
+C003457,Nina,Hassan,nina.hassan3457@example.com,+1-555-2240-468,F,1957-07-02,2025-06-28,Los Angeles,United States,Small Business,Platinum,2025-09-06,CUS|C003457|2025-09-06
+C002676,Jack,Muller,jack.muller2676@example.com,+1-555-1920-388,M,1975-07-02,2024-10-15,London,United Kingdom,Consumer,Bronze,2025-08-23,CUS|C002676|2025-08-23
+C000219,Felix,Hassan,felix.hassan000219.8@example.com,+1-555-2633-141,M,1959-07-21,2023-01-04,Vancouver,Canada,Consumer,Diamond,2025-08-09,CUS|C000219|2025-08-09
+C000804,Nina,Bianchi,nina.bianchi000804.5@example.com,+1-555-5024-683,M,1962-09-19,2023-04-09,Los Angeles,United States,Small Business,Bronze,2025-09-05,CUS|C000804|2025-09-05
+C003552,Nour,Hassan,nour.hassan3552example.com,+1-555-4845-756,M,1998-03-06,2025-05-22,Lyon,France,Consumer,Silver,2025-07-15,CUS|C003552|2025-07-15
+C003412,Hugo,Dubois,hugo.dubois3412@example.com,+1-555-3912-479,F,2003-08-23,2025-05-24,Manchester,United Kingdom,Consumer,Bronze,2025-08-01,CUS|C003412|2025-08-01
+C001465,Adam,Scott,adam.scott1465@example.com,+1-555-6652-124,F,1992-04-25,2023-11-21,Los Angeles,United States,Consumer,Silver,2025-08-28,CUS|C001465|2025-08-28
+C002137,Pablo,Lewis,pablo.lewis2137@example.com,+1-555-4590-355,M,2002-03-07,2024-06-29,Toronto,Canada,Consumer,Gold,2025-07-06,CUS|C002137|2025-07-06
+C000684,Yara,Young,yara.young000684.8@example.com,+1-555-1841-184,M,1957-12-22,2023-01-14,Munich,Germany,Consumer,Silver,2025-09-07,CUS|C000684|2025-09-07
+C000374,Hanna,Ali,hanna.ali374@example.com,+1-555-6363-246,F,1958-10-25,2023-03-08,Houston,United States,Corporate,Bronze,2025-08-14,CUS|C000374|2025-08-14
+C002003,Ella,Allen,ella.allen2003@example.com,+1-555-8961-923,M,2016-08-09,2024-04-17,Rome,Italy,Small Business,Bronze,2025-09-08,CUS|C002003|2025-09-08
+C003379,Chloe,Evans,chloe.evans3379@example.com,+1-555-6247-827,F,1981-06-25,2025-04-05,Munich,Germany,Small Business,Bronze,2025-07-17,CUS|C003379|2025-07-17
+C000732,Nina,Adams,nina.adams732@example.com,+1-555-3235-591,F,1997-10-06,2023-06-29,Chicago,United States,Corporate,Silver,2025-08-16,CUS|C000732|2025-08-16
+C003960,Mason,Johnson,mason.johnson3960@example.com,+1-555-9253-776,M,1997-10-28,2025-07-06,Paris,France,Consumer,Bronze,2025-07-06,CUS|C003960|2025-07-06
+C001638,Ella,Roberts,ella.roberts1638@example.com,+1-555-4925-476,F,2002-10-19,2024-01-16,Seattle,United States,Consumer,Bronze,2025-09-08,CUS|C001638|2025-09-08
+C002891,Ethan,Garcia,ethan.garcia2891@example.com,+1-555-1349-714,F,1964-10-25,2025-02-01,Toronto,Canada,Consumer,Bronze,2025-08-19,CUS|C002891|2025-08-19
+C001037,Lucas,Nelson,lucas.nelson1037@example.com,+1-555-5960-162,M,1971-11-20,2023-09-13,Munich,Germany,Consumer,Bronze,2025-07-25,CUS|C001037|2025-07-25
+C000120,Lucas,Bianchi,lucas.bianchi120@example.com,+1-555-2934-889,F,1980-01-21,2023-02-24,Seattle,United States,Consumer,Silver,2025-08-01,CUS|C000120|2025-08-01
+C002294,Hanna,Lopez,hanna.lopez2294@example.com,+1-555-9099-668,F,1969-02-11,2024-08-09,Munich,Germany,Consumer,Diamond,2025-07-14,CUS|C002294|2025-07-14
+C003233,Grace,Young,grace.young3233@example.com,+1-555-8396-144,F,1970-07-02,2025-05-25,London,United Kingdom,Consumer,Silver,2025-08-24,CUS|C003233|2025-08-24
+C000220,Mason,Hassan,mason.hassan220@example.com,+1-555-5105-249,F,1976-06-24,2023-01-27,Lyon,France,Small Business,Bronze,2025-08-09,CUS|C000220|2025-08-09
+C003299,Giulia,King,giulia.king3299@example.com,+1-555-5699-853,M,1953-04-29,2025-06-23,Toronto,Canada,Consumer,Silver,2025-07-14,CUS|C003299|2025-07-14
+C003158,Ella,Lewis,ella.lewis3158@example.com,+1-555-1237-878,U,2003-11-07,2025-01-28,Paris,France,Small Business,Platinum,2025-07-13,CUS|C003158|2025-07-13
+C001079,Ella,Roberts,ella.roberts1079@example.com,+1-555-6373-532,M,1963-01-11,2023-09-13,Munich,Germany,Corporate,Bronze,2025-09-13,CUS|C001079|2025-09-13
+C002333,Omar,Garcia,omar.garcia2333@example.com,+1-555-2537-421,M,1954-09-24,2024-09-16,Houston,United States,Consumer,Bronze,2025-07-05,CUS|C002333|2025-07-05
+C003553,Emma,Taylor,emma.taylor3553@example.com,+1-555-8791-933,F,2001-06-30,2025-04-23,Paris,France,Consumer,Bronze,2025-08-07,CUS|C003553|2025-08-07
+C003430,Ava,Garcia,ava.garcia3430@example.com,+1-555-6334-733,F,1979-06-06,2025-06-14,Paris,Germany,Small Business,Bronze,2025-07-29,CUS|C003430|2025-07-29
+C002687,Yara,Muller,ethan.kim3657@example.com,+1-555-9471-990,F,1993-06-12,2024-12-10,Madrid,Spain,Corporate,Bronze,2025-09-23,CUS|C002687|2025-09-23
+CUST-000054,Evelyn,Nguyen,evelyn.nguyen54@example.com,+1-555-5637-489,M,1982-03-26,2023-02-09,Seattle,United States,Consumer,Silver,2025-09-19,CUS|C000054|2025-09-19
+C002258,Lucia,Dubois,lucia.dubois2258@example.com,+1-555-1324-239,F,1965-07-02,2024-08-19,Madrid,Spain,Consumer,Bronze,2025-09-12,CUS|C002258|2025-09-12
+C002916,Ava,Green,ava.green2916@example.com,+1-555-2454-479,F,1992-04-21,2025-03-13,Toronto,Canada,Corporate,Bronze,2025-07-31,CUS|C002916|2025-07-31
+C002175,Mason,Dubois,mason.dubois2175@example.com,+1-555-9216-837,M,1981-07-04,2024-06-24,Los Angeles,United States,Consumer,Silver,2025-09-05,CUS|C002175|2025-09-05
+C003010,Olivia,Evans,olivia.evans3010@example.com,+1-555-8376-409,F,1963-08-26,2025-01-07,Berlin,Germany,Small Business,Silver,2025-08-06,CUS|C003010|2025-08-06
+C001814,Liam,Bianchi,liam.bianchi1814@example.com,+1-555-5579-167,M,15/03/1990,2024-03-29,Berlin,Germany,Corporate,Bronze,2025-07-02,CUS|C001814|2025-07-02
+C002930,Hugo,Young,hugo.young2930@example.com,+1-555-7853-783,U,1996-08-05,2025-01-09,Rome,Italy,Consumer,Gold,2025-07-18,CUS|C002930|2025-07-18
+C000330,Chloe,Dubois,chloe.dubois330@example.com,+1-555-9589-352,M,1990-13-45,2023-02-25,Toronto,Canada,Consumer,Silver,2025-08-30,CUS|C000330|2025-08-30
+C000447,Ava,Kim,ava.kim447@example.com,+1-555-1898-627,U,1982-08-28,2023-01-07,Los Angeles,United States,Consumer,Bronze,2025-08-26,CUS|C000447|2025-08-26
+C000694,Omar,Johnson,omar.johnson694@example.com,+1-555-6901-994,X,1979-03-16,2023-03-28,London,United Kingdom,Consumer,Gold,2025-07-14,CUS|C000694|2025-07-14
+C003254,Nina,Kim,nina.kim3254@example.com,+1-555-9283-782,U,1962-06-13,2025-06-24,Chicago,United States,Consumer,Silver,2025-08-19,CUS|C003254|2025-08-19
+C001547,Adam,King,adam.king1547@example.com,+1-555-8067-609,M,1979-04-30,2023-11-25,Seattle,United States,Corporate,Silver,2025-08-13,CUS|C001547|2025-08-13
+C002116,Logan,Smith,logan.smith2116@example.com,+1-555-5926-580,F,1970-12-10,2024-04-09,Madrid,Spain,Corporate,Bronze,2025-09-16,CUS|C002116|2025-09-16
+C001267,Felix,Young,felix.young1267@example.com,+1-555-7159-406,M,1978-03-22,2023-12-02,Madrid,Spain,Consumer,Bronze,2025-09-14,CUS|C001267|2025-09-14
+C001275,Marco,Bianchi,marco.bianchi1275@example.com,+1-555-3358-245,F,1967-08-13,2023-10-12,Munich,Germany,Consumer,Bronze,2025-08-27,CUS|C001275|2025-08-27
+C002962,Mason,Garcia,mason.garcia2962@example.com,+1-555-4476-742,F,1992-03-24,2025-01-12,London,United Kingdom,Consumer,Platinum,2025-08-04,CUS|C002962|2025-08-04
+C000968,Mason,Dubois,mason.dubois968@example.com,+1-555-8169-990,U,1953-07-03,2023-05-25,London,United Kingdom,Consumer,Gold,2025-09-11,CUS|C000968|2025-09-11
+C000251,Lucas,Wright,lucas.wright000251.8@example.com,+1-555-3808-189,M,1975-03-12,2023-01-28,Los Angeles,United States,Consumer,Silver,2025-07-02,CUS|C000251|2025-07-02
+C001681,Jack,Hassan,jack.hassan1681@example.com,+1-555-4627-414,F,1956-07-19,2024-02-09,Berlin,Germany,Consumer,Silver,2025-09-23,CUS|C001681|2025-09-23
+C001333,Mia,Hassan,mia.hassan001333.8@example.com,+1-555-8709-814,M,1951-03-28,2023-11-30,New York,United States,Corporate,Silver,2025-09-07,CUS|C001333|2025-09-07
+C002876,Hanna,Rossi,hanna.rossi2876@example.com,+1-555-8560-587,F,1992-02-09,2025-01-26,Manchester,United Kingdom,Corporate,Bronze,2025-07-21,CUS|C002876|2025-07-21
+C003493,Nour,Brown,nour.brown3493@example.com,+1-555-8429-858,F,1952-02-27,2025-05-15,Berlin,Germany,Consumer,Silver,2025-09-20,CUS|C003493|2025-09-20
+C003283,Ethan,Smith,ethan.smith3283@example.com,+1-555-6736-400,M,1998-08-02,2025-06-21,Madrid,Spain,Consumer,Bronze,2025-08-21,CUS|C003283|2025-08-21
+C001959,Evelyn,Thomas,evelyn.thomas1959@example.com,+1-555-8475-158,F,1965-09-20,2024-05-24,Houston,United States,Consumer,Gold,2025-07-13,CUS|C001959|2025-07-13
+C002040,Elijah,Nelson,elijah.nelson2040@example.com,+1-555-4564-701,F,2001-03-15,2024-06-26,Munich,Germany,Corporate,Silver,2025-08-19,CUS|C002040|2025-08-19
+C000529,Giulia,Davies,giulia.davies000529.3@example.com,+1-555-7216-217,M,1979-01-01,2023-03-30,Vancouver,Canada,Consumer,Silver,2025-09-10,CUS|C000529|2025-09-10
+C000386,Pablo,Young,pablo.young386@example.com,+1-555-2082-448,M,2003-01-07,2023-02-25,Lyon,France,Small Business,Bronze,2025-07-05,CUS|C000386|2025-07-05
+C000417,Olivia,Baker,olivia.baker417@example.com,+1-555-3438-768,F,1953-05-24,2023-03-27,Berlin,France,Consumer,Bronze,2025-09-11,CUS|C000417|2025-09-11
+C000556,Layla,Smith,layla.smith556@example.com,+1-555-2682-745,F,1988-09-26,2023-02-23,London,United Kingdom,Consumer,Bronze,2025-08-23,CUS|C000556|2025-08-23
+C001879,Adam,Smith,adam.smith1879@example.com,+1-555-2567-372,M,1985-08-30,2024-05-05,London,United Kingdom,Small Business,Silver,2025-08-11,CUS|C001879|2025-08-11
+C000446,Hugo,Kim,hugo.kim446@example.com,+1-555-9698-133,M,1974-03-16,2023-03-31,Madrid,Spain,Consumer,Bronze,2025-08-23,CUS|C000446|2025-08-23
+C002963,Hanna,Evans,hanna.evans2963@example.com,+1-555-8438-487,F,1983-08-23,2025-01-05,Toronto,Canada,Small Business,Bronze,2025-09-10,CUS|C002963|2025-09-10
+C001710,Oliver,Scott,oliver.scott1710@example.com,+1-555-1810-983,F,1976-02-20,2024-03-29,New York,United States,Consumer,Gold,2025-07-17,CUS|C001710|2025-07-17
+C002179,Mason,Nelson,mason.nelson2179@example.com,+1-555-3150-945,M,1989-03-06,2024-05-08,Chicago,United States,Consumer,Silver,2025-07-22,CUS|C002179|2025-07-22
+CUST-000994,Mia,Hassan,mia.hassan000994.10@example.com,+1-555-3730-951,F,1993-02-14,2023-07-05,Seattle,United States,Corporate,Bronze,2025-09-15,CUS|C000994|2025-09-15
+C002320,Lucas,Evans,lucas.evans002320.10@example.com,+1-555-6050-969,M,1999-01-04,2024-08-22,Lyon,France,Consumer,Bronze,2025-07-20,CUS|C002320|2025-07-20
+C001623,Felix,Hall,felix.hall001623.10@example.com,+1-555-7699-321,F,1953-08-22,2024-02-19,Houston,United States,Consumer,Gold,2025-08-12,CUS|C001623|2025-08-12
+C001341,Yara,Kim,yara.kim001341.10@example.com,+1-555-9813-887,M,2000-06-16,2023-10-03,Vancouver,Canada,Consumer,Bronze,2025-07-31,CUS|C001341|2025-07-31
+C001774,Logan,Dubois,olivia.walker3669@example.com,+1-555-6019-697,M,1957-06-17,2024-01-09,Paris,France,Consumer,Silver,2025-07-22,CUS|C001774|2025-07-22
+C000745,Sophia,Rossi,sophia.rossi000745.10@example.com,+1-555-7397-305,F,1967-10-20,2023-05-31,Paris,France,Corporate,Bronze,2025-09-10,CUS|C000745|2025-09-10
+C001750,Karim,Hassan,karim.hassan001750.10@example.com,+1-555-9857-599,X,1995-09-02,2024-01-25,Lyon,France,Consumer,Bronze,2025-09-21,CUS|C001750|2025-09-21
+C000181,Logan,Green,logan.green000181.10@example.com,+1-555-5412-730,M,1965-04-02,2023-03-26,Rome,Italy,Consumer,Bronze,2025-08-11,CUS|C000181|2025-08-11
+C000055,Pablo,Nguyen,pablo.nguyen000055.10@example.com,+1-555-6753-723,M,1954-02-07,2023-03-14,Madrid,Spain,Consumer,Silver,2025-07-12,CUS|C000055|2025-07-12
+C002337,Pablo,Dubois,pablo.dubois002337.10@example.com,+1-555-1868-724,M,1962-03-18,2024-07-16,London,United Kingdom,Consumer,Bronze,2025-07-19,CUS|C002337|2025-07-19
+C000034,Evelyn,Wright,evelyn.wright000034.10@example.com,+1-555-4763-345,M,2001-05-25,2023-01-02,Seattle,United States,Consumer,Bronze,2025-08-16,CUS|C000034|2025-08-16
+C001538,Yara,Brown,yara.brown001538.10@example.com,+1-555-6951-969,U,1950-04-04,2023-11-21,Houston,United States,Small Business,Bronze,2025-09-06,CUS|C001538|2025-09-06
+C002445,Adam,Johnson,adam.johnson002445.10@example.com,+1-555-9260-456,M,2000-06-21,2024-09-28,Berlin,Germany,Corporate,Bronze,2025-08-28,CUS|C002445|2025-08-28
+C002293,Ethan,Taylor,ethan.taylor002293.10@example.com,+1-555-3433-627,M,1950-12-06,2024-07-23,New York,United States,Consumer,Bronze,2025-09-22,CUS|C002293|2025-09-22
+C000106,Mason,Taylor,mason.taylor000106.10@example.com,+1-555-4621-368,M,1971-01-03,2023-02-24,Madrid,Spain,Consumer,Silver,2025-08-21,CUS|C000106|2025-08-21
+C002822,Mia,Scott,mia.scott002822.10@example.com,+1-555-4531-763,F,1969-11-13,2024-12-27,Paris,France,Corporate,Bronze,2025-09-05,CUS|C002822|2025-09-05
+C000502,Grace,Lewis,grace.lewis000502.10@example.com,+1-555-2596-545,F,1956-10-04,2023-03-10,Houston,United States,Consumer,Bronze,2025-07-11,CUS|C000502|2025-07-11
+C002217,Hugo,Dubois,hugo.dubois002217.10@example.com,+1-555-1438-458,F,1950-10-10,2024-08-26,Rome,Italy,Consumer,Bronze,2025-08-11,CUS|C002217|2025-08-11
+C003240,Felix,Allen,felix.allen003240.10@example.com,+1-555-8999-474,F,1987-09-25,2025-05-01,Vancouver,Canada,Consumer,Bronze,2025-07-27,CUS|C003240|2025-07-27
+C002326,Mason,Thomas,mason.thomas002326.10@example.com,+1-555-1303-814,F,1967-06-13,2024-08-23,Rome,Italy,Consumer,Silver,2025-09-20,CUS|C002326|2025-09-20
+C002155,Harper,Brown,harper.brown002155.10@example.com,+1-555-3450-701,F,1958-03-06,2024-04-14,Vancouver,Canada,Consumer,Bronze,2025-08-22,CUS|C002155|2025-08-22
+C000056,Felix,Hassan,felix.hassan000056.10@example.com,+1-555-2413-378,M,1984-01-29,2023-03-14,Madrid,Spain,Consumer,Bronze,2025-09-13,CUS|C000056|2025-09-13
+C000029,Logan,Brown,logan.brown000029.10@example.com,+1-555-1935-908,F,1965-10-09,2023-01-05,Madrid,Spain,Consumer,Silver,2025-09-17,CUS|C000029|2025-09-17
+C002949,Leo,Lopez,leo.lopez002949.10@example.com,+1-555-5876-166,M,1986-11-23,2025-02-14,Vancouver,Canada,Small Business,Bronze,2025-08-24,CUS|C002949|2025-08-24
+C001034,Chloe,Evans,chloe.evans001034.10@example.com,+1-555-8667-679,M,2016-08-09,2023-09-07,Madrid,Spain,Consumer,Silver,2025-08-11,CUS|C001034|2025-08-11
+C000001,Grace,Hall,grace.hall000001.10@example.com,+1-555-3569-767,M,1986-09-25,2023-03-15,Chicago,United States,Consumer,Bronze,2025-07-06,CUS|C000001|2025-07-06
+C000002,Giulia,Nelson,giulia.nelson000002.10@example.com,+1-555-4065-575,F,1999-06-18,2023-03-23,Berlin,Germany,Consumer,Gold,2025-09-15,CUS|C000002|2025-09-15
+C001392,Elijah,Baker,elijah.baker001392.10@example.com,+1-555-9323-729,F,1962-10-17,2023-12-19,Houston,United States,Corporate,Silver,2025-07-13,CUS|C001392|2025-07-13
+C000816,Giulia,Allen,giulia.allen000816.10example.com,+1-555-5502-436,F,1970-02-02,2023-06-04,Seattle,United States,Consumer,Silver,2025-08-03,CUS|C000816|2025-08-03
+C001924,Amelia,Brown,amelia.brown001924.10@example.com,+1-555-9870-182,F,1992-06-20,2024-05-12,Madrid,Spain,Consumer,Bronze,2025-07-10,CUS|C001924|2025-07-10
+C002269,Lucia,Walker,lucia.walker002269.10@example.com,+1-555-2982-584,F,1980-12-25,2024-09-24,Vancouver,Canada,Corporate,Bronze,2025-09-19,CUS|C002269|2025-09-19
+C000642,Marco,Johnson,marco.johnson000642.10@example.com,+1-555-3649-625,F,1961-07-07,2023-02-09,Paris,France,Small Business,Silver,2025-08-05,CUS|C000642|2025-08-05
+C002303,Pablo,Smith,pablo.smith002303.10@example.com,+1-555-6524-901,M,1974-02-18,2024-09-10,Madrid,Spain,Small Business,Bronze,2025-09-05,CUS|C002303|2025-09-05
+C001679,Mason,Nelson,mason.nelson001679.10@example.com,+1-555-5929-648,M,1968-07-07,2024-02-24,Seattle,United States,Consumer,Bronze,2025-08-31,CUS|C001679|2025-08-31
+C002209,Nour,Lopez,nour.lopez002209.10@example.com,+1-555-5431-700,U,2001-11-25,2024-09-22,Berlin,Germany,Consumer,Bronze,2025-08-02,CUS|C002209|2025-08-02
+C003105,Hanna,Scott,hanna.scott003105.10@example.com,+1-555-1703-961,M,1989-12-19,2025-03-21,New York,United States,Consumer,Bronze,2025-07-06,CUS|C003105|2025-07-06
+C002021,Chloe,King,chloe.king002021.10@example.com,+1-555-3855-530,F,2002-02-06,2024-04-28,Vancouver,Canada,Consumer,Silver,2025-07-24,CUS|C002021|2025-07-24
+C002655,Leo,Nguyen,leo.nguyen002655.10@example.com,+1-555-9466-507,F,1989-11-30,2024-10-22,Rome,Italy,Consumer,Bronze,2025-08-14,CUS|C002655|2025-08-14
+C000669,Mia,Young,mia.young000669.10@example.com,+1-555-9848-960,M,2003-08-28,2023-02-26,Los Angeles,United States,Small Business,Bronze,2025-07-03,CUS|C000669|2025-07-03
+C003312,Mason,Adams,mason.adams003312.10@example.com,+1-555-9081-772,F,1979-04-13,2025-06-25,Seattle,United States,Small Business,Bronze,2025-07-24,CUS|C003312|2025-07-24
+C003057,Felix,Scott,felix.scott003057.10@example.com,+1-555-1350-948,U,1997-02-26,2025-03-10,Lyon,France,Consumer,Silver,2025-07-08,CUS|C003057|2025-07-08
+C002763,Oliver,Davies,oliver.davies002763.10@example.com,+1-555-1368-464,M,1951-12-27,2024-11-12,Toronto,Canada,Consumer,Bronze,2025-08-28,CUS|C002763|2025-08-28
+C003570,Jack,Thomas,jack.thomas003570.10@example.com,+1-555-1338-182,F,1994-12-04,2025-05-10,Toronto,Canada,Small Business,Gold,2025-09-11,CUS|C003570|2025-09-11
+C002645,Jack,Lewis,jack.lewis002645.10@example.com,+1-555-9154-392,F,1990-13-45,2024-12-14,Toronto,Canada,Consumer,Gold,2025-07-27,CUS|C002645|2025-07-27
+C000646,Mason,Evans,mason.evans000646.10@example.com,+1-555-6272-557,F,2004-02-18,2023-03-04,New York,United States,Consumer,Bronze,2025-08-11,CUS|C000646|2025-08-11
+C000213,Felix,Brown,felix.brown000213.10@example.com,+1-555-3406-773,F,1991-01-13,2023-03-26,Berlin,Germany,Corporate,Silver,2025-09-17,CUS|C000213|2025-09-17
+C003188,Liam,Ali,liam.ali003188.10@example.com,+1-555-3111-438,M,1964-03-30,2025-03-29,Paris,France,Consumer,Bronze,2025-08-14,CUS|C003188|2025-08-14
+C000796,Amelia,Scott,amelia.scott000796.10@example.com,+1-555-7121-994,U,1989-08-28,2023-06-23,Rome,Italy,Consumer,Silver,2025-09-20,CUS|C000796|2025-09-20
+C000042,Nour,Young,nour.young000042.10@example.com,+1-555-7908-612,F,1983-11-13,2023-02-18,Chicago,United States,Consumer,Bronze,2025-07-04,CUS|C000042|2025-07-04
+C001916,Oliver,Taylor,oliver.taylor001916.10@example.com,+1-555-9965-374,M,1983-04-06,2024-04-26,Manchester,United Kingdom,Small Business,Bronze,2025-08-24,CUS|C001916|2025-08-24
+C000294,Ella,Wright,ella.wright000294.10@example.com,+1-555-1217-101,F,2003-01-03,2023-03-18,London,United Kingdom,Consumer,Bronze,2025-07-14,CUS|C000294|2025-07-14
+C000256,Amelia,Adams,amelia.adams000256.10@example.com,+1-555-6561-811,F,1980-09-28,2023-02-28,Berlin,Germany,Consumer,Silver,2025-09-22,CUS|C000256|2025-09-22
+C002287,Ethan,Ali,ethan.ali002287.10@example.com,+1-555-2822-230,F,1983-06-03,2024-07-29,Rome,Italy,Consumer,Silver,2025-07-28,CUS|C002287|2025-07-28
+C000261,Liam,Smith,liam.smith000261.10@example.com,+1-555-7228-977,F,1983-08-24,2023-03-25,Houston,United States,Consumer,Bronze,2025-07-20,CUS|C000261|2025-07-20
+C003220,Emma,Martin,emma.martin003220.10@example.com,+1-555-5476-820,M,1979-09-06,2025-06-29,Seattle,United States,Consumer,Bronze,2025-07-24,CUS|C003220|2025-07-24
+C001792,Liam,Nguyen,liam.nguyen001792.10@example.com,+1-555-5807-735,F,1951-10-17,2024-01-16,Chicago,United States,Consumer,Bronze,2025-09-21,CUS|C001792|2025-09-21
+C002408,Mia,Davies,mia.davies002408.10@example.com,+1-555-5676-903,F,1986-01-28,2024-07-22,Munich,Germany,Consumer,Silver,2025-08-31,CUS|C002408|2025-08-31
+C003113,Hugo,Wright,hugo.wright003113.10@example.com,+1-555-1609-104,M,2000-03-20,2025-03-28,Rome,Italy,Consumer,Bronze,2025-07-18,CUS|C003113|2025-07-18
+C000710,Elijah,Walker,elijah.walker000710.10@example.com,+1-555-6651-218,F,1965-02-03,2023-04-08,Chicago,United States,Consumer,Bronze,2025-09-12,CUS|C000710|2025-09-12
+C000694,Omar,Johnson,omar.johnson000694.10@example.com,+1-555-1651-502,M,1979-03-16,2023-03-28,London,United Kingdom,Consumer,Gold,2025-09-22,CUS|C000694|2025-09-22
+C000857,Oliver,Muller,oliver.muller000857.10@example.com,+1-555-8347-242,F,1962-09-22,2023-04-02,Munich,Germany,Consumer,Silver,2025-08-09,CUS|C000857|2025-08-09
+C002986,Giulia,Adams,giulia.adams002986.10@example.com,+1-555-5412-899,F,1950-09-22,2025-02-01,Berlin,Germany,Consumer,Bronze,2025-08-24,CUS|C002986|2025-08-24
+C002490,Liam,Walker,liam.walker002490.10@example.com,+1-555-1829-736,F,1983-01-08,2024-09-08,Houston,United States,Consumer,Silver,2025-08-16,CUS|C002490|2025-08-16
+C001971,Amelia,Lewis,amelia.lewis001971.10@example.com,+1-555-8750-805,M,1972-03-01,2024-05-03,Manchester,United Kingdom,Consumer,Bronze,2025-09-01,CUS|C001971|2025-09-01
+C001595,Adam,Taylor,adam.taylor001595.10@example.com,+1-555-3610-957,M,1989-05-28,2024-03-02,Seattle,United States,Consumer,Silver,2025-08-06,CUS|C001595|2025-08-06
+C002729,Giulia,Nelson,giulia.nelson002729.10@example.com,+1-555-9727-590,F,1956-08-31,2024-11-20,Munich,Germany,Consumer,Silver,2025-09-01,CUS|C002729|2025-09-01
+C001653,Karim,Brown,karim.brown001653.10@example.com,+1-555-5732-569,M,1954-05-24,2024-03-11,London,United Kingdom,Consumer,Bronze,2025-08-19,CUS|C001653|2025-08-19
+C000698,Mason,Nguyen,mason.nguyen000698.10@example.com,+1-555-4978-155,M,1973-02-10,2023-03-27,Houston,United States,Corporate,Bronze,2025-09-07,CUS|C000698|2025-09-07
+C00471,Jack,Muller,jack.muller000471.10@example.com,+1-555-4483-441,M,1962-02-26,2023-02-15,Los Angeles,United States,Consumer,Bronze,2025-08-26,CUS|C000471|2025-08-26
+C001543,Nour,Lopez,nour.lopez001543.10@example.com,+1-555-3163-785,M,1960-03-04,2023-10-10,London,United Kingdom,Corporate,Bronze,2025-09-07,CUS|C001543|2025-09-07
+C001126,Mia,Lewis,mia.lewis001126.10@example.com,+1-555-1485-732,F,1965-12-04,2023-09-03,Los Angeles,United States,Small Business,Bronze,2025-07-13,CUS|C001126|2025-07-13
+C000289,Ava,Muller,ava.muller000289.10@example.com,+1-555-1930-137,M,1976-02-21,2023-02-04,Berlin,Germany,Consumer,Bronze,2025-08-23,CUS|C000289|2025-08-23
+C001463,Elijah,Roberts,elijah.roberts001463.10@example.com,+1-555-5093-373,M,1967-12-17,2023-12-17,Los Angeles,United States,Small Business,Bronze,2025-09-21,CUS|C001463|2025-09-21
+C002939,Lucas,Taylor,lucas.taylor002939.10@example.com,+1-555-8539-414,M,2001-07-15,2025-01-12,Berlin,Germany,Corporate,Bronze,2025-09-19,CUS|C002939|2025-09-19
+C000283,Logan,Evans,logan.evans000283.10@example.com,+1-555-2318-617,M,1988-10-10,2023-02-18,Houston,United States,Consumer,Gold,2025-07-02,CUS|C000283|2025-07-02
+C002439,Omar,Rossi,omar.rossi002439.10@example.com,+1-555-5327-893,F,1980-12-15,2024-08-01,Berlin,Germany,Consumer,Bronze,2025-07-18,CUS|C002439|2025-07-18
+C002367,Karim,Garcia,karim.garcia002367.10@example.com,+1-555-1746-794,F,1951-12-14,2024-07-11,Madrid,Spain,Consumer,Bronze,2025-07-20,CUS|C002367|2025-07-20
+C000248,Nour,Young,nour.young000248.10@example.com,+1-555-3570-299,F,1953-07-31,2023-03-25,Toronto,Canada,Consumer,Gold,2025-07-02,CUS|C000248|2025-07-02
+C001880,Oliver,Wright,oliver.wright001880.10@example.com,+1-555-6177-899,M,1969-05-20,2024-04-11,Vancouver,Canada,Corporate,Bronze,2025-09-11,CUS|C001880|2025-09-11
+C000011,Jonas,Scott,jonas.scott000011.10@example.com,+1-555-8810-996,F,1958-01-29,2023-02-20,Toronto,Canada,Consumer,Bronze,2025-08-14,CUS|C000011|2025-08-14
+C003535,Amelia,Brown,amelia.brown003535.10@example.com,+1-555-8482-355,M,1968-07-08,2025-04-14,London,United Kingdom,Small Business,Bronze,2025-07-28,CUS|C003535|2025-07-28
+C003282,Ella,Evans,ella.evans003282.10@example.com,+1-555-8089-668,F,1978-07-11,2025-06-13,Vancouver,Canada,Consumer,Bronze,2025-09-22,CUS|C003282|2025-09-22
+C002866,Noah,Roberts,noah.roberts002866.10@example.com,+1-555-4067-613,F,1971-08-27,2025-02-26,London,United Kingdom,Consumer,Bronze,2025-08-31,CUS|C002866|2025-08-31
+C000529,Giulia,Davies,giulia.davies000529.10@example.com,+1-555-7195-452,M,1979-01-01,2023-03-30,Vancouver,Canada,Consumer,Silver,2025-08-27,CUS|C000529|2025-08-27
+C003095,Lucas,Wright,lucas.wright003095.10@example.com,+1-555-6896-845,F,1974-06-26,2025-01-24,Houston,United States,Consumer,Bronze,2025-08-15,CUS|C003095|2025-08-15
+C000559,Lucia,Clark,lucia.clark000559.10@example.com,+1-555-6685-242,M,1964-06-22,2023-02-06,Paris,France,Consumer,Bronze,2025-08-12,CUS|C000559|2025-08-12
+C002613,Layla,Dubois,layla.dubois002613.10@example.com,+1-555-9338-523,F,1957-10-19,2024-10-15,Rome,Italy,Consumer,Bronze,2025-09-10,CUS|C002613|2025-09-10
+C001495,Ella,Taylor,ella.taylor1495@example.com,+1-555-3725-713,F,1989-10-02,2023-10-11,Vancouver,Canada,Consumer,Silver,2025-05-25,CUS|C001495|2025-05-25
+C001776,Pablo,Green,john doe@mail.com,+1-555-4216-109,M,1999-10-12,2024-02-25,Los Angeles,United States,Consumer,Silver,2025-05-10,CUS|C001776|2025-05-10
+C002503,Felix,Thomas,felix.thomas2503@example.com,+1-555-2723-210,M,2001-09-08,2024-08-30,Vancouver,Canada,Consumer,Silver,2025-06-09,CUS|C002503|2025-06-09
+C001668,Ethan,Lopez,ethan.lopez001668.8@example.com,+1-555-6420-138,M,1997-09-22,2024-03-13,Munich,Germany,Consumer,Silver,2025-06-06,CUS|C001668|2025-06-06
+C000115,Oliver,Johnson,oliver.johnson115@example.com,+1-555-2106-114,M,1953-07-29,2023-01-08,Lyon,France,Consumer,Silver,2025-06-12,CUS|C000115|2025-06-12
+C001973,Liam,Johnson,liam.johnson1973@example.com,+1-555-1072-168,M,1954-06-16,2024-06-23,Munich,Germany,Consumer,Gold,2025-04-27,CUS|C001973|2025-04-27
+C003495,Olivia,Schmidt,olivia.schmidt3495@example.com,+1-555-8921-985,U,1979-12-06,2025-04-29,London,United Kingdom,Consumer,Silver,2025-04-29,CUS|C003495|2025-04-29
+C000931,Felix,Allen,felix.allen000931.8@example.com,+1-555-7796-677,F,1967-10-10,2023-04-24,Rome,Italy,Consumer,Bronze,2025-04-10,CUS|C000931|2025-04-10
+C001622,Ava,Dubois,ava.dubois001622.9@example.com,+1-555-5844-849,F,1994-12-15,2024-01-08,Toronto,Canada,Consumer,Silver,2025-06-08,CUS|C001622|2025-06-08
+C001355,Lucas,Taylor,lucas.taylor1355@example.com,+1-555-9486-284,F,1970-10-18,2023-10-17,Houston,United States,Small Business,Bronze,2025-05-11,CUS|C001355|2025-05-11
+C003296,Amelia,Clark,amelia.clark3296@example.com,+1-555-8264-836,M,1976-08-29,2025-06-26,Lyon,France,Corporate,Bronze,2025-06-26,CUS|C003296|2025-06-26
+C000576,Yara,Rossi,yara.rossi576@example.com,+1-555-4954-952,F,1987-12-05,2023-03-06,Chicago,United States,Consumer,Gold,2025-02-14,CUS|C000576|2025-02-14
+C003421,Marco,Green,marco.green3421@example.com,+1-555-8793-904,F,1981-01-08,2025-06-22,Houston,United States,Consumer,Silver,2025-06-22,CUS|C003421|2025-06-22
+C003563,Marco,Garcia,marco.garcia3563@example.com,+1-555-6867-261,F,1970-04-06,2025-05-17,Berlin,Germany,Consumer,Bronze,2025-05-17,CUS|C003563|2025-05-17
+C003506,Noah,Brown,noah.brown3506@example.com,+1-555-6109-443,F,1953-01-16,2025-06-22,Manchester,United Kingdom,Consumer,Bronze,2025-06-22,CUS|C003506|2025-06-22
+C001039,Lucia,Ali,lucia.ali1039@example.com,+1-555-1157-695,M,1960-01-03,2023-08-26,Lyon,France,Small Business,Bronze,2025-06-23,CUS|C001039|2025-06-23
+C001862,Nina,Scott,nina.scott001862.9@example.com,+1-555-8220-459,M,1955-10-20,2024-05-27,Chicago,United States,Consumer,Bronze,2025-04-22,CUS|C001862|2025-04-22
+C003301,Emma,Schmidt,emma.schmidt3301@example.com,+1-555-8944-427,F,1988-06-05,2025-04-07,Houston,United States,Corporate,Bronze,2025-04-07,CUS|C003301|2025-04-07
+C003518,Jonas,Wright,jonas.wright3518@example.com,+1-555-2961-577,F,1969-10-12,2025-04-12,Lyon,France,Consumer,Bronze,2025-04-12,CUS|C003518|2025-04-12
+C003479,Logan,Roberts,logan.roberts3479@example.com,+1-555-4070-933,F,1952-07-21,2025-04-08,Toronto,Canada,Consumer,Bronze,2025-04-08,CUS|C003479|2025-04-08
+C000434,Pablo,Baker,pablo.baker434@example.com,+1-555-3888-263,F,1953-11-13,2023-01-07,Munich,Germany,Consumer,Silver,2025-06-23,CUS|C000434|2025-06-23
+C001527,Adam,Garcia,adam.garcia1527@example.com,+1-555-6460-840,M,1959-08-08,2023-11-28,Munich,Germany,Consumer,Gold,2025-06-23,CUS|C001527|2025-06-23
+C003193,Ava,Taylor,ava.taylor3193@example.com,+1-555-7200-990,F,1965-02-22,2025-03-06,Madrid,Spain,Consumer,Silver,2025-06-03,CUS|C003193|2025-06-03
+C000640,Chloe,Hall,chloe.hall640@example.com,+1-555-1194-583,F,1963-05-24,2023-02-20,Seattle,United States,Consumer,Bronze,2025-04-06,CUS|C000640|2025-04-06
+C003409,Nour,Baker,nour.baker3409@example.com,+1-555-5117-428,F,1960-08-21,2025-06-04,Paris,France,Consumer,Bronze,2025-06-04,CUS|C003409|2025-06-04
+C003272,Nina,Hall,nina.hall3272@example.com,+1-555-8810-538,U,1989-09-25,2025-04-21,New York,United States,Consumer,Bronze,2025-04-21,CUS|C003272|2025-04-21
+C003173,Noah,Taylor,noah.taylor3173@example.com,+1-555-7930-316,F,1962-08-10,2025-02-13,Manchester,United Kingdom,Small Business,Bronze,2025-05-25,CUS|C003173|2025-05-25
+C003228,Mason,Lewis,mason.lewis3228@example.com,+1-555-9948-285,F,1997-08-12,2025-06-11,Berlin,Germany,Small Business,Bronze,2025-06-11,CUS|C003228|2025-06-11
+C003426,Olivia,Hassan,olivia.hassan3426@example.com,+1-555-8571-439,F,2002-09-27,2025-06-11,Houston,United States,Consumer,Bronze,2025-06-11,CUS|C003426|2025-06-11
+C003464,Yara,Taylor,yara.taylor3464@example.com,+1-555-9844-591,M,1977-11-09,2025-05-15,Lyon,France,Consumer,Bronze,2025-05-15,CUS|C003464|2025-05-15
+C003402,Karim,Nelson,karim.nelson3402@example.com,+1-555-4115-506,F,1954-08-17,2025-05-29,Madrid,Spain,Small Business,Bronze,2025-05-29,CUS|C003402|2025-05-29
+C003521,Jonas,Walker,jonas.walker3521@example.com,+1-555-7784-856,F,1983-02-12,2025-05-03,Chicago,United States,Consumer,Silver,2025-05-03,CUS|C003521|2025-05-03
+C001167,Omar,Hassan,omar.hassan1167@example.com,+1-555-2361-463,F,1994-05-21,2023-07-03,Berlin,Germany,Small Business,Gold,2025-05-05,CUS|C001167|2025-05-05
+C003427,Marco,Green,marco.green3427@example.com,+1-555-1917-492,F,1971-12-06,2025-06-27,Berlin,Germany,Consumer,Bronze,2025-06-27,CUS|C003427|2025-06-27
+C003360,Pablo,Muller,pablo.muller3360@example.com,+1-555-9998-951,M,1962-11-18,2025-06-15,Madrid,Spain,Consumer,Silver,2025-06-15,CUS|C003360|2025-06-15
+C003286,Logan,Roberts,logan.roberts3286@example.com,+1-555-5045-671,F,1990-02-28,2025-06-26,Vancouver,Canada,Corporate,Bronze,2025-06-26,CUS|C003286|2025-06-26
+C003534,Jonas,Rossi,jonas.rossi3534@example.com,+1-555-1074-803,M,1986-04-11,2025-06-23,Vancouver,Canada,Small Business,Bronze,2025-06-23,CUS|C003534|2025-06-23
+C001794,Hanna,Nguyen,hanna.nguyen001794.9@example.com,+1-555-8843-119,M,1995-01-23,2024-01-16,New York,United States,Consumer,Silver,2025-06-13,CUS|C001794|2025-06-13
+C001333,Mia,Hassan,mia.hassan001333.8@example.com,+1-555-8709-814,M,1951-03-28,2023-11-30,Lyon,France,Corporate,Silver,2025-04-04,CUS|C001333|2025-04-04
+C003833,Marco,Brown,marco.brown3833@example.com,+1-555-6750-889,F,1999-09-29,2025-07-22,Manchester,United Kingdom,Consumer,Bronze,2025-07-22,CUS|C003833|2025-07-22
+C002448,Layla,Green,layla.green2448@example.com,+1-555-5458-550,M,1981-06-12,2024-08-18,Lyon,France,Small Business,Silver,2025-04-15,CUS|C002448|2025-04-15
+C002668,Pablo,Smith,pablo.smith2668@example.com,+1-555-9428-898,F,1985-12-02,2024-12-02,Madrid,Spain,Small Business,Silver,2025-05-16,CUS|C002668|2025-05-16
+C003936,Olivia,King,olivia.king3936@example.com,+1-555-2780-198,F,1981-04-16,2025-09-14,London,United Kingdom,Consumer,Bronze,2025-09-14,CUS|C003936|2025-09-14
+C003520,Felix,Kim,felix.kim3520@example.com,+1-555-1604-968,M,1959-05-27,2025-05-18,Los Angeles,United States,Consumer,Bronze,2025-05-18,CUS|C003520|2025-05-18
+C002615,Marco,Bianchi,marco.bianchi2615@example.com,+1-555-9708-701,M,1971-05-08,2024-10-03,Seattle,United States,Consumer,Bronze,2025-04-04,CUS|C002615|2025-04-04
+C003905,Jack,Johnson,jack.johnson3905@example.com,+1-555-3674-651,F,1974-12-04,2025-08-08,Houston,United States,Consumer,Bronze,2025-08-08,CUS|C003905|2025-08-08
+C000074,Oliver,Lewis,oliver.lewis000074.7@example.com,+1-555-8556-537,F,1994-06-25,2023-03-18,Berlin,Germany,Consumer,Bronze,2025-04-14,CUS|C000074|2025-04-14
+C003499,Chloe,Green,chloe.green3499@example.com,+1-555-8876-480,U,1981-05-23,2025-06-12,Toronto,Canada,Consumer,Bronze,2025-06-12,CUS|C003499|2025-06-12
+C003560,Logan,Garcia,logan.garcia3560@example.com,+1-555-2916-488,M,1954-09-16,2025-06-10,Los Angeles,United States,Consumer,Bronze,2025-06-10,CUS|C003560|2025-06-10
+C003038,Mason,Lopez,mason.lopez3038@example.com,+1-555-1882-936,M,1979-12-30,2025-03-16,Rome,Italy,Consumer,Silver,2025-03-16,CUS|C003038|2025-03-16
+C003472,Lucia,Wright,lucia.wright3472@example.com,+1-555-4870-519,M,2001-04-30,2025-06-08,Lyon,France,Consumer,Bronze,2025-06-08,CUS|C003472|2025-06-08
+C003338,Karim,Nelson,karim.nelson3338@example.com,+1-555-1313-295,M,1952-05-11,2025-06-06,Vancouver,Canada,Consumer,Silver,2025-06-06,CUS|C003338|2025-06-06

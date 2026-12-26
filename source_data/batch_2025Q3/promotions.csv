@@ -1,0 +1,5 @@
+promotion_id,promotion_name,promo_type,discount_pct,start_date,end_date,src_rec_id
+PR0031,Loyalty 10% Off Jul 2025 #31,Loyalty,10,2025-07-05,2025-07-21,PRM|PR0031
+PR0032,Clearance 10% Off Aug 2025 #32,Clearance,10,2025-08-18,2025-09-11,PRM|PR0032
+PR0033,Clearance 10% Off Jul 2025 #33,Clearance,10,2025-07-12,2025-08-04,PRM|PR0033
+PR0028,Seasonal 10% Off Apr 2025 #28,Seasonal,10,2025-04-26,2025-05-17,PRM|PR0028

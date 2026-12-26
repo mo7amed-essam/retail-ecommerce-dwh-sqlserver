@@ -1,0 +1,29 @@
+product_id,sku,product_name,category,subcategory,brand,unit_cost,list_price,status,effective_date,src_rec_id
+P00105,SKU-00105,Voltix Laptops 105,Electronics,Laptops,Voltix,51.26,79.98,Active,2024-05-05,PRD|P00105|2024-05-05
+P00115,SKU-00115,Velora Women 115,Fashion,Women,Velora,22.20,44.34,Retired,2024-03-02,PRD|P00115|2024-03-02
+P00116,SKU-00116,Pureleaf Haircare 116,Beauty,Haircare,Pureleaf,5.28,10.87,Active,2024-05-06,PRD|P00116|2024-05-06
+P00127,SKU-00127,Velora Men 127,Fashion,Men,Velora,123.77,199.88,Active,2024-06-14,PRD|P00127|2024-06-14
+P00138,SKU-00138,Nexa Laptops 138,Electronics,Laptops,Nexa,16.90,31.90,Active,2024-04-22,PRD|P00138|2024-04-22
+P00149,SKU-00149,Auric Haircare 149,Beauty,Haircare,Auric,4.83,9.98,Active,2024-06-15,PRD|P00149|2024-06-15
+P00136,SKU-00136,Casalux Decor 136,Beauty,Skincare,Silkade,149.13,235.59,Active,2024-05-27,PRD|P00136|2024-05-27
+P00082,SKU-00082,Velora Men 082,Grocery,Beverages,Sipsy,26.89,41.81,Active,2024-06-15,PRD|P00082|2024-06-15
+P00041,SKU-00041,Glowra Haircare 041,Electronics,Audio,Voltix,16.85,28.72,Active,2024-05-10,PRD|P00041|2024-05-10
+P00020,SKU-00020,Auric Haircare 020,Beauty,Makeup,Glowra,11.72,26.33,Active,2024-04-08,PRD|P00020|2024-04-08
+P00048,SKU-00048,Sonaro Phones 048,,Phones,Sonaro,217.44,421.36,Active,2024-05-20,PRD|P00048|2024-05-20
+P00125,SKU-00125,Peakon Fitness 125,Sports,Fitness,Peakon,62.92,109.94,Active,2024-06-10,PRD|P00125|2024-06-10
+P00037,SKU-00037,Urbane Women 037,Fashion,Women,Urbane,74.43,176.33,Active,2024-04-06,PRD|P00037|2024-04-06
+P00010,SKU-00149,Casalux Decor 010,Home & Kitchen,Decor,Casalux,284.49,407.24,Active,2024-06-13,PRD|P00010|2024-06-13
+P00086,SKU-00086,Silkade Haircare 086,Beauty,Haircare,Silkade,4.70,8.88,Active,2024-05-12,PRD|P00086|2024-05-12
+P00136,SKU-00136,Casalux Decor 136,Beauty,Skincare,Silkade,149.13,243.39,Active,2024-06-04,PRD|P00136|2024-06-04
+P00135,SKU-00135,Voltix Audio 135,Electronics,Audio,Voltix,744.99,1067.60,Active,2024-04-08,PRD|P00135|2024-04-08
+PRD-00012,SKU-00012,Sonaro Phones 012,Electronics,Phones,Sonaro,28.05,46.96,Active,2024-05-14,PRD|P00012|2024-05-14
+P00080,SKU-00080,Peakon Outdoor 080,Sports,Outdoor,Peakon,64.26,140.96,Active,2024-04-11,PRD|P00080|2024-04-11
+P00066,SKU-00066,Nexa Laptops 066 v2,Electronics,Laptops,Nexa,39.01,55.05,Active,2024-04-23,PRD|P00066|2024-04-23
+P00086,SKU-00086,Silkade Haircare 086 v2,Beauty,Haircare,Silkade,4.70,8.88,Active,2024-04-06,PRD|P00086|2024-04-06
+P00032,SKU-00032,Peakon Outdoor 032,Sports,Outdoor,Peakon,274.83,392.55,Discontinued,2024-06-06,PRD|P00032|2024-06-06
+P00138,SKU-00138,Nexa Laptops 138,Electronics,Laptops,Nexa,16.90,31.90,Active,2024-04-22,PRD|P00138|2024-04-22
+P00137,SKU-00137,Peakon Outdoor 137,Sports,Outdoor,Peakon,211.02,337.89,Active,2024-03-20,PRD|P00137|2024-03-20
+P00104,SKU-00104,Pureleaf Haircare 104,Beauty,Haircare,Pureleaf,14.81,30.08,Active,2024-03-06,PRD|P00104|2024-03-06
+P00010,SKU-00010,Casalux Decor 010,Home & Kitchen,Decor,Casalux,284.49,407.67,Active,2024-01-23,PRD|P00010|2024-01-23
+P00003,SKU-00003,Sonaro Laptops 003,Electronics,Accessories,Sonaro,33.94,47.91,Active,2024-02-13,PRD|P00003|2024-02-13
+P00052,SKU-00052,Brewmate Decor 052,Beauty,Haircare,Silkade,14.83,23.92,Active,2024-03-08,PRD|P00052|2024-03-08

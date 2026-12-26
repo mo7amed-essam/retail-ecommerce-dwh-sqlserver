@@ -1,0 +1,5 @@
+store_id,store_name,store_type,city,country,region,open_date,manager,src_rec_id
+S005,London Oxford St,Physical,London,United Kingdom,UK,2016-11-20,J. Whitfield,STR|S005|Physical|UK|J. Whitfield
+S006,Manchester Arndale,Physical,Manchester,United Kingdom,UK,2019-02-14,J. Whitfield,STR|S006|Physical|UK|J. Whitfield
+S012,Munich Marienplatz,Physical,Munich,Germany,Europe,2024-04-15,I. Weber,STR|S012|Physical|Europe|I. Weber
+S006,Manchester Arndale,Physical,Manchester,United Kingdom,UK,2019-02-14,J. Whitfield,STR|S006|Physical|UK|J. Whitfield

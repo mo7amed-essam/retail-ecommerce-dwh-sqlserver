@@ -1,0 +1,5 @@
+promotion_id,promotion_name,promo_type,discount_pct,start_date,end_date,src_rec_id
+PR0019,Flash 25% Off Aug 2024 #19,Flash,25,2024-08-24,2024-09-21,PRM|PR0019
+PR0020,Seasonal 10% Off Aug 2024 #20,Seasonal,10,2024-08-08,2024-09-04,PRM|PR0020
+PR0021,Seasonal 15% Off Aug 2024 #21,Seasonal,15,2024-08-25,2024-09-17,PRM|PR0021
+PR0018,Seasonal 15% Off Apr 2024 #18,Seasonal,15,2024-04-20,2024-05-04,PRM|PR0018

@@ -1,0 +1,4 @@
+promotion_id,promotion_name,promo_type,discount_pct,start_date,end_date,src_rec_id
+PR0001,Loyalty 20% Off Feb 2023 #1,Loyalty,20,2023-02-27,2023-03-24,PRM|PR0001
+PR0002,Clearance 25% Off Feb 2023 #2,Clearance,25,2023-02-11,2023-03-09,PRM|PR0002
+PR0003,Seasonal 30% Off Jan 2023 #3,Seasonal,30,2023-01-14,2023-02-07,PRM|PR0003

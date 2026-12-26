@@ -1,0 +1,28 @@
+product_id,sku,product_name,category,subcategory,brand,unit_cost,list_price,status,effective_date,src_rec_id
+P00102,SKU-00102,Nexa Audio 102,Electronics,Audio,Nexa,448.44,811.36,Active,2023-08-29,PRD|P00102|2023-08-29
+P00124,SKU-00124,Loomtree Men 124,Fashion,Men,Loomtree,27.00,58.70,Active,2023-07-18,PRD|P00124|2023-07-18
+P00135,SKU-00135,Voltix Audio 135,Electronics,Audio,Voltix,744.99,1144.03,Active,2023-08-20,PRD|P00135|2023-08-20
+P00146,SKU-00146,Peakon Fitness 146,Sports,Fitness,Peakon,175.50,284.79,Active,2023-08-22,PRD|P00146|2023-08-22
+P00029,SKU-00029,Silkade Haircare 029,Fashion,Men,Stridex,33.51,50.30,Active,2023-09-12,PRD|P00029|2023-09-12
+P00014,SKU-00014,Glowra Haircare 014,Home & Kitchen,Decor,Hearthly,3.66,7.43,Active,2023-09-16,PRD|P00014|2023-09-16
+PRD-00045,SKU-00045,Sonaro Audio 045,Grocery,Pantry,Sipsy,171.61,331.42,Active,2023-07-04,PRD|P00045|2023-07-04
+P00072,SKU-00072,Pixelon Phones 072,Home & Kitchen,Furniture,Brewmate,130.08,197.73,Active,2023-08-13,PRD|P00072|2023-08-13
+P00045,SKU-00072,Sonaro Audio 045,Grocery,Pantry,Sipsy,171.61,308.62,Active,2023-07-04,PRD|P00045|2023-07-04
+P00001,SKU-00001,Casalux Decor 001,Home & Kitchen,Decor,Casalux,23.15,34.78,Active,2023-09-06,PRD|P00001|2023-09-06
+P00024,SKU-00024,Pixelon Audio 024,Electronics,Audio,Pixelon,19.51,36.19,Active,2023-08-23,PRD|P00024|2023-08-23
+P00019,SKU-00019,Brewmate Decor 019,Home & Kitchen,Decor,Brewmate,216.43,129.86,Active,2023-07-21,PRD|P00019|2023-07-21
+P00073,SKU-00073,Urbane Men 073,Fashion,Men,Urbane,-103.50,191.43,Active,2023-08-11,PRD|P00073|2023-08-11
+P00086,SKU-00086,Silkade Haircare 086,Beauty,Haircare,Silkade,4.70,8.51,Active,2023-09-11,PRD|P00086|2023-09-11
+P00052,SKU-00052,Brewmate Decor 052,Home & Kitchen,Decor,Brewmate,14.83,23.92,Active,2023-07-07,PRD|P00052|2023-07-07
+,SKU-00009,Nexa Phones 009,Electronics,Phones,Nexa,27.93,46.77,Active,2023-09-18,PRD|P00009|2023-09-18
+P00007,SKU-00007,Urbane Men 007 v2,Fashion,Men,Urbane,109.68,160.36,Active,2023-07-11,PRD|P00007|2023-07-11
+P00088,SKU-00088,Hearthly Decor 088 v2,Home & Kitchen,Decor,Hearthly,28.84,46.07,Active,2023-08-04,PRD|P00088|2023-08-04
+P00057,SKU-00057,Nexa Audio 057,Electronics,Audio,Nexa,81.61,174.04,Discontinued,2023-09-03,PRD|P00057|2023-09-03
+P00112,SKU-00112,Loomtree Men 112,Fashion,Men,Loomtree,124.11,218.62,Active,2023-05-17,PRD|P00112|2023-05-17
+P00056,SKU-00056,Silkade Haircare 056,Grocery,Pantry,Goodbite,9.67,14.14,Active,2023-04-14,PRD|P00056|2023-04-14
+P00123,SKU-00123,Nexa Audio 123,Electronics,Audio,Nexa,219.08,427.01,Active,2023-05-24,PRD|P00123|2023-05-24
+P00048,SKU-00048,Sonaro Phones 048,Electronics,Phones,Sonaro,217.44,408.81,Active,2023-05-18,PRD|P00048|2023-05-18
+P00134,SKU-00134,Peakon Fitness 134,Sports,Fitness,Peakon,16.50,27.30,Active,2023-06-17,PRD|P00134|2023-06-17
+P00056,SKU-00056,Silkade Haircare 056,Grocery,Pantry,Goodbite,9.67,14.60,Active,2023-05-26,PRD|P00056|2023-05-26
+P00012,SKU-00012,Sonaro Phones 012,Electronics,Phones,Sonaro,28.05,47.00,Active,2023-04-07,PRD|P00012|2023-04-07
+P00001,SKU-00001,Casalux Decor 001,Home & Kitchen,Decor,Casalux,23.15,34.78,Active,2023-09-06,PRD|P00001|2023-09-06

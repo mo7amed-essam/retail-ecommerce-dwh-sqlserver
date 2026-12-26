@@ -1,0 +1,28 @@
+product_id,sku,product_name,category,subcategory,brand,unit_cost,list_price,status,effective_date,src_rec_id
+P00106,SKU-00106,Loomtree Men 106,Fashion,Men,Loomtree,27.60,46.23,Active,2024-07-24,PRD|P00106|2024-07-24
+P00107,SKU-00107,Glowra Haircare 107,Beauty,Haircare,Glowra,4.11,7.71,Active,2024-11-11,PRD|P00107|2024-11-11
+P00117,SKU-00117,Nexa Audio 117,Electronics,Audio,Nexa,59.03,130.10,Active,2024-07-20,PRD|P00117|2024-07-20
+P00129,SKU-00129,Voltix Laptops 129,Electronics,Laptops,Voltix,497.70,777.59,Active,2024-11-13,PRD|P00129|2024-11-13
+P00140,SKU-00140,Trailix Fitness 140,Sports,Fitness,Trailix,152.11,263.88,Active,2024-11-25,PRD|P00140|2024-11-25
+P00025,SKU-00025,Casalux Decor 025,Electronics,Audio,Voltix,7.70,12.01,Active,2024-12-04,PRD|P00025|2024-12-04
+P00029,SKU-00029,Silkade Haircare 029,Sports,Team Sports,Peakon,33.51,51.14,Active,2024-11-13,PRD|P00029|2024-11-13
+P00018,SKU-00018,Voltix Phones 018,Sports,Fitness,Gamefit,551.00,1048.92,Active,2024-10-20,PRD|P00018|2024-10-20
+P00020,SKU-00020,Auric Haircare 020,Home & Kitchen,Appliances,Casalux,11.72,28.41,Active,2024-11-26,PRD|P00020|2024-11-26
+P00006,SKU-00006,Sonaro Audio 006,Electronics,Audio,Sonaro,278.92,464.20,Active,2024-11-27,PRD|P00006|2024-11-27
+P00055,SKU-00055,Stridex Men 055 v2,Fashion,Men,Stridex,51.43,87.72,Active,2024-10-31,PRD|P00055|2024-10-31
+P00049,SKU-00049,Brewmate Decor 049,Home & Kitchen,Decor,Brewmate,16.87,31.57,Active,2024-11-30,PRD|P00049|2024-11-30
+P00092,SKU-00092,Gamefit Outdoor 092,Sports,Outdoor,Gamefit,97.12,183.22,Active,2024-10-25,PRD|P00092|2024-10-25
+P00099,SKU-00099,Voltix Phones 099,Electronics,Phones,Voltix,248.30,422.31,Active,2024-12-13,PRD|P00099|2024-12-13
+P00031,SKU-00031,Nordhome Decor 031,Home & Kitchen,Decor,Nordhome,280.05,459.09,Active,2024-11-29,PRD|P00031|2024-11-29
+P00060,SKU-00060,Nexa Audio 060,Electronics,Audio,Nexa,264.43,532.23,Active,2024-11-18,PRD|P00060|2024-11-18
+P00140,SKU-00140,Trailix Fitness 140,Sports,Fitness,Trailix,152.11,263.88,Active,2024-11-25,PRD|P00140|2024-11-25
+P00082,SKU-00082,Velora Men 082,Grocery,Beverages,Sipsy,26.89,42.25,Active,2024-11-23,PRD|P00082|2024-11-23
+P00038,SKU-00025,Fitora Outdoor 038,Fashion,Women,Velora,61.36,163.38,Active,2024-10-26,PRD|P00038|2024-10-26
+P00114,SKU-00114,Voltix Audio 114 v2,Electronics,Audio,Voltix,143.35,267.98,Active,2024-10-18,PRD|P00114|2024-10-18
+P00081,SKU-00081,Voltix Phones 081 v2,Toys,Accessories,Sonaro,403.31,816.05,Active,2024-11-02,PRD|P00081|2024-11-02
+P00007,SKU-00007,Urbane Men 007 v2,Fashion,Men,Urbane,109.68,160.36,Discontinued,2024-12-11,PRD|P00007|2024-12-11
+P00150,SKU-00150,Nexa Phones 150,Electronics,Phones,Nexa,460.13,897.10,Active,2024-07-06,PRD|P00150|2024-07-06
+P00127,SKU-00127,Velora Men 127,Fashion,Men,Velora,123.77,220.20,Active,2024-08-09,PRD|P00127|2024-08-09
+P00139,SKU-00139,Stridex Women 139,Fashion,Women,Stridex,45.91,65.90,Active,2024-09-05,PRD|P00139|2024-09-05
+P00011,SKU-00011,Trailix Outdoor 011,Sports,Outdoor,Trailix,13.80,26.58,Active,2024-07-03,PRD|P00011|2024-07-03
+P00069,SKU-00069,Sonaro Phones 069,Electronics,Audio,Voltix,466.39,789.49,Active,2024-08-12,PRD|P00069|2024-08-12

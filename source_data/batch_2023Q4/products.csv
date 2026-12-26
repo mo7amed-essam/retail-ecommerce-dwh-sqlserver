@@ -1,0 +1,26 @@
+product_id,sku,product_name,category,subcategory,brand,unit_cost,list_price,status,effective_date,src_rec_id
+P00103,SKU-00103,Urbane Men 103,Fashion,Men,Urbane,54.59,84.01,Active,2023-10-26,PRD|P00103|2023-10-26
+P00113,SKU-00113,Peakon Outdoor 113,Sports,Outdoor,Peakon,163.07,302.52,Active,2023-08-26,PRD|P00113|2023-08-26
+P00114,SKU-00114,Voltix Audio 114,Electronics,Audio,Voltix,143.35,267.98,Active,2023-10-06,PRD|P00114|2023-10-06
+P00125,SKU-00125,Peakon Fitness 125,Sports,Fitness,Peakon,62.92,109.74,Active,2023-10-25,PRD|P00125|2023-10-25
+P00147,SKU-00147,Pixelon Phones 147,Electronics,Phones,Pixelon,131.64,256.23,Active,2023-11-20,PRD|P00147|2023-11-20
+P00064,SKU-00064,Nordhome Decor 064,Fashion,Women,Urbane,64.41,103.88,Active,2023-11-14,PRD|P00064|2023-11-14
+P00079,SKU-00079,Urbane Women 079,Beauty,Skincare,Auric,88.45,125.22,Active,2023-12-15,PRD|P00079|2023-12-15
+P00058,SKU-00058,Urbane Men 058,Beauty,Haircare,Auric,60.78,114.44,Active,2023-10-06,PRD|P00058|2023-10-06
+P00054,SKU-00054,Nexa Phones 054,Home & Kitchen,Decor,Hearthly,12.73,25.36,Active,2023-10-01,PRD|P00054|2023-10-01
+P00027,SKU-00027,Pixelon Audio 027,Electronics,Audio,Pixelon,49.79,83.78,Active,2023-10-01,PRD|P00027|2023-10-01
+P00058,SKU-00058,Urbane Men 058,Beauty,Haircare,Auric,60.78,114.44,Active,2023-10-06,PRD|P00058|2023-10-06
+P00039,SKU-00039,Nexa Laptops 039,Electronics,Laptops,Nexa,317.81,599.82,Active,2023-11-25,PRD|P00039|2023-11-25
+P00028,SKU-00028,Velora Women 028,Fashion,Women,Velora,20.15,33.71,Active,2023-11-18,PRD|P00028|2023-11-18
+P00101,SKU-00101,Glowra Haircare 101,Beauty,Haircare,Glowra,4.96,7.54,Active,2023-10-30,PRD|P00101|2023-10-30
+P00018,SKU-00018,Voltix Phones 018,Electronics,Phones,Voltix,551.00,1048.92,Active,2023-11-15,PRD|P00018|2023-11-15
+P00100,SKU-00100,Brewmate Decor 100,Home & Kitchen,Decor,Brewmate,330.13,522.21,Active,2023-10-06,PRD|P00100|2023-10-06
+P00033,SKU-00033,Pixelon Laptops 033,Electronics,Laptops,Pixelon,39.72,70.85,Active,2023-11-28,PRD|P00033|2023-11-28
+P00038,SKU-00038,Fitora Outdoor 038,Sports,Outdoor,Fitora,61.36,146.85,Active,2023-11-10,PRD|P00038|2023-11-10
+P00075,SKU-00075,Pixelon Audio 075 v2,Electronics,Audio,Pixelon,474.55,701.03,Active,2023-12-13,PRD|P00075|2023-12-13
+P00055,SKU-00055,Stridex Men 055 v2,Fashion,Men,Stridex,51.43,92.19,Active,2023-11-21,PRD|P00055|2023-11-21
+PRD-00093,SKU-00093,Pixelon Phones 093,Electronics,Phones,Pixelon,338.93,636.28,Discontinued,2023-12-03,PRD|P00093|2023-12-03
+P00045,SKU-00045,Sonaro Audio 045,Grocery,Pantry,Sipsy,171.61,331.42,Active,2023-07-04,PRD|P00045|2023-07-04
+P00073,SKU-00073,Urbane Men 073,Fashion,Men,Urbane,103.50,191.43,Active,2023-08-11,PRD|P00073|2023-08-11
+P00019,SKU-00019,Brewmate Decor 019,Home & Kitchen,Decor,Brewmate,216.43,363.30,Active,2023-07-21,PRD|P00019|2023-07-21
+P00045,SKU-00045,Sonaro Audio 045,Grocery,Pantry,Sipsy,171.61,308.62,Active,2023-07-04,PRD|P00045|2023-07-04

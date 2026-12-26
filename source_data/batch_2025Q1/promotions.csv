@@ -1,0 +1,4 @@
+promotion_id,promotion_name,promo_type,discount_pct,start_date,end_date,src_rec_id
+PR0025,Seasonal 15% Off Jan 2025 #25,Seasonal,15,2025-01-04,2025-01-18,PRM|PR0025
+PR0026,Clearance 15% Off Jan 2025 #26,Clearance,15,2025-01-18,2025-02-08,PRM|PR0026
+PR0027,Flash 20% Off Mar 2025 #27,Flash,20,2025-03-03,2025-03-28,PRM|PR0027

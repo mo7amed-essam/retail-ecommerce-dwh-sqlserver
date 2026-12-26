@@ -1,0 +1,2 @@
+store_id,store_name,store_type,city,country,region,open_date,manager,src_rec_id
+S002,Chicago Central,Physical,Chicago,United States,North America,2016-06-15,K. Brandt,STR|S002|Physical|North America|K. Brandt

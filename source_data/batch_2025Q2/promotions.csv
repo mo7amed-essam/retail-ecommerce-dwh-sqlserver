@@ -1,0 +1,4 @@
+promotion_id,promotion_name,promo_type,discount_pct,start_date,end_date,src_rec_id
+PR0028,Seasonal 10% Off Apr 2025 #28,Seasonal,150,2025-04-26,2025-05-17,PRM|PR0028
+PR0029,Seasonal 10% Off May 2025 #29,Seasonal,10,2025-05-16,2025-06-15,PRM|PR0029
+PR0030,Loyalty 30% Off May 2025 #30,Loyalty,30,2025-05-30,2025-06-25,PRM|PR0030

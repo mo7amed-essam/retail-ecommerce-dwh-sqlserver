@@ -1,0 +1,25 @@
+product_id,sku,product_name,category,subcategory,brand,unit_cost,list_price,status,effective_date,src_rec_id
+P00128,SKU-00128,Glowra Haircare 128,Beauty,Haircare,Glowra,6.14,9.67,Active,2024-07-17,PRD|P00128|2024-07-17
+P00139,SKU-00139,Stridex Women 139,Fashion,Fitness,Stridex,45.91,65.90,Active,2024-09-05,PRD|P00139|2024-09-05
+P00150,SKU-00150,Nexa Phones 150,,Phones,Nexa,460.13,897.10,Active,2024-07-06,PRD|P00150|2024-07-06
+P00059,SKU-00059,Trailix Fitness 059,Home & Kitchen,Furniture,Brewmate,61.22,122.00,Active,2024-08-06,PRD|P00059|2024-08-06
+P00070,SKU-00070,Brewmate Decor 070,Beauty,Makeup,Auric,20.68,38.25,Active,2024-09-15,PRD|P00070|2024-09-15
+P00069,SKU-00069,Sonaro Phones 069,Electronics,Audio,Voltix,466.39,789.49,Retired,2024-08-12,PRD|P00069|2024-08-12
+P00081,SKU-00081,Voltix Phones 081,Electronics,Accessories,Sonaro,403.31,816.05,Active,2024-08-02,PRD|P00081|2024-08-02
+P00098,SKU-00098,Peakon Fitness 098,Sports,Fitness,Peakon,97.71,207.50,Active,2024-07-19,PRD|P00098|2024-07-19
+P00127,SKU-00127,Velora Men 127,Toys,Men,Velora,123.77,220.20,Active,2024-08-09,PRD|P00127|2024-08-09
+P00089,SKU-00089,Gamefit Outdoor 089,Sports,Outdoor,Gamefit,27.60,52.65,Active,2024-08-20,PRD|P00089|2024-08-20
+P00146,SKU-00146,Peakon Fitness 146,Sports,Fitness,Peakon,175.50,264.39,Active,2024-07-11,PRD|P00146|2024-07-11
+P00080,SKU-00080,Peakon Outdoor 080,Sports,Outdoor,Peakon,64.26,136.46,Active,2024-08-18,PRD|P00080|2024-08-18
+P00128,SKU-00128,Glowra Haircare 128,Beauty,Haircare,Glowra,6.14,9.67,Active,2024-07-17,PRD|P00128|2024-07-17
+P00135,SKU-00135,Voltix Audio 135,Electronics,Audio,Voltix,744.99,1111.98,Active,2024-08-12,PRD|P00135|2024-08-12
+P00020,SKU-00020,Auric Haircare 020,Beauty,Makeup,Glowra,11.72,28.41,Active,2024-09-06,PRD|P00020|2024-09-06
+P00044,SKU-00044,Pureleaf Haircare 044,Beauty,Haircare,Pureleaf,6.80,10.21,Active,2024-08-24,PRD|P00044|2024-08-24
+P00011,SKU-00011,Trailix Outdoor 011,Sports,Outdoor,Trailix,-13.80,26.58,Active,2024-07-03,PRD|P00011|2024-07-03
+P00048,SKU-00048,Sonaro Phones 048 v2,Electronics,Phones,Sonaro,217.44,421.36,Active,2024-07-24,PRD|P00048|2024-07-24
+P00041,SKU-00041,Glowra Haircare 041 v2,Electronics,Audio,Voltix,16.85,28.72,Active,2024-07-28,PRD|P00041|2024-07-28
+P00045,SKU-00045,Sonaro Audio 045,Grocery,Pantry,Sipsy,171.61,308.62,Discontinued,2024-09-11,PRD|P00045|2024-09-11
+P00012,SKU-00012,Sonaro Phones 012,Electronics,Phones,Sonaro,28.05,46.96,Active,2024-05-14,PRD|P00012|2024-05-14
+P00048,SKU-00048,Sonaro Phones 048,Electronics,Phones,Sonaro,217.44,421.36,Active,2024-05-20,PRD|P00048|2024-05-20
+P00115,SKU-00115,Velora Women 115,Fashion,Women,Velora,22.20,44.34,Active,2024-03-02,PRD|P00115|2024-03-02
+P00010,SKU-00010,Casalux Decor 010,Home & Kitchen,Decor,Casalux,284.49,407.24,Active,2024-06-13,PRD|P00010|2024-06-13

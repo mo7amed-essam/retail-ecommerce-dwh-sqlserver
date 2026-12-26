@@ -1,0 +1,103 @@
+product_id,sku,product_name,category,subcategory,brand,unit_cost,list_price,status,effective_date,src_rec_id
+P00001,SKU-00001,Casalux Decor 001,Home & Kitchen,Decor,Casalux,23.15,37.80,Active,2023-01-01,PRD|P00001|2023-01-01
+P00002,SKU-00002,Gamefit Outdoor 002,Sports,Outdoor,Gamefit,15.06,24.72,Active,2023-01-01,PRD|P00002|2023-01-01
+P00003,SKU-00003,Sonaro Laptops 003,Electronics,Laptops,Sonaro,33.94,47.91,Active,2023-01-01,PRD|P00003|2023-01-01
+P00004,SKU-00004,Brewmate Decor 004,Home & Kitchen,Decor,Brewmate,279.11,455.32,Active,2023-01-01,PRD|P00004|2023-01-01
+P00005,SKU-00005,Peakon Outdoor 005,Sports,Outdoor,Peakon,218.75,396.14,Active,2023-01-01,PRD|P00005|2023-01-01
+P00006,SKU-00006,Sonaro Audio 006,Electronics,Audio,Sonaro,278.92,435.65,Active,2023-01-01,PRD|P00006|2023-01-01
+P00007,SKU-00007,Urbane Men 007,Fashion,Men,Urbane,109.68,160.36,Active,2023-01-01,PRD|P00007|2023-01-01
+P00008,SKU-00008,Fitora Fitness 008,Sports,Fitness,Fitora,28.40,56.06,Active,2023-01-01,PRD|P00008|2023-01-01
+P00009,SKU-00009,Nexa Phones 009,Electronics,Phones,Nexa,27.93,50.55,Active,2023-01-01,PRD|P00009|2023-01-01
+,SKU-00010,Casalux Decor 010,Home & Kitchen,Decor,Casalux,284.49,426.29,Active,2023-01-01,PRD|P00010|2023-01-01
+P00011,SKU-00011,Trailix Outdoor 011,Sports,Outdoor,Trailix,13.80,23.60,Active,2023-01-01,PRD|P00011|2023-01-01
+P00012,SKU-00012,Sonaro Phones 012,Electronics,Phones,Sonaro,28.05,43.08,Active,2023-01-01,PRD|P00012|2023-01-01
+P00013,SKU-00013,Velora Men 013,Fashion,Men,Velora,26.56,36.92,Active,2023-01-01,PRD|P00013|2023-01-01
+P00014,SKU-00014,Glowra Haircare 014,Beauty,Haircare,Glowra,3.66,7.43,Active,2023-01-01,PRD|P00014|2023-01-01
+P00015,SKU-00015,Pixelon Laptops 015,Electronics,Laptops,Pixelon,268.14,465.22,Active,2023-01-01,PRD|P00015|2023-01-01
+P00016,SKU-00016,Hearthly Decor 016,Home & Kitchen,Decor,Hearthly,170.54,286.63,Active,2023-01-01,PRD|P00016|2023-01-01
+P00017,SKU-00017,Auric Haircare 017,Beauty,Haircare,Auric,11.59,20.24,Active,2023-01-01,PRD|P00017|2023-01-01
+P00018,SKU-00018,Voltix Phones 018,Electronics,Phones,Voltix,551.00,1038.48,Active,2023-01-01,PRD|P00018|2023-01-01
+P00019,SKU-00019,Brewmate Decor 019,Home & Kitchen,Decor,Brewmate,216.43,363.37,Active,2023-01-01,PRD|P00019|2023-01-01
+P00020,SKU-00020,Auric Haircare 020,Beauty,Haircare,Auric,11.72,24.41,Active,2023-01-01,PRD|P00020|2023-01-01
+P00021,SKU-00021,Voltix Phones 021,Electronics,Phones,Voltix,18.12,31.17,Active,2023-01-01,PRD|P00021|2023-01-01
+,SKU-00022,Loomtree Men 022,Fashion,Men,Loomtree,17.85,26.04,Active,2023-01-01,PRD|P00022|2023-01-01
+P00023,SKU-00023,Fitora Outdoor 023,Sports,Outdoor,Fitora,114.21,204.77,Active,2023-01-01,PRD|P00023|2023-01-01
+P00024,SKU-00024,Pixelon Audio 024,Electronics,Audio,Pixelon,N/A,38.20,Active,2023-01-01,PRD|P00024|2023-01-01
+P00025,SKU-00025,Casalux Decor 025,Home & Kitchen,Decor,Casalux,7.70,12.01,Active,2023-01-01,PRD|P00025|2023-01-01
+P00026,SKU-00026,Fitora Outdoor 026,Sports,Outdoor,Fitora,20.12,34.62,Active,2023-01-01,PRD|P00026|2023-01-01
+P00027,SKU-00027,Pixelon Audio 027,Electronics,Audio,Pixelon,49.79,86.18,Active,2023-01-01,PRD|P00027|2023-01-01
+P00028,SKU-00028,Velora Women 028,Fashion,Women,Velora,20.15,35.91,Active,2023-01-01,PRD|P00028|2023-01-01
+P00029,SKU-00029,Silkade Haircare 029,Beauty,Haircare,Silkade,33.51,50.30,Active,2023-01-01,PRD|P00029|2023-01-01
+P00030,SKU-00030,Pixelon Audio 030,Electronics,Audio,Pixelon,21.60,43.24,Active,2023-01-01,PRD|P00030|2023-01-01
+P00031,SKU-00031,Nordhome Decor 031,Home & Kitchen,Decor,Nordhome,280.05,411.16,Active,2023-01-01,PRD|P00031|2023-01-01
+P00032,SKU-00032,Peakon Outdoor 032,Sports,Outdoor,Peakon,274.83,392.55,Active,2023-01-01,PRD|P00032|2023-01-01
+P00033,SKU-00033,Pixelon Laptops 033,Electronics,Laptops,Pixelon,39.72,71.14,Retired,2023-01-01,PRD|P00033|2023-01-01
+P00034,SKU-00034,Stridex Men 034,Fashion,Men,Stridex,124.66,188.31,Active,2023-01-01,PRD|P00034|2023-01-01
+P00035,SKU-00035,Gamefit Outdoor 035,Sports,Outdoor,Gamefit,-8.88,16.76,Active,2023-01-01,PRD|P00035|2023-01-01
+P00036,SKU-00036,Voltix Phones 036,,Phones,Voltix,261.49,446.41,Active,2023-01-01,PRD|P00036|2023-01-01
+P00037,SKU-00037,Urbane Women 037,Fashion,Women,Urbane,74.43,158.87,Active,2023-01-01,PRD|P00037|2023-01-01
+PRD-00038,SKU-00038,Fitora Outdoor 038,Sports,Outdoor,Fitora,61.36,133.18,Active,2023-01-01,PRD|P00038|2023-01-01
+P00039,SKU-00039,Nexa Laptops 039,Electronics,Laptops,Nexa,317.81,594.22,Active,2023-01-01,PRD|P00039|2023-01-01
+P00040,SKU-00040,Stridex Women 040,Fashion,Women,Stridex,36.20,51.65,Active,2023-01-01,PRD|P00040|2023-01-01
+P00041,SKU-00041,Glowra Haircare 041,Beauty,Haircare,Glowra,16.85,28.72,Active,2023-01-01,PRD|P00041|2023-01-01
+P00042,SKU-00042,Nexa Phones 042,Electronics,Phones,Nexa,88.10,178.86,Active,2023-01-01,PRD|P00042|2023-01-01
+P00043,SKU-00043,Urbane Women 043,Toys,Women,Urbane,59.58,99.35,Active,2023-01-01,PRD|P00043|2023-01-01
+P00044,SKU-00044,Pureleaf Haircare 044,Beauty,Haircare,Pureleaf,6.80,11.09,Active,2023-01-01,PRD|P00044|2023-01-01
+P00045,SKU-00045,Sonaro Audio 045,Electronics,Audio,Sonaro,171.61,331.42,Active,2023-01-01,PRD|P00045|2023-01-01
+P00046,SKU-00046,Hearthly Decor 046,Home & Kitchen,Decor,Hearthly,33.48,68.99,Active,2023-01-01,PRD|P00046|2023-01-01
+P00047,SKU-00047,Peakon Outdoor 047,Sports,Outdoor,Peakon,9.39,13.31,Active,2023-01-01,PRD|P00047|2023-01-01
+P00048,SKU-00048,Sonaro Phones 048,Electronics,Phones,Sonaro,217.44,443.76,Active,2023-01-01,PRD|P00048|2023-01-01
+P00049,SKU-00049,Brewmate Decor 049,Home & Kitchen,Decor,Brewmate,-16.87,32.61,Active,2023-01-01,PRD|P00049|2023-01-01
+P00050,SKU-00050,Fitora Outdoor 050,Sports,Outdoor,Fitora,182.96,356.01,Active,2023-01-01,PRD|P00050|2023-01-01
+P00051,SKU-00051,Sonaro Phones 051,Electronics,Phones,Sonaro,463.72,826.36,Active,2023-01-01,PRD|P00051|2023-01-01
+P00052,SKU-00052,Brewmate Decor 052,Home & Kitchen,Decor,Brewmate,14.83,23.20,Active,2023-01-01,PRD|P00052|2023-01-01
+P00053,SKU-00053,Fitora Fitness 053,Sports,Fitness,Fitora,15.24,21.83,Active,2023-01-01,PRD|P00053|2023-01-01
+P00054,SKU-00054,Nexa Phones 054,Electronics,Phones,Nexa,12.73,25.36,Active,2023-01-01,PRD|P00054|2023-01-01
+P00055,SKU-00055,Stridex Men 055,Fashion,Men,Stridex,51.43,92.19,Active,2023-01-01,PRD|P00055|2023-01-01
+P00056,SKU-00056,Silkade Haircare 056,Beauty,Haircare,Silkade,9.67,14.60,Active,2023-01-01,PRD|P00056|2023-01-01
+P00057,SKU-00057,Nexa Audio 057,Electronics,Audio,Nexa,81.61,174.04,Active,2023-01-01,PRD|P00057|2023-01-01
+P00058,SKU-00058,Urbane Men 058,Fashion,Men,Urbane,60.78,114.44,Active,2023-01-01,PRD|P00058|2023-01-01
+P00059,SKU-00059,Trailix Fitness 059,Sports,Fitness,Trailix,61.22,122.00,Active,2023-01-01,PRD|P00059|2023-01-01
+P00060,SKU-00060,Nexa Audio 060,Electronics,Audio,Nexa,264.43,497.75,Active,2023-01-01,PRD|P00060|2023-01-01
+P00061,SKU-00061,Stridex Women 061,Fashion,Women,Stridex,30.19,53.03,Active,2023-01-01,PRD|P00061|2023-01-01
+P00062,SKU-00062,Fitora Outdoor 062,Sports,Outdoor,Fitora,91.49,173.73,Active,2023-01-01,PRD|P00062|2023-01-01
+P00063,SKU-00063,Nexa Phones 063,Electronics,Phones,Nexa,306.38,599.97,Active,2023-01-01,PRD|P00063|2023-01-01
+P00064,SKU-00064,Nordhome Decor 064,Home & Kitchen,Decor,Nordhome,64.41,103.88,Active,2023-01-01,PRD|P00064|2023-01-01
+P00065,SKU-00065,Gamefit Fitness 065,Sports,Fitness,Gamefit,17.82,28.41,Active,2023-01-01,PRD|P00065|2023-01-01
+P00066,SKU-00066,Nexa Laptops 066,Electronics,Laptops,Nexa,39.01,55.05,Active,2023-01-01,PRD|P00066|2023-01-01
+P00067,SKU-00067,Hearthly Decor 067,Home & Kitchen,Decor,Hearthly,83.72,125.63,Active,2023-01-01,PRD|P00067|2023-01-01
+P00068,SKU-00068,Gamefit Fitness 068,Sports,Fitness,Gamefit,168.93,282.53,Active,2023-01-01,PRD|P00068|2023-01-01
+P00069,SKU-00069,Sonaro Phones 069,Electronics,Phones,Sonaro,466.39,789.49,Active,2023-01-01,PRD|P00069|2023-01-01
+P00070,SKU-00070,Brewmate Decor 070,Home & Kitchen,Decor,Brewmate,20.68,38.25,Active,2023-01-01,PRD|P00070|2023-01-01
+P00071,SKU-00071,Pureleaf Haircare 071,Beauty,Fitness,Pureleaf,3.48,6.21,Active,2023-01-01,PRD|P00071|2023-01-01
+P00072,SKU-00072,Pixelon Phones 072,Electronics,Phones,Pixelon,130.08,197.73,Active,2023-01-01,PRD|P00072|2023-01-01
+P00073,SKU-00073,Urbane Men 073,Fashion,Men,Urbane,103.50,195.06,Active,2023-01-01,PRD|P00073|2023-01-01
+P00074,SKU-00002,Fitora Fitness 074,Sports,Fitness,Fitora,49.58,94.68,Active,2023-01-01,PRD|P00074|2023-01-01
+P00075,SKU-00075,Pixelon Audio 075,Electronics,Fitness,Pixelon,474.55,701.03,Active,2023-01-01,PRD|P00075|2023-01-01
+P00076,SKU-00076,Urbane Women 076,Fashion,Women,Urbane,8.98,15.88,Active,2023-01-01,PRD|P00076|2023-01-01
+P00077,SKU-00077,Gamefit Fitness 077,Sports,Fitness,Gamefit,25.85,45.14,Active,2023-01-01,PRD|P00077|2023-01-01
+P00078,SKU-00078,Pixelon Laptops 078,Electronics,Laptops,Pixelon,43.17,91.44,Active,2023-01-01,PRD|P00078|2023-01-01
+P00079,SKU-00079,Urbane Women 079,Fashion,Women,Urbane,88.45,125.22,Active,2023-01-01,PRD|P00079|2023-01-01
+P00080,SKU-00080,Peakon Outdoor 080,Sports,Outdoor,Peakon,64.26,38.56,Active,2023-01-01,PRD|P00080|2023-01-01
+P00081,SKU-00081,Voltix Phones 081,Electronics,Phones,Voltix,403.31,816.05,Active,2023-01-01,PRD|P00081|2023-01-01
+P00082,SKU-00082,Velora Men 082,Fashion,Men,Velora,26.89,41.81,Active,2023-01-01,PRD|P00082|2023-01-01
+P00083,SKU-00083,Peakon Fitness 083,Sports,Fitness,Peakon,155.73,258.35,Active,2023-01-01,PRD|P00083|2023-01-01
+P00084,SKU-00084,Sonaro Audio 084,Electronics,Audio,Sonaro,18.01,28.83,Active,2023-01-01,PRD|P00084|2023-01-01
+P00085,SKU-00085,Urbane Men 085,Fashion,Men,Urbane,26.07,47.60,Active,2023-01-01,PRD|P00085|2023-01-01
+P00086,SKU-00086,Silkade Haircare 086,Beauty,Haircare,Silkade,4.70,7.95,Active,2023-01-01,PRD|P00086|2023-01-01
+P00087,SKU-00048,Pixelon Audio 087,Electronics,Audio,Pixelon,188.39,279.94,Active,2023-01-01,PRD|P00087|2023-01-01
+P00088,SKU-00088,Hearthly Decor 088,Home & Kitchen,Decor,Hearthly,28.84,17.30,Active,2023-01-01,PRD|P00088|2023-01-01
+P00089,SKU-00089,Gamefit Outdoor 089,Sports,Outdoor,Gamefit,27.60,47.31,Active,2023-01-01,PRD|P00089|2023-01-01
+P00090,SKU-00090,Sonaro Laptops 090,Electronics,Laptops,Sonaro,105.48,153.38,Active,2023-01-01,PRD|P00090|2023-01-01
+P00091,SKU-00091,Casalux Decor 091,Home & Kitchen,Decor,Casalux,9.58,14.86,Active,2023-01-01,PRD|P00091|2023-01-01
+P00092,SKU-00092,Gamefit Outdoor 092,Sports,Outdoor,Gamefit,97.12,166.73,Active,2023-01-01,PRD|P00092|2023-01-01
+PRD-00093,SKU-00093,Pixelon Phones 093,Electronics,Phones,Pixelon,338.93,636.28,Active,2023-01-01,PRD|P00093|2023-01-01
+P00062,SKU-00062,Fitora Outdoor 062,Sports,Outdoor,Fitora,91.49,173.73,Active,2023-01-01,PRD|P00062|2023-01-01
+P00094,SKU-00094,Stridex Women 094,Fashion,Women,Stridex,30.15,46.29,Active,2023-01-01,PRD|P00094|2023-01-01
+P00095,SKU-00095,Trailix Fitness 095,Toys,Fitness,Trailix,14.31,29.66,Active,2023-01-01,PRD|P00095|2023-01-01
+P00096,SKU-00096,Nexa Audio 096,Electronics,Audio,Nexa,39.78,61.25,Active,2023-01-01,PRD|P00096|2023-01-01
+P00097,SKU-00097,Stridex Women 097,Fashion,Women,Stridex,142.59,211.31,Active,2023-01-01,PRD|P00097|2023-01-01
+P00098,SKU-00098,Peakon Fitness 098,Sports,Fitness,Peakon,97.71,201.81,Active,2023-01-01,PRD|P00098|2023-01-01
+P00099,SKU-00099,Voltix Phones 099,Electronics,Phones,Voltix,248.30,430.52,Active,2023-01-01,PRD|P00099|2023-01-01
+P00100,SKU-00100,Brewmate Decor 100,,Decor,Brewmate,330.13,570.19,Active,2023-01-01,PRD|P00100|2023-01-01
+P00090,SKU-00090,Sonaro Laptops 090,Electronics,Laptops,Sonaro,105.48,153.38,Active,2023-01-01,PRD|P00090|2023-01-01

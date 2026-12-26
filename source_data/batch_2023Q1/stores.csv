@@ -1,0 +1,12 @@
+store_id,store_name,store_type,city,country,region,open_date,manager,src_rec_id
+S001,New York Flagship,Physical,New York,United States,North America,2015-03-01,B. Okafor,STR|S001|Physical|North America|B. Okafor
+S002,Chicago Central,Physical,Chicago,United States,North America,2016-06-15,A. Carter,STR|S002|Physical|North America|A. Carter
+S003,Los Angeles Mall,Physical,Los Angeles,United States,North America,2017-09-01,E. Fischer,STR|S003|Physical|North America|E. Fischer
+S004,Toronto Downtown,Physical,Toronto,Canada,Americas,2018-04-12,D. Moreau,STR|S004|Physical|North America|D. Moreau
+S005,London Oxford St,Physical,London,United Kingdom,Europe,2016-11-20,D. Moreau,STR|S005|Physical|Europe|D. Moreau
+S006,Manchester Arndale,Physical,Manchester,United Kingdom,Europe,2019-02-14,C. Lindqvist,STR|S006|Physical|Europe|C. Lindqvist
+S007,Berlin Mitte,Physical,Berlin,Germany,Europe,2017-05-05,B. Okafor,STR|S007|Physical|Europe|B. Okafor
+S008,Paris Opera,Physical,Paris,France,Europe,2018-10-10,B. Okafor,STR|S008|Physical|Europe|B. Okafor
+S009,Web Store US,Online,New York,United States,Digital,2014-01-01,G. Alvarez,STR|S009|Online|Digital|G. Alvarez
+S010,Web Store EU,Online,Berlin,Germany,Digital,2016-01-01,A. Carter,STR|S010|Online|Digital|A. Carter
+S011,Mobile App Store,Online,New York,United States,Digital,2019-06-01,A. Carter,STR|S011|Online|Digital|A. Carter

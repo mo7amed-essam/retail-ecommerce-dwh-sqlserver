@@ -1,0 +1,4 @@
+promotion_id,promotion_name,promo_type,discount_pct,start_date,end_date,src_rec_id
+PR0016,Clearance 20% Off May 2024 #16,Clearance,20,2024-05-04,2024-06-03,PRM|PR0016
+PR0017,Loyalty 15% Off May 2024 #17,Loyalty,15,2024-05-24,2024-06-13,PRM|PR0017
+PR0018,Seasonal 15% Off Apr 2024 #18,Mega,15,2024-04-20,2024-05-04,PRM|PR0018

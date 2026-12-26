@@ -1,0 +1,2 @@
+store_id,store_name,store_type,city,country,region,open_date,manager,src_rec_id
+S012,Munich Marienplatz,Retail,Munich,Germany,Europe,2024-04-15,I. Weber,STR|S012|Physical|Europe|I. Weber

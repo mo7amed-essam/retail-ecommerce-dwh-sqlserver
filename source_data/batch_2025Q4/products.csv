@@ -1,0 +1,26 @@
+product_id,sku,product_name,category,subcategory,brand,unit_cost,list_price,status,effective_date,src_rec_id
+P00111,SKU-00111,Sonaro Audio 111,Electronics,Audio,Sonaro,284.67,433.92,Active,2025-12-01,PRD|P00111|2025-12-01
+P00122,SKU-00122,Trailix Fitness 122,Sports,Fitness,Trailix,30.40,46.35,Active,2025-10-30,PRD|P00122|2025-10-30
+P00133,SKU-00133,Loomtree Men 133,Fashion,Men,Loomtree,11.04,15.66,Active,2025-11-24,PRD|P00133|2025-11-24
+P00144,SKU-00144,Voltix Phones 144,Electronics,Phones,Voltix,661.32,1242.66,Active,2025-12-13,PRD|P00144|2025-12-13
+P00128,SKU-00128,Glowra Haircare 128,Sports,Fitness,Trailix,6.14,3.68,Active,2025-11-20,PRD|P00128|2025-11-20
+P00104,SKU-00104,Pureleaf Haircare 104,Fashion,Footwear,Loomtree,14.81,33.56,Active,2025-10-15,PRD|P00104|2025-10-15
+P00105,SKU-00105,Voltix Laptops 105,Electronics,Laptops,Pixelon,51.26,79.98,Active,2025-12-06,PRD|P00105|2025-12-06
+P00126,SKU-00126,Pixelon Phones 126,Beauty,Haircare,Glowra,429.98,824.42,Active,2025-11-03,PRD|P00126|2025-11-03
+P00023,SKU-00023,Fitora Outdoor 023,Fashion,Accessories,Loomtree,114.21,191.80,Active,2025-12-18,PRD|P00023|2025-12-18
+P00080,SKU-00080,Peakon Outdoor 080,Sports,Outdoor,Peakon,64.26,147.15,Active,2025-11-10,PRD|P00080|2025-11-10
+P00139,SKU-00139,Stridex Women 139,Home & Kitchen,Decor,Brewmate,45.91,65.98,Active,2025-10-09,PRD|P00139|2025-10-09
+P00058,SKU-00058,Urbane Men 058,Beauty,Haircare,Auric,60.78,116.84,Active,2025-11-07,PRD|P00058|2025-11-07
+PRD-00036,SKU-00036,Voltix Phones 036,Electronics,Phones,Voltix,261.49,489.31,Active,2025-10-21,PRD|P00036|2025-10-21
+P00039,SKU-00039,Nexa Laptops 039 v2,Electronics,Laptops,Nexa,317.81,633.77,Active,2025-10-23,PRD|P00039|2025-10-23
+P00022,SKU-00022,Loomtree Men 022,Fashion,Men,Loomtree,17.85,26.64,Active,2025-12-05,PRD|P00022|2025-12-05
+P00128,SKU-00128,Glowra Haircare 128,Sports,Fitness,Trailix,-6.14,9.98,Active,2025-10-26,PRD|P00128|2025-10-26
+P00050,SKU-00050,Fitora Outdoor 050,Sports,Outdoor,Fitora,182.96,382.45,Active,2025-10-31,PRD|P00050|2025-10-31
+P00126,SKU-00126,Pixelon Phones 126,Beauty,Haircare,Glowra,429.98,885.33,Active,2025-10-04,PRD|P00126|2025-10-04
+P00026,SKU-00026,Fitora Outdoor 026,Sports,Outdoor,Fitora,20.12,33.91,Active,2025-12-13,PRD|P00026|2025-12-13
+P00104,SKU-00104,Pureleaf Haircare 104 v2,Fashion,Footwear,Loomtree,14.81,33.56,Active,2025-12-10,PRD|P00104|2025-12-10
+P00132,SKU-00132,Nexa Laptops 132 v2,Electronics,Laptops,Nexa,50.00,80.35,Active,2025-10-17,PRD|P00132|2025-10-17
+P00026,SKU-00026,Fitora Outdoor 026,Sports,Outdoor,Fitora,20.12,33.91,Discontinued,2025-10-19,PRD|P00026|2025-10-19
+P00144,SKU-00144,Voltix Phones 144,Electronics,Phones,Voltix,661.32,1242.66,Active,2025-12-13,PRD|P00144|2025-12-13
+P00142,SKU-00142,Stridex Women 142,Fashion,Women,Stridex,52.37,77.92,Active,2025-05-04,PRD|P00142|2025-05-04
+P00091,SKU-00091,Casalux Decor 091,Home & Kitchen,Decor,Casalux,9.58,14.56,Active,2025-07-21,PRD|P00091|2025-07-21

@@ -1,0 +1,2 @@
+store_id,store_name,store_type,city,country,region,open_date,manager,src_rec_id
+S004,Toronto Downtown,Physical,Toronto,Canada,North America,2018-04-12,D. Moreau,STR|S004|Physical|North America|D. Moreau

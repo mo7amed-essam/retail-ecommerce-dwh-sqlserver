@@ -53,8 +53,8 @@ Requirements: SQL Server **2017+** (Developer edition is fine), `sqlcmd`, read a
 service account to the `source_data` folder. Python 3.9+ only if you want to regenerate the CSVs.
 
 ```bash
-# Linux / macOS / Docker SQL Server (path as seen by the SQL Server process)
-./deploy/deploy.sh localhost /var/opt/mssql/data/source_data
+# Windows PowerShell
+.\deploy\deploy.ps1 -Server localhost -DataPath C:\retail-ecommerce-dwh\source_data
 ```
 
 Or step by step: `sqlcmd -i deploy/deploy_all.sql` → `EXEC etl.usp_register_batches N'<path>'` →
